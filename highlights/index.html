@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noticias y Enlaces Destacados — 0utKast Dispatch</title>
+  <meta name="description" content="Subportal de noticias, lanzamientos y lecturas recomendadas de IA, O'Reilly y desarrollo comentadas por 0utKast." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=746204be" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <a class="back-link" href="../index.html" data-es="← Volver a La Central" data-en="← Back to Main Hub">← Volver a La Central</a>
+
+    <section class="subportal-hero">
+      <span class="section-kicker" data-es="RADAR EXTERNO · SELECCIÓN CURADA" data-en="EXTERNAL RADAR · CURATED PICKS">RADAR EXTERNO · SELECCIÓN CURADA</span>
+      <h1 data-es="Noticias y Enlaces Destacados" data-en="Featured News &amp; Links">Noticias y Enlaces Destacados</h1>
+      <p class="subportal-lead" data-es="Selección comentada de lanzamientos de IA, artículos de O'Reilly, herramientas y novedades de nuestro feed diario, con acceso directo a la fuente original y a nuestro análisis." data-en="Curated selection of AI releases, O'Reilly reads, developer tools, and daily feed picks with direct source links and personal commentary.">Selección comentada de lanzamientos de IA, artículos de O'Reilly, herramientas y novedades de nuestro feed diario, con acceso directo a la fuente original y a nuestro análisis.</p>
+    </section>
+
+    <div class="subportal-toolbar">
+      <div class="subportal-search-row">
+        <div class="subportal-search">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="hubSearchInput" aria-label="Search highlights" placeholder="Buscar destacadas..." data-es-ph="Buscar destacadas..." data-en-ph="Search highlights..." />
+        </div>
+        <span class="subportal-count" id="hubCount"></span>
+      </div>
+
+      <div class="filter-bar" id="hubFilterBar" role="group" aria-label="Highlights topic filter">
+        <button type="button" class="highlight-filter-chip is-active" data-topic="all" data-es="Todas" data-en="All">Todas</button>
+        <button type="button" class="highlight-filter-chip" data-topic="ia" data-es="IA" data-en="AI">IA</button>
+        <button type="button" class="highlight-filter-chip" data-topic="oreilly" data-es="O'Reilly" data-en="O'Reilly">O'Reilly</button>
+        <button type="button" class="highlight-filter-chip" data-topic="dev" data-es="Desarrollo" data-en="Dev &amp; Tools">Desarrollo</button>
+        <button type="button" class="highlight-filter-chip" data-topic="open-source" data-es="Open Source" data-en="Open Source">Open Source</button>
+      </div>
+    </div>
+
+    <div class="highlights-grid" id="hubGrid">
+      <article class="highlight-card" data-topic="ia" data-search-es="lanzamiento de qwen 4 (qwen4-35b-a3b): inteligencia multimodal nativa con 1m de contexto en local alibaba qwen team publica en hugging face el primer modelo de la generación qwen 4 bajo licencia apache 2.0: moe híbrido con ~3.8b de parámetros activos por token, entrada de texto/imagen/vídeo y soporte desde el día 0 para ejecución local. ya tenemos preparada una aplicación funcionando con qwen 4 y esperamos publicar un vídeo pronto mostrándola en acción. de momento dejamos aquí destacada la noticia oficial de su lanzamiento. hugging face qwen 4 hugging face moe apache 2.0 ia local" data-search-en="qwen 4 release (qwen4-35b-a3b): natively multimodal on-device intelligence with 1m context alibaba qwen team releases the first qwen 4 generation model on hugging face under apache 2.0: a hybrid moe with ~3.8b active parameters per token, native text/image/video input, and day-0 local inference support. we already have an application ready built around qwen 4 and expect to publish a video showcasing it soon. for now, we are highlighting the official launch post here. hugging face qwen 4 hugging face moe apache 2.0 local ai">
+        <a class="highlight-card-img" href="qwen-4-hugging-face.html"><img src="../assets/img/highlights/qwen4-hf.webp" alt="Lanzamiento de Qwen 4 (Qwen4-35B-A3B): Inteligencia multimodal nativa con 1M de contexto en local" loading="lazy" width="1280" height="720" /></a>
+        <div class="highlight-card-body">
+          <div>
+            <div class="post-meta-row">
+              <div class="badge-group">
+                <span class="source-badge">Hugging Face</span>
+                <span class="cat-badge lang-es">IA</span>
+                <span class="cat-badge lang-en" hidden>AI</span>
+              </div>
+              <time datetime="2026-12-04">2026-12-04</time>
+            </div>
+            <h2 class="news-card-title lang-es"><a href="qwen-4-hugging-face.html">Lanzamiento de Qwen 4 (Qwen4-35B-A3B): Inteligencia multimodal nativa con 1M de contexto en local</a></h2>
+            <h2 class="news-card-title lang-en" hidden><a href="qwen-4-hugging-face.html">Qwen 4 Release (Qwen4-35B-A3B): Natively Multimodal On-Device Intelligence with 1M Context</a></h2>
+            <p class="news-card-sum lang-es">Alibaba Qwen Team publica en Hugging Face el primer modelo de la generación Qwen 4 bajo licencia Apache 2.0: MoE híbrido con ~3.8B de parámetros activos por token, entrada de texto/imagen/vídeo y soporte desde el día 0 para ejecución local.</p>
+            <p class="news-card-sum lang-en" hidden>Alibaba Qwen Team releases the first Qwen 4 generation model on Hugging Face under Apache 2.0: a hybrid MoE with ~3.8B active parameters per token, native text/image/video input, and day-0 local inference support.</p>
+            <div class="curator-note lang-es"><span class="curator-note-label"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg> Nota de 0utKast</span><p>Ya tenemos preparada una aplicación funcionando con Qwen 4 y esperamos publicar un vídeo pronto mostrándola en acción. De momento dejamos aquí destacada la noticia oficial de su lanzamiento.</p></div>
+            <div class="curator-note lang-en" hidden><span class="curator-note-label"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg> 0utKast's Note</span><p>We already have an application ready built around Qwen 4 and expect to publish a video showcasing it soon. For now, we are highlighting the official launch post here.</p></div>
+            <div class="tag-row lang-es"><span class="tag">Qwen 4</span><span class="tag">Hugging Face</span><span class="tag">MoE</span><span class="tag">Apache 2.0</span></div>
+            <div class="tag-row lang-en" hidden><span class="tag">Qwen 4</span><span class="tag">Hugging Face</span><span class="tag">MoE</span><span class="tag">Apache 2.0</span></div>
+          </div>
+          <div class="card-links">
+            <a href="qwen-4-hugging-face.html" data-es="Leer resumen →" data-en="Read summary →">Leer resumen →</a>
+            <a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener noreferrer"><span data-es="Fuente" data-en="Source">Fuente</span>: Hugging Face ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="hubEmpty" style="color:var(--text-dim)" hidden data-es="No hay enlaces destacados para ese filtro." data-en="No highlighted links match this filter.">No hay enlaces destacados para ese filtro.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      let activeTopic = "all";
+      let currentLang = "es";
+      const $ = (id) => document.getElementById(id);
+
+      const applyTheme = (th) => {
+        const val = th === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = val;
+        localStorage.setItem("outkast_theme", val);
+      };
+
+      const applyFilter = () => {
+        const q = ($("hubSearchInput")?.value || "").trim().toLowerCase();
+        const cards = Array.from(document.querySelectorAll("#hubGrid .highlight-card"));
+        let shown = 0;
+        cards.forEach((card) => {
+          const topicOk = activeTopic === "all" || card.dataset.topic === activeTopic;
+          const hay = currentLang === "es" ? (card.dataset.searchEs || "") : (card.dataset.searchEn || "");
+          const queryOk = !q || hay.includes(q);
+          const visible = topicOk && queryOk;
+          card.hidden = !visible;
+          if (visible) shown += 1;
+        });
+        const emptyEl = $("hubEmpty");
+        if (emptyEl) emptyEl.hidden = shown > 0;
+        const countEl = $("hubCount");
+        if (countEl) {
+          countEl.textContent = currentLang === "es"
+            ? `${shown} ${shown === 1 ? "publicación" : "publicaciones"}`
+            : `${shown} ${shown === 1 ? "highlight" : "highlights"}`;
+        }
+      };
+
+      const applyLang = (lg) => {
+        currentLang = lg === "en" ? "en" : "es";
+        document.documentElement.lang = currentLang;
+        localStorage.setItem("outkast_lang", currentLang);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (currentLang !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (currentLang !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => {
+          el.textContent = currentLang === "es" ? el.dataset.es : el.dataset.en;
+        });
+        const inp = $("hubSearchInput");
+        if (inp) inp.placeholder = currentLang === "es" ? inp.dataset.esPh : inp.dataset.enPh;
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === currentLang ? "true" : "false"));
+        applyFilter();
+      };
+
+      applyTheme(localStorage.getItem("outkast_theme") || "dark");
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+      document.querySelectorAll(".highlight-filter-chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          activeTopic = chip.dataset.topic;
+          document.querySelectorAll(".highlight-filter-chip").forEach(c => c.classList.toggle("is-active", c === chip));
+          applyFilter();
+        });
+      });
+      $("hubSearchInput")?.addEventListener("input", applyFilter);
+    })();
+  </script>
+</body>
+</html>

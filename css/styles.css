@@ -200,6 +200,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace;
   font-size: 0.74rem; color: var(--primary); font-weight: 700;
 }
+.wire-item-meta.is-highlight { color: var(--cta-text); }
 .wire-item-date { color: var(--text-dim); font-weight: 500; }
 .wire-item-title {
   color: var(--text); font-weight: 600; font-size: 0.96rem; line-height: 1.35;
@@ -237,6 +238,13 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   transition: border-color 0.2s ease;
 }
 .news-card:hover { border-color: var(--primary); }
+.news-card.is-highlight-card:hover { border-color: var(--cta); }
+.subportal-link {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 8px;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; font-weight: 700;
+  color: var(--cta-text); text-decoration: none;
+}
+.subportal-link:hover { text-decoration: underline; }
 .news-card-img { display: block; aspect-ratio: 16/9; overflow: hidden; background: #05070B; }
 .news-card-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .news-card-body { padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; flex: 1; }
@@ -286,6 +294,40 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   text-transform: uppercase; letter-spacing: 0.04em; color: var(--cta-text);
 }
 .curator-note p { margin: 0; color: var(--text); font-size: 0.92rem; line-height: 1.5; }
+.curator-note.compact { padding: 10px 12px; margin-top: 10px; }
+.curator-note.compact p { font-size: 0.86rem; }
+
+/* Subportal Highlights (Layer 2) */
+.nav-link.is-current { color: var(--text); font-weight: 700; }
+.subportal-hero {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  padding: 28px; margin-bottom: 26px;
+}
+.subportal-hero h1 {
+  margin: 4px 0 10px; font-family: 'Newsreader', Georgia, serif; font-weight: 800;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem); line-height: 1.15;
+}
+.subportal-lead { margin: 0; color: var(--text-muted); font-size: 1.02rem; max-width: 72ch; }
+.subportal-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 14px; margin-bottom: 22px;
+}
+.subportal-search-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px; flex: 1 1 280px;
+}
+.subportal-search {
+  display: flex; align-items: center; gap: 8px; flex: 1 1 240px; max-width: 380px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 0 12px; height: 44px;
+}
+.subportal-search svg { color: var(--text-dim); flex-shrink: 0; }
+.subportal-search input {
+  border: 0; background: transparent; color: var(--text); width: 100%; font-size: 0.94rem; outline: none;
+}
+.subportal-search input::placeholder { color: var(--text-dim); }
+.subportal-count {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-dim);
+}
 
 /* Radar GitHub */
 .radar-updated { font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--text-dim); }
@@ -367,6 +409,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   .brand { font-size: 1rem; }
   .main-nav, .hide-mobile, .search-wrap { display: none; }
   .page-main { padding: 78px 14px 36px; }
+  .subportal-hero { padding: 20px; }
+  .subportal-search { max-width: none; }
   .news-grid, .highlights-grid, .radar-grid, .post-nav { grid-template-columns: 1fr; }
   .article-card { padding: 20px; }
 }

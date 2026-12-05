@@ -19,17 +19,12 @@
       catShorts: "Cortos 4K",
       catAi: "IA & Cursos",
       catOther: "Otros Juegos",
-      highlightsKicker: "RADAR EXTERNO · SELECCIÓN CURADA",
-      highlightsTitle: "Noticias y Enlaces Destacados",
-      topicAll: "Todas",
-      topicAi: "IA",
-      topicOreilly: "O'Reilly",
-      topicDev: "Desarrollo",
-      topicOss: "Open Source",
+      catHighlights: "Destacadas",
+      openHighlightsHub: "Abrir subportal de Destacadas →",
+      highlightBadgePrefix: "Destacada",
       readSummary: "Leer resumen",
       openSource: "Fuente",
       curatorNoteLbl: "Nota de 0utKast",
-      noHighlights: "No hay enlaces destacados para ese filtro.",
       radarKicker: "SINCRONIZACIÓN AUTOMÁTICA · GITHUB ACTIONS",
       radarTitle: "Radar en Vivo de Repositorios (0utKast)",
       updatedLbl: "Actualizado",
@@ -56,17 +51,12 @@
       catShorts: "4K Shorts",
       catAi: "AI & Courses",
       catOther: "Other Games",
-      highlightsKicker: "EXTERNAL RADAR · CURATED PICKS",
-      highlightsTitle: "Featured News & Links",
-      topicAll: "All",
-      topicAi: "AI",
-      topicOreilly: "O'Reilly",
-      topicDev: "Dev & Tools",
-      topicOss: "Open Source",
+      catHighlights: "Highlights",
+      openHighlightsHub: "Open Highlights Subportal →",
+      highlightBadgePrefix: "Highlight",
       readSummary: "Read summary",
       openSource: "Source",
       curatorNoteLbl: "0utKast's Note",
-      noHighlights: "No highlighted links match this filter.",
       radarKicker: "AUTO-SYNCED · GITHUB ACTIONS",
       radarTitle: "Live GitHub Repository Radar (0utKast)",
       updatedLbl: "Updated",
@@ -84,7 +74,6 @@
     lang: "es",
     theme: "dark",
     cat: "all",
-    highlightTopic: "all",
     query: "",
   };
 
@@ -112,12 +101,26 @@
     state.lang = lg === "en" ? "en" : "es";
     document.documentElement.lang = state.lang;
     localStorage.setItem("outkast_lang", state.lang);
+    const dict = I18N[state.lang] || {};
     document.querySelectorAll("[data-i18n]").forEach((el) => {
-      el.textContent = t(el.getAttribute("data-i18n"));
+      const key = el.getAttribute("data-i18n");
+      if (key && Object.prototype.hasOwnProperty.call(dict, key)) {
+        el.textContent = dict[key];
+      }
     });
     $("searchInput").placeholder = t("searchPlaceholder");
     document.querySelectorAll(".lang-btn").forEach((b) => {
       b.setAttribute("aria-pressed", b.dataset.lang === state.lang ? "true" : "false");
+    });
+  }
+
+  function getUnifiedFeed() {
+    const own = state.news.map((p) => ({ ...p, isHighlight: false }));
+    const curated = state.highlights.map((h) => ({ ...h, isHighlight: true, category: "destacadas" }));
+    return own.concat(curated).sort((a, b) => {
+      if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+      if (a.isHighlight !== b.isHighlight) return a.isHighlight ? 1 : -1;
+      return a.slug < b.slug ? 1 : -1;
     });
   }
 
@@ -157,23 +160,32 @@
       </article>
     `;
 
-    $("wireList").innerHTML = state.news.slice(0, 6).map((p) => `
-      <a class="wire-item" href="${p.url}">
-        <div class="wire-item-meta">
-          <span>${p.categoryLabel[state.lang].toUpperCase()}</span>
-          <span class="wire-item-date">${p.date}</span>
-        </div>
-        <span class="wire-item-title">${p[state.lang].title}</span>
-      </a>
-    `).join("");
+    const unified = getUnifiedFeed();
+    $("wireList").innerHTML = unified.slice(0, 6).map((item) => {
+      const metaLabel = item.isHighlight
+        ? `${t("highlightBadgePrefix").toUpperCase()} · ${escHtml(item.source).toUpperCase()}`
+        : escHtml(item.categoryLabel[state.lang]).toUpperCase();
+      const metaCls = item.isHighlight ? "wire-item-meta is-highlight" : "wire-item-meta";
+      return `
+        <a class="wire-item" href="${escHtml(item.url)}">
+          <div class="${metaCls}">
+            <span>${metaLabel}</span>
+            <span class="wire-item-date">${escHtml(item.date)}</span>
+          </div>
+          <span class="wire-item-title">${escHtml(item[state.lang].title)}</span>
+        </a>
+      `;
+    }).join("");
   }
 
   function renderNewsGrid() {
     const q = state.query.trim().toLowerCase();
-    const filtered = state.news.filter((p) => {
-      if (state.cat !== "all" && p.category !== state.cat) return false;
+    const filtered = getUnifiedFeed().filter((item) => {
+      if (state.cat === "destacadas" && !item.isHighlight) return false;
+      if (state.cat !== "all" && state.cat !== "destacadas" && (item.isHighlight || item.category !== state.cat)) return false;
       if (!q) return true;
-      const hay = `${p[state.lang].title} ${p[state.lang].summary} ${p[state.lang].tags.join(" ")}`.toLowerCase();
+      const m = item[state.lang] || {};
+      const hay = `${m.title || ""} ${m.summary || ""} ${m.note || ""} ${item.source || ""} ${(m.tags || []).join(" ")}`.toLowerCase();
       return hay.includes(q);
     });
 
@@ -182,87 +194,64 @@
       return;
     }
 
-    $("newsGrid").innerHTML = filtered.map((p) => {
-      const m = p[state.lang];
-      const tagsHtml = (m.tags || []).slice(0, 3).map((tg) => `<span class="tag">${tg}</span>`).join("");
-      const firstExt = (p.links || [])[0];
+    const noteSvg = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg>';
+
+    $("newsGrid").innerHTML = filtered.map((item) => {
+      const m = item[state.lang];
+      const tagsHtml = (m.tags || []).slice(0, 3).map((tg) => `<span class="tag">${escHtml(tg)}</span>`).join("");
+
+      if (item.isHighlight) {
+        const imgHtml = item.image
+          ? `<a class="news-card-img" href="${escHtml(item.url)}"><img src="${escHtml(item.image)}" alt="${escHtml(m.title)}" loading="lazy" width="1280" height="720" /></a>`
+          : "";
+        const noteHtml = m.note
+          ? `<div class="curator-note compact"><span class="curator-note-label">${noteSvg} ${escHtml(t("curatorNoteLbl"))}</span><p>${escHtml(m.note)}</p></div>`
+          : "";
+        return `
+          <article class="news-card is-highlight-card">
+            ${imgHtml}
+            <div class="news-card-body">
+              <div>
+                <div class="post-meta-row">
+                  <span class="source-badge">${escHtml(t("highlightBadgePrefix"))} · ${escHtml(item.source)}</span>
+                  <time datetime="${escHtml(item.date)}">${escHtml(item.date)}</time>
+                </div>
+                <h3 class="news-card-title"><a href="${escHtml(item.url)}">${escHtml(m.title)}</a></h3>
+                <p class="news-card-sum">${escHtml(m.summary)}</p>
+                ${noteHtml}
+                <div class="tag-row">${tagsHtml}</div>
+              </div>
+              <div class="card-links">
+                <a href="${escHtml(item.url)}">${escHtml(t("readSummary"))} →</a>
+                <a href="${escHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">${escHtml(t("openSource"))}: ${escHtml(item.source)} ↗</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      const firstExt = (item.links || [])[0];
       const extUrl = firstExt ? ((state.lang === "en" && firstExt.url_en) ? firstExt.url_en : firstExt.url) : null;
       const extLbl = firstExt ? (state.lang === "es" ? firstExt.label_es : firstExt.label_en) : "";
 
       return `
         <article class="news-card">
-          <a class="news-card-img" href="${p.url}">
-            <img src="${p.image}" alt="${m.title}" loading="lazy" width="1280" height="720" />
+          <a class="news-card-img" href="${escHtml(item.url)}">
+            <img src="${escHtml(item.image)}" alt="${escHtml(m.title)}" loading="lazy" width="1280" height="720" />
           </a>
           <div class="news-card-body">
             <div>
               <div class="post-meta-row">
-                <span class="cat-badge">${p.categoryLabel[state.lang]}</span>
-                <time datetime="${p.date}">${p.date}</time>
+                <span class="cat-badge">${escHtml(item.categoryLabel[state.lang])}</span>
+                <time datetime="${escHtml(item.date)}">${escHtml(item.date)}</time>
               </div>
-              <h3 class="news-card-title"><a href="${p.url}">${m.title}</a></h3>
-              <p class="news-card-sum">${m.summary}</p>
-              <div class="tag-row">${tagsHtml}</div>
-            </div>
-            <div class="card-links">
-              <a href="${p.url}">${t("readFull")} →</a>
-              ${extUrl ? `<a href="${extUrl}" target="_blank" rel="noopener noreferrer">${extLbl} ↗</a>` : ""}
-            </div>
-          </div>
-        </article>
-      `;
-    }).join("");
-  }
-
-  function renderHighlights() {
-    const grid = $("highlightsGrid");
-    if (!grid) return;
-    const q = state.query.trim().toLowerCase();
-    const filtered = state.highlights.filter((h) => {
-      if (state.highlightTopic !== "all" && h.topic !== state.highlightTopic) return false;
-      if (!q) return true;
-      const m = h[state.lang] || {};
-      const hay = `${m.title || ""} ${m.summary || ""} ${m.note || ""} ${h.source || ""} ${(m.tags || []).join(" ")}`.toLowerCase();
-      return hay.includes(q);
-    });
-
-    if (!filtered.length) {
-      grid.innerHTML = `<p style="color:var(--text-dim)">${t("noHighlights")}</p>`;
-      return;
-    }
-
-    const noteSvg = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg>';
-
-    grid.innerHTML = filtered.map((h) => {
-      const m = h[state.lang];
-      const tagsHtml = (m.tags || []).slice(0, 4).map((tg) => `<span class="tag">${escHtml(tg)}</span>`).join("");
-      const imgHtml = h.image
-        ? `<a class="highlight-card-img" href="${escHtml(h.url)}"><img src="${escHtml(h.image)}" alt="${escHtml(m.title)}" loading="lazy" width="1280" height="720" /></a>`
-        : "";
-      const noteHtml = m.note
-        ? `<div class="curator-note"><span class="curator-note-label">${noteSvg} ${escHtml(t("curatorNoteLbl"))}</span><p>${escHtml(m.note)}</p></div>`
-        : "";
-
-      return `
-        <article class="highlight-card">
-          ${imgHtml}
-          <div class="highlight-card-body">
-            <div>
-              <div class="post-meta-row">
-                <div class="badge-group">
-                  <span class="source-badge">${escHtml(h.source)}</span>
-                  <span class="cat-badge">${escHtml(h.topicLabel[state.lang])}</span>
-                </div>
-                <time datetime="${escHtml(h.date)}">${escHtml(h.date)}</time>
-              </div>
-              <h3 class="news-card-title"><a href="${escHtml(h.url)}">${escHtml(m.title)}</a></h3>
+              <h3 class="news-card-title"><a href="${escHtml(item.url)}">${escHtml(m.title)}</a></h3>
               <p class="news-card-sum">${escHtml(m.summary)}</p>
-              ${noteHtml}
               <div class="tag-row">${tagsHtml}</div>
             </div>
             <div class="card-links">
-              <a href="${escHtml(h.url)}">${escHtml(t("readSummary"))} →</a>
-              <a href="${escHtml(h.source_url)}" target="_blank" rel="noopener noreferrer">${escHtml(t("openSource"))}: ${escHtml(h.source)} ↗</a>
+              <a href="${escHtml(item.url)}">${escHtml(t("readFull"))} →</a>
+              ${extUrl ? `<a href="${escHtml(extUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(extLbl)} ↗</a>` : ""}
             </div>
           </div>
         </article>
@@ -305,7 +294,6 @@
         applyLang(btn.dataset.lang);
         renderFrontPage();
         renderNewsGrid();
-        renderHighlights();
         renderRadar();
       });
     });
@@ -318,18 +306,9 @@
       });
     });
 
-    document.querySelectorAll(".highlight-filter-chip").forEach((chip) => {
-      chip.addEventListener("click", () => {
-        state.highlightTopic = chip.dataset.topic;
-        document.querySelectorAll(".highlight-filter-chip").forEach((c) => c.classList.toggle("is-active", c === chip));
-        renderHighlights();
-      });
-    });
-
     $("searchInput").addEventListener("input", (e) => {
       state.query = e.target.value;
       renderNewsGrid();
-      renderHighlights();
       renderRadar();
     });
   }
@@ -342,9 +321,9 @@
       : ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
 
     const [newsRes, highlightsRes, reposRes] = await Promise.all([
-      fetch("data/news.json").then((r) => r.json()),
-      fetch("data/highlights.json").then((r) => r.json()).catch(() => ({ highlights: [] })),
-      fetch("data/repos_live.json").then((r) => r.json()),
+      fetch("data/news.json", { cache: "no-store" }).then((r) => r.json()),
+      fetch("data/highlights.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ highlights: [] })),
+      fetch("data/repos_live.json", { cache: "no-store" }).then((r) => r.json()),
     ]);
     state.news = newsRes.posts || [];
     state.highlights = highlightsRes.highlights || [];
@@ -354,7 +333,6 @@
     applyLang(autoLang);
     renderFrontPage();
     renderNewsGrid();
-    renderHighlights();
     renderRadar();
     bindEvents();
   }

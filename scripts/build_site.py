@@ -18,6 +18,7 @@ Uses 100% Python standard library so GitHub Actions needs zero pip installs.
 from __future__ import annotations
 
 import email.utils
+import hashlib
 import html
 import json
 import os
@@ -202,7 +203,21 @@ def fetch_github_repos(cache_path: pathlib.Path) -> list[dict]:
         return []
 
 
-def render_article_page(post: dict, prev_post: dict | None, next_post: dict | None) -> str:
+def _asset_hash(path: pathlib.Path) -> str:
+    """Return short SHA-256 cache-busting token for a static asset."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:8]
+
+
+def stamp_index_assets(css_v: str, js_v: str) -> None:
+    """Update versioned CSS/JS query parameters in root index.html."""
+    idx_path = ROOT / "index.html"
+    txt = idx_path.read_text(encoding="utf-8")
+    txt = re.sub(r'css/styles\.css(?:\?v=[a-f0-9]+)?', f"css/styles.css?v={css_v}", txt)
+    txt = re.sub(r'js/app\.js(?:\?v=[a-f0-9]+)?', f"js/app.js?v={js_v}", txt)
+    idx_path.write_text(txt, encoding="utf-8")
+
+
+def render_article_page(post: dict, prev_post: dict | None, next_post: dict | None, css_v: str) -> str:
     slug = post["slug"]
     title_es = html.escape(post["es"]["title"])
     title_en = html.escape(post["en"]["title"])
@@ -269,7 +284,7 @@ def render_article_page(post: dict, prev_post: dict | None, next_post: dict | No
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/styles.css?v={css_v}" />
 </head>
 <body>
   <header class="site-header">
@@ -287,6 +302,7 @@ def render_article_page(post: dict, prev_post: dict | None, next_post: dict | No
 
       <nav class="main-nav" aria-label="Navigation">
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
@@ -338,7 +354,7 @@ def render_article_page(post: dict, prev_post: dict | None, next_post: dict | No
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -384,7 +400,7 @@ def _render_nav_card(item: dict | None, is_next: bool) -> str:
     )
 
 
-def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | None) -> str:
+def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | None, css_v: str) -> str:
     """Render a standalone bilingual curated highlight page under highlights/<slug>.html."""
     title_es = html.escape(item["es"]["title"])
     title_en = html.escape(item["en"]["title"])
@@ -459,7 +475,7 @@ def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/styles.css?v={css_v}" />
 </head>
 <body>
   <header class="site-header">
@@ -477,7 +493,7 @@ def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | 
 
       <nav class="main-nav" aria-label="Navigation">
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
-        <a href="../index.html#highlightsFeed" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
@@ -495,7 +511,7 @@ def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | 
   </header>
 
   <main class="article-shell">
-    <a class="back-link" href="../index.html#highlightsFeed" data-es="← Volver a Noticias Destacadas" data-en="← Back to Featured Highlights">← Volver a Noticias Destacadas</a>
+    <a class="back-link" href="index.html" data-es="← Volver al subportal de Destacadas" data-en="← Back to Highlights Subportal">← Volver al subportal de Destacadas</a>
 
     <article class="article-card">
       <div class="article-meta">
@@ -530,7 +546,7 @@ def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | 
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -562,10 +578,249 @@ def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | 
 """
 
 
+def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
+    """Render Layer 2 subportal page at highlights/index.html."""
+    note_icon = (
+        '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" '
+        'stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path>'
+        '<path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg>'
+    )
+    cards_html: list[str] = []
+    for item in highlights:
+        slug = html.escape(item["slug"])
+        source_name = html.escape(item["source"])
+        source_url = html.escape(item["source_url"])
+        topic_es = html.escape(item["topicLabel"]["es"])
+        topic_en = html.escape(item["topicLabel"]["en"])
+        title_es = html.escape(item["es"]["title"])
+        title_en = html.escape(item["en"]["title"])
+        sum_es = html.escape(item["es"]["summary"])
+        sum_en = html.escape(item["en"]["summary"])
+        note_es = html.escape(item["es"]["note"])
+        note_en = html.escape(item["en"]["note"])
+        tags_es = "".join(f'<span class="tag">{html.escape(t)}</span>' for t in item["es"]["tags"][:4])
+        tags_en = "".join(f'<span class="tag">{html.escape(t)}</span>' for t in item["en"]["tags"][:4])
+
+        search_es = html.escape(
+            f"{item['es']['title']} {item['es']['summary']} {item['es']['note']} {item['source']} {' '.join(item['es']['tags'])}".lower()
+        )
+        search_en = html.escape(
+            f"{item['en']['title']} {item['en']['summary']} {item['en']['note']} {item['source']} {' '.join(item['en']['tags'])}".lower()
+        )
+
+        img_html = (
+            f'<a class="highlight-card-img" href="{slug}.html">'
+            f'<img src="../{html.escape(item["image"])}" alt="{title_es}" loading="lazy" width="1280" height="720" />'
+            f'</a>'
+            if item["image"] else ""
+        )
+        note_html_es = (
+            f'<div class="curator-note lang-es">'
+            f'<span class="curator-note-label">{note_icon} Nota de 0utKast</span>'
+            f'<p>{note_es}</p></div>'
+            if note_es else ""
+        )
+        note_html_en = (
+            f'<div class="curator-note lang-en" hidden>'
+            f'<span class="curator-note-label">{note_icon} 0utKast\'s Note</span>'
+            f'<p>{note_en}</p></div>'
+            if note_en else ""
+        )
+
+        cards_html.append(
+            f"""      <article class="highlight-card" data-topic="{html.escape(item['topic'])}" data-search-es="{search_es}" data-search-en="{search_en}">
+        {img_html}
+        <div class="highlight-card-body">
+          <div>
+            <div class="post-meta-row">
+              <div class="badge-group">
+                <span class="source-badge">{source_name}</span>
+                <span class="cat-badge lang-es">{topic_es}</span>
+                <span class="cat-badge lang-en" hidden>{topic_en}</span>
+              </div>
+              <time datetime="{item['date']}">{item['date']}</time>
+            </div>
+            <h2 class="news-card-title lang-es"><a href="{slug}.html">{title_es}</a></h2>
+            <h2 class="news-card-title lang-en" hidden><a href="{slug}.html">{title_en}</a></h2>
+            <p class="news-card-sum lang-es">{sum_es}</p>
+            <p class="news-card-sum lang-en" hidden>{sum_en}</p>
+            {note_html_es}
+            {note_html_en}
+            <div class="tag-row lang-es">{tags_es}</div>
+            <div class="tag-row lang-en" hidden>{tags_en}</div>
+          </div>
+          <div class="card-links">
+            <a href="{slug}.html" data-es="Leer resumen →" data-en="Read summary →">Leer resumen →</a>
+            <a href="{source_url}" target="_blank" rel="noopener noreferrer"><span data-es="Fuente" data-en="Source">Fuente</span>: {source_name} ↗</a>
+          </div>
+        </div>
+      </article>"""
+        )
+
+    return f"""<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noticias y Enlaces Destacados — 0utKast Dispatch</title>
+  <meta name="description" content="Subportal de noticias, lanzamientos y lecturas recomendadas de IA, O'Reilly y desarrollo comentadas por 0utKast." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v={css_v}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <a class="back-link" href="../index.html" data-es="← Volver a La Central" data-en="← Back to Main Hub">← Volver a La Central</a>
+
+    <section class="subportal-hero">
+      <span class="section-kicker" data-es="RADAR EXTERNO · SELECCIÓN CURADA" data-en="EXTERNAL RADAR · CURATED PICKS">RADAR EXTERNO · SELECCIÓN CURADA</span>
+      <h1 data-es="Noticias y Enlaces Destacados" data-en="Featured News &amp; Links">Noticias y Enlaces Destacados</h1>
+      <p class="subportal-lead" data-es="Selección comentada de lanzamientos de IA, artículos de O'Reilly, herramientas y novedades de nuestro feed diario, con acceso directo a la fuente original y a nuestro análisis." data-en="Curated selection of AI releases, O'Reilly reads, developer tools, and daily feed picks with direct source links and personal commentary.">Selección comentada de lanzamientos de IA, artículos de O'Reilly, herramientas y novedades de nuestro feed diario, con acceso directo a la fuente original y a nuestro análisis.</p>
+    </section>
+
+    <div class="subportal-toolbar">
+      <div class="subportal-search-row">
+        <div class="subportal-search">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="hubSearchInput" aria-label="Search highlights" placeholder="Buscar destacadas..." data-es-ph="Buscar destacadas..." data-en-ph="Search highlights..." />
+        </div>
+        <span class="subportal-count" id="hubCount"></span>
+      </div>
+
+      <div class="filter-bar" id="hubFilterBar" role="group" aria-label="Highlights topic filter">
+        <button type="button" class="highlight-filter-chip is-active" data-topic="all" data-es="Todas" data-en="All">Todas</button>
+        <button type="button" class="highlight-filter-chip" data-topic="ia" data-es="IA" data-en="AI">IA</button>
+        <button type="button" class="highlight-filter-chip" data-topic="oreilly" data-es="O'Reilly" data-en="O'Reilly">O'Reilly</button>
+        <button type="button" class="highlight-filter-chip" data-topic="dev" data-es="Desarrollo" data-en="Dev &amp; Tools">Desarrollo</button>
+        <button type="button" class="highlight-filter-chip" data-topic="open-source" data-es="Open Source" data-en="Open Source">Open Source</button>
+      </div>
+    </div>
+
+    <div class="highlights-grid" id="hubGrid">
+{chr(10).join(cards_html)}
+    </div>
+    <p id="hubEmpty" style="color:var(--text-dim)" hidden data-es="No hay enlaces destacados para ese filtro." data-en="No highlighted links match this filter.">No hay enlaces destacados para ese filtro.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {{
+      let activeTopic = "all";
+      let currentLang = "es";
+      const $ = (id) => document.getElementById(id);
+
+      const applyTheme = (th) => {{
+        const val = th === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = val;
+        localStorage.setItem("outkast_theme", val);
+      }};
+
+      const applyFilter = () => {{
+        const q = ($("hubSearchInput")?.value || "").trim().toLowerCase();
+        const cards = Array.from(document.querySelectorAll("#hubGrid .highlight-card"));
+        let shown = 0;
+        cards.forEach((card) => {{
+          const topicOk = activeTopic === "all" || card.dataset.topic === activeTopic;
+          const hay = currentLang === "es" ? (card.dataset.searchEs || "") : (card.dataset.searchEn || "");
+          const queryOk = !q || hay.includes(q);
+          const visible = topicOk && queryOk;
+          card.hidden = !visible;
+          if (visible) shown += 1;
+        }});
+        const emptyEl = $("hubEmpty");
+        if (emptyEl) emptyEl.hidden = shown > 0;
+        const countEl = $("hubCount");
+        if (countEl) {{
+          countEl.textContent = currentLang === "es"
+            ? `${{shown}} ${{shown === 1 ? "publicación" : "publicaciones"}}`
+            : `${{shown}} ${{shown === 1 ? "highlight" : "highlights"}}`;
+        }}
+      }};
+
+      const applyLang = (lg) => {{
+        currentLang = lg === "en" ? "en" : "es";
+        document.documentElement.lang = currentLang;
+        localStorage.setItem("outkast_lang", currentLang);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (currentLang !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (currentLang !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => {{
+          el.textContent = currentLang === "es" ? el.dataset.es : el.dataset.en;
+        }});
+        const inp = $("hubSearchInput");
+        if (inp) inp.placeholder = currentLang === "es" ? inp.dataset.esPh : inp.dataset.enPh;
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === currentLang ? "true" : "false"));
+        applyFilter();
+      }};
+
+      applyTheme(localStorage.getItem("outkast_theme") || "dark");
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+      document.querySelectorAll(".highlight-filter-chip").forEach(chip => {{
+        chip.addEventListener("click", () => {{
+          activeTopic = chip.dataset.topic;
+          document.querySelectorAll(".highlight-filter-chip").forEach(c => c.classList.toggle("is-active", c === chip));
+          applyFilter();
+        }});
+      }});
+      $("hubSearchInput")?.addEventListener("input", applyFilter);
+    }})();
+  </script>
+</body>
+</html>
+"""
+
+
 def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
     feed_entries = []
     url_entries = [
-        f"  <url><loc>{SITE_URL}/</loc><priority>1.0</priority></url>"
+        f"  <url><loc>{SITE_URL}/</loc><priority>1.0</priority></url>",
+        f"  <url><loc>{SITE_URL}/highlights/</loc><priority>0.9</priority></url>",
     ]
     for p in posts:
         feed_entries.append((p["date"], p["es"]["title"], f"{SITE_URL}/{p['url']}", p["es"]["summary"]))
@@ -621,6 +876,9 @@ def main() -> None:
     OUT_POSTS_DIR.mkdir(parents=True, exist_ok=True)
     OUT_HIGHLIGHTS_DIR.mkdir(parents=True, exist_ok=True)
 
+    css_v = _asset_hash(ROOT / "css" / "styles.css")
+    js_v = _asset_hash(ROOT / "js" / "app.js")
+
     md_files = sorted(POSTS_DIR.glob("*.md"), reverse=True)
     posts = [parse_post(p) for p in md_files]
     posts.sort(key=lambda x: (x["date"], x.get("featured", False), x["slug"]), reverse=True)
@@ -633,7 +891,7 @@ def main() -> None:
         prev_p = posts[idx - 1] if idx > 0 else None
         next_p = posts[idx + 1] if idx + 1 < len(posts) else None
         (OUT_POSTS_DIR / f"{p['slug']}.html").write_text(
-            render_article_page(p, prev_p, next_p),
+            render_article_page(p, prev_p, next_p, css_v),
             encoding="utf-8",
         )
 
@@ -648,9 +906,15 @@ def main() -> None:
         prev_h = highlights[idx - 1] if idx > 0 else None
         next_h = highlights[idx + 1] if idx + 1 < len(highlights) else None
         (OUT_HIGHLIGHTS_DIR / f"{h['slug']}.html").write_text(
-            render_highlight_page(h, prev_h, next_h),
+            render_highlight_page(h, prev_h, next_h, css_v),
             encoding="utf-8",
         )
+
+    (OUT_HIGHLIGHTS_DIR / "index.html").write_text(
+        render_highlights_hub(highlights, css_v),
+        encoding="utf-8",
+    )
+    stamp_index_assets(css_v, js_v)
 
     repos_cache = DATA_DIR / "repos_live.json"
     repos = fetch_github_repos(repos_cache)
