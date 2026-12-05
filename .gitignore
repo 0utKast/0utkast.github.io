@@ -1,0 +1,7 @@
+backup_old_site/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+.env

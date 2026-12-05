@@ -1,0 +1,428 @@
+{
+  "updatedAt": "2026-12-05T10:03:52Z",
+  "count": 7,
+  "posts": [
+    {
+      "slug": "the-netrunners-creed-v1",
+      "date": "2026-12-05",
+      "category": "mods",
+      "featured": true,
+      "image": "assets/img/netrunners-creed.webp",
+      "youtube_es": "UQSJNYkupv0",
+      "youtube_en": "uqCXKpVtDrg",
+      "youtube_trailer": "G9-wn7kWutw",
+      "es": {
+        "title": "Lanzamiento de «El Credo de un Netrunner v1.0.0»: Campaña de 7 Episodios, Cortos 4K y Cómic de 45 Páginas",
+        "summary": "Publicada en Nexus Mods (#40625) y GitHub la expansión bilingüe para Cyberpunk 2077 2.x (0 ep1): 526 líneas dobladas, 4 finales, secuestro de cámaras, película animada 4K de 21 min y novela gráfica gratuita.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Mod",
+          "Corto 4K",
+          "Cómic 45 pág.",
+          "Open Permissions"
+        ]
+      },
+      "en": {
+        "title": "Out Now: «The Netrunner's Creed v1.0.0» — 7-Episode Campaign, 4K Animated Shorts & 45-Page Graphic Novel",
+        "summary": "Live on Nexus Mods (#40625) and GitHub for Cyberpunk 2077 2.x Base Game (0 ep1): 526 EN/ES studio voices, camera network takeovers, 4 endings, 4K animated short film, and a free 45-page bilingual graphic novel.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Quest Mod",
+          "4K Short",
+          "45p Comic",
+          "Open Permissions"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Descargar en Nexus #40625",
+          "label_en": "Nexus Mods #40625",
+          "url": "https://www.nexusmods.com/cyberpunk2077/mods/40625",
+          "primary": true
+        },
+        {
+          "label_es": "Leer Cómic Online",
+          "label_en": "Read Comic Online",
+          "url": "https://0utkast.github.io/comics/#read/netrunners-creed/es/1",
+          "url_en": "https://0utkast.github.io/comics/#read/netrunners-creed/en/1"
+        },
+        {
+          "label_es": "Corto 4K (ES)",
+          "label_en": "4K Short Film (EN)",
+          "url": "https://youtu.be/UQSJNYkupv0",
+          "url_en": "https://youtu.be/uqCXKpVtDrg"
+        },
+        {
+          "label_es": "Tráiler 4K",
+          "label_en": "4K Trailer",
+          "url": "https://youtu.be/G9-wn7kWutw"
+        },
+        {
+          "label_es": "Código en GitHub",
+          "label_en": "GitHub Repo",
+          "url": "https://github.com/0utKast/cyberpunk2077-netrunners-creed"
+        }
+      ],
+      "url": "posts/the-netrunners-creed-v1.html",
+      "body_es_html": "<p>Ya está disponible al completo <strong>El Credo de un Netrunner (<code>v1.0.0</code>)</strong> para el *<em>Juego Base de Cyberpunk 2077 (<code>2.x</code>, cero dependencias de </em>Phantom Liberty<em>)<strong>, lanzado bajo licencia MIT y </strong>Permisos 100 % Abiertos</em>*.</p>\n<h3>Qué incluye este lanzamiento transmedia</h3>\n<ul>\n<li><strong>Campaña jugable de 7 Episodios y 4 Finales:</strong> Recorre junto a Dante «Rastro» Morales todos los distritos y escuelas de netrunning de Night City —Downtown, Charter Hill, Arroyo, Northside (Maelstrom), Club Atlantis en Japantown (Garra de Tigre), Pacifica (Hijos del Vudú), Plaza Corporativa / Konpeki (Arasaka vs. NetWatch) y la bóveda 4K <strong>Codex-0</strong>— con adaptación automática a tu perfil (<strong>Aprendiz</strong> o <strong>Veterano</strong>).</li>\n<li><strong>Doblaje completo (<code>526</code> líneas = <code>263 ES + 263 EN</code>) y lip-sync a 30 FPS:</strong> Voces 100 % originales creadas desde cero sin clonar audio del juego base.</li>\n<li><strong>Recompensas Grado 5++:</strong> Los 4 firmwares icónicos del cyberdeck <strong>Códice-0</strong> (<em>Tormenta</em>, <em>Cortafuegos</em>, <em>NetWatch</em> y <em>Puente Vivo</em>) + el quickhack icónico <strong>Eco del DataKrash</strong>.</li>\n<li><strong>Cortometraje Animado Completo en 4K UHD (Actos I–IV íntegros):</strong> Disponible tanto en <a href=\"https://youtu.be/UQSJNYkupv0\" target=\"_blank\" rel=\"noopener noreferrer\">Español (21:03)</a> como en <a href=\"https://youtu.be/uqCXKpVtDrg\" target=\"_blank\" rel=\"noopener noreferrer\">Inglés (20:14)</a>, además del <a href=\"https://youtu.be/G9-wn7kWutw\" target=\"_blank\" rel=\"noopener noreferrer\">Tráiler Oficial 4K</a>.</li>\n<li><strong>Novela Gráfica Bilingüe de 45 Páginas:</strong> Léela al instante sin descargar nada en <a href=\"https://0utkast.github.io/comics/#read/netrunners-creed/es/1\" target=\"_blank\" rel=\"noopener noreferrer\">0utKast Comics</a> o descarga los archivos <code>PDF</code> / <code>CBZ</code>.</li>\n</ul>",
+      "body_en_html": "<p><strong>The Netrunner&#x27;s Creed (<code>v1.0.0</code>)</strong> is now live for *<em>Cyberpunk 2077 (<code>2.x</code> Base Game — zero </em>Phantom Liberty<em> dependencies)<strong> under the MIT License and </strong>100% Open Permissions</em>*.</p>\n<h3>Everything Included in This Transmedia Launch</h3>\n<ul>\n<li><strong>Full 7-Episode Campaign &amp; 4 Unique Endings:</strong> Team up with Dante &quot;Trace&quot; Morales across Downtown, Charter Hill, Arroyo, Northside (Maelstrom), Japantown&#x27;s Club Atlantis (Tyger Claws), Pacifica (Voodoo Boys), Corporate Plaza / Konpeki Vault (Arasaka vs. NetWatch), and the 4K <strong>Codex-0</strong> Cyberspace Vault — with automatic <strong>Apprentice / Veteran</strong> profile adaptation.</li>\n<li><strong>Full Bilingual Voice Acting (<code>526</code> lines = <code>263 EN + 263 ES</code>) + 30 FPS Lip-Sync:</strong> 100% original synthetic voices designed from scratch with zero sampled vanilla game audio.</li>\n<li><strong>Tier 5++ Endgame Rewards:</strong> Unlock all 4 <strong>Codex-0</strong> Iconic Cyberdeck Firmwares (<em>Storm</em>, <em>Firewall</em>, <em>NetWatch</em>, <em>Living Bridge</em>) + the <strong>DataKrash Echo</strong> Iconic Quickhack.</li>\n<li><strong>Full 4K UHD Animated Short Film (Acts I–IV Seamless Movie):</strong> Watch in <a href=\"https://youtu.be/uqCXKpVtDrg\" target=\"_blank\" rel=\"noopener noreferrer\">English (20:14)</a> or <a href=\"https://youtu.be/UQSJNYkupv0\" target=\"_blank\" rel=\"noopener noreferrer\">Spanish (21:03)</a>, alongside the <a href=\"https://youtu.be/G9-wn7kWutw\" target=\"_blank\" rel=\"noopener noreferrer\">Official 4K Trailer</a>.</li>\n<li><strong>45-Page Bilingual Graphic Novel:</strong> Read immediately online in <a href=\"https://0utkast.github.io/comics/#read/netrunners-creed/en/1\" target=\"_blank\" rel=\"noopener noreferrer\">0utKast Comics</a> or download <code>PDF</code> &amp; <code>CBZ</code> editions.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "Mods",
+        "en": "Mods"
+      }
+    },
+    {
+      "slug": "portal-0utkast-comics",
+      "date": "2026-12-05",
+      "category": "comics",
+      "featured": false,
+      "image": "assets/img/0utkast-comics-portal.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Inaugurado «0utKast Comics»: Nuevo Portal Gratuito con 4 Novelas Gráficas Bilingües (318 Páginas a Color)",
+        "summary": "Lector web en GitHub Pages en modo página única, libro a doble página o scroll vertical en español e inglés, con descarga directa PDF y CBZ de El Credo de un Netrunner, Proyecto Ícaro, Velo Carmesí y Canal Muerto.",
+        "tags": [
+          "0utKast Comics",
+          "GitHub Pages",
+          "Novela Gráfica",
+          "Bilingüe ES/EN"
+        ]
+      },
+      "en": {
+        "title": "Introducing «0utKast Comics»: Free Web Reader Portal Hosting 4 Bilingual Graphic Novels (318 Full-Color Pages)",
+        "summary": "Read all 4 companion graphic novels online in single-page, dual-page book spread, or continuous scroll mode in English & Spanish—plus direct PDF and CBZ downloads via GitHub Releases.",
+        "tags": [
+          "0utKast Comics",
+          "GitHub Pages",
+          "Graphic Novel",
+          "Bilingual"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Abrir 0utKast Comics",
+          "label_en": "Open 0utKast Comics",
+          "url": "https://0utkast.github.io/comics/",
+          "primary": true
+        },
+        {
+          "label_es": "Releases PDF & CBZ",
+          "label_en": "PDF & CBZ Releases",
+          "url": "https://github.com/0utKast/comics/releases/tag/comics-v1.0.0"
+        },
+        {
+          "label_es": "Repositorio GitHub",
+          "label_en": "GitHub Repo",
+          "url": "https://github.com/0utKast/comics"
+        }
+      ],
+      "url": "posts/portal-0utkast-comics.html",
+      "body_es_html": "<p>Estrenamos <strong>0utKast Comics</strong> en <a href=\"https://0utkast.github.io/comics/\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://0utkast.github.io/comics/</code></a>, una biblioteca digital gratuita en español e inglés pensada para leer nuestras novelas gráficas desde el navegador sin descargar archivos pesados.</p>\n<h3>Números disponibles en el estreno (<code>318</code> páginas en WebP optimizado)</h3>\n<ol>\n<li><strong>#04 — El Credo de un Netrunner</strong> (<code>45</code> páginas ES y EN)</li>\n<li><strong>#03 — Proyecto Ícaro: El Fantasma de 2022</strong> (<code>38</code> páginas ES y EN)</li>\n<li><strong>#02 — Velo Carmesí</strong> (<code>38</code> páginas ES y EN)</li>\n<li><strong>#01 — Canal Muerto</strong> (<code>38</code> páginas ES y EN)</li>\n</ol>\n<p>El lector incluye <strong>tres modos de lectura</strong> (<em>1 Página</em>, <em>Libro a Doble Página</em> y <em>Scroll Vertical</em>), cambio instantáneo entre <strong>Español e Inglés</strong> conservando la página actual, índice visual por miniaturas y enlace directo a las ediciones completas en <strong>PDF</strong> y <strong>CBZ</strong>.</p>",
+      "body_en_html": "<p>We just launched <strong>0utKast Comics</strong> at <a href=\"https://0utkast.github.io/comics/\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://0utkast.github.io/comics/</code></a>, a free bilingual digital library built to let anyone read our full-color graphic novels directly in their browser on desktop or mobile.</p>\n<h3>Launch Lineup (<code>318</code> Optimized WebP Pages Total)</h3>\n<ol>\n<li><strong>#04 — The Netrunner&#x27;s Creed</strong> (<code>45</code> pages EN &amp; ES)</li>\n<li><strong>#03 — Project Icarus: The 2022 Ghost</strong> (<code>38</code> pages EN &amp; ES)</li>\n<li><strong>#02 — Crimson Veil</strong> (<code>38</code> pages EN &amp; ES)</li>\n<li><strong>#01 — Dead Channel</strong> (<code>38</code> pages EN &amp; ES)</li>\n</ol>\n<p>The built-in reader supports <strong>Single Page</strong>, <strong>Dual Book Spread</strong>, and <strong>Vertical Scroll</strong> modes, instant <strong>EN ↔ ES</strong> language switching on the exact same page, thumbnail drawer navigation, and direct high-res <strong><code>PDF</code> &amp; <code>CBZ</code></strong> release downloads.</p>",
+      "categoryLabel": {
+        "es": "Cómics",
+        "en": "Comics"
+      }
+    },
+    {
+      "slug": "project-icarus-free-flight",
+      "date": "2026-11-30",
+      "category": "cortos",
+      "featured": false,
+      "image": "assets/img/project-icarus.webp",
+      "youtube_es": "pNofPhQKQyY",
+      "youtube_en": "pNofPhQKQyY",
+      "youtube_trailer": "ZGajwsbr6O8",
+      "es": {
+        "title": "«Proyecto Ícaro: El Fantasma de 2022» — Vuelo Libre Antigravedad, Campaña de 5 Actos y Corto Animado 4K",
+        "summary": "Vuelo 3D silencioso en 1.ª y 3.ª persona (152 huesos y cabeza completa de V), carabina Valquiria-9 con mira Águila-4, Cañón PEM Tifón-5, 282 voces de estudio EN/ES, cómic de 38 págs. y película animada 4K.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Vuelo Antigravedad",
+          "Corto 4K",
+          "Nexus #40116"
+        ]
+      },
+      "en": {
+        "title": "«Project Icarus: The 2022 Ghost» — Silent Antigravity Free Flight, 5-Act Campaign & 4K Short Film",
+        "summary": "True 3D 1P/3P silent flight (custom 152-bone animations + full V head), Valkyrie-9 aerial carbine, Typhoon-5 EMP arm cannon, 282 EN/ES studio voices, 38-page graphic novel, and 20-min 4K animated short film.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Free Flight",
+          "4K Short",
+          "Nexus #40116"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Mod en Nexus #40116",
+          "label_en": "Nexus Mods #40116",
+          "url": "https://www.nexusmods.com/cyberpunk2077/mods/40116",
+          "primary": true
+        },
+        {
+          "label_es": "Leer Cómic 38 pág.",
+          "label_en": "Read 38p Comic",
+          "url": "https://0utkast.github.io/comics/#read/project-icarus/es/1",
+          "url_en": "https://0utkast.github.io/comics/#read/project-icarus/en/1"
+        },
+        {
+          "label_es": "Corto 4K (YouTube)",
+          "label_en": "4K Short Film",
+          "url": "https://youtu.be/pNofPhQKQyY"
+        },
+        {
+          "label_es": "Tráiler 4K",
+          "label_en": "4K Trailer",
+          "url": "https://youtu.be/ZGajwsbr6O8"
+        },
+        {
+          "label_es": "GitHub",
+          "label_en": "GitHub",
+          "url": "https://github.com/0utKast/cyberpunk2077-project-icarus"
+        }
+      ],
+      "url": "posts/project-icarus-free-flight.html",
+      "body_es_html": "<p><strong>Proyecto Ícaro (<code>v1.0.3</code>)</strong> añade un sistema completo de <strong>vuelo libre antigravedad silencioso</strong> en primera y tercera persona junto a una campaña bilingüe de <strong>5 Actos</strong> centrada en la desaparición del ingeniero aeroespacial Dr. Tomás Salgado en junio de 2022.</p>\n<ul>\n<li><strong>Ingeniería sin sobrescribir archivos vanilla:</strong> animaciones propias de 152 huesos, silenciado limpio de pisadas en vuelo (<code>IcarusFlightSilent</code>), transición automática <code>3P → 1P</code> al apuntar y armamento aéreo dedicado (<strong>Valquiria-9 + óptica Águila-4</strong> y <strong>Cañón PEM Tifón-5</strong>).</li>\n<li><strong>Novela Gráfica y Corto Animado 4K:</strong> Disfruta tanto del <a href=\"https://youtu.be/pNofPhQKQyY\" target=\"_blank\" rel=\"noopener noreferrer\">cortometraje animado de 20 min en 4K</a> como de la <a href=\"https://0utkast.github.io/comics/#read/project-icarus/es/1\" target=\"_blank\" rel=\"noopener noreferrer\">novela gráfica completa de 38 páginas</a>.</li>\n</ul>",
+      "body_en_html": "<p><strong>Project Icarus (<code>v1.0.3</code>)</strong> brings <strong>true silent 3D antigravity free flight</strong> (FPP + 3 TPP distances) alongside a complete voiced <strong>5-Act narrative campaign</strong> uncovered from Dr. Tomás Salgado&#x27;s June 2022 pre-DataKrash distress signal.</p>\n<ul>\n<li><strong>Clean Modular REDengine 4 Engineering:</strong> Custom 152-bone animations, silenced airborne footsteps (<code>IcarusFlightSilent</code>), smooth <code>3P → 1P</code> ADS aiming, and aerial arsenal (<strong>Valkyrie-9 with Eagle-4 zoom</strong> &amp; <strong>Typhoon-5 EMP Arm Cannon</strong>).</li>\n<li><strong>4K Short Film &amp; 38-Page Comic:</strong> Watch the <a href=\"https://youtu.be/pNofPhQKQyY\" target=\"_blank\" rel=\"noopener noreferrer\">20-minute 4K animated short film</a> or read the <a href=\"https://0utkast.github.io/comics/#read/project-icarus/en/1\" target=\"_blank\" rel=\"noopener noreferrer\">38-page graphic novel online</a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "Cortos 4K",
+        "en": "4K Shorts"
+      }
+    },
+    {
+      "slug": "mod-a-comic-4k-ia-local",
+      "date": "2026-11-30",
+      "category": "ia-cursos",
+      "featured": false,
+      "image": "assets/img/ai-comics-pipeline.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "De Mod de Videojuego a Cómic 4K con IA Local: Portal, Código del Pipeline y Guía PDF Completa",
+        "summary": "Cómo producimos novelas gráficas completas en local (SDXL 1.0 + ControlNet Canny + LoRA + Playwright + PyMuPDF) a partir de tus propias capturas, con código abierto, visualizador interactivo y tutorial PDF.",
+        "tags": [
+          "IA Local",
+          "SDXL ControlNet",
+          "Curso & Guía",
+          "Open Source"
+        ]
+      },
+      "en": {
+        "title": "From Video Game Mod to 4K Graphic Novel with Local AI: Open-Source Pipeline & PDF Guide",
+        "summary": "Inside the local generative workflow powering our bilingual comics (SDXL 1.0 + ControlNet Canny + Playwright + PyMuPDF): full reproducible Python pipeline, interactive code spotlight, and PDF tutorial.",
+        "tags": [
+          "Local AI",
+          "SDXL ControlNet",
+          "Guide & Pipeline",
+          "Open Source"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Portal Tutorial Interactivo",
+          "label_en": "Interactive Tutorial Site",
+          "url": "https://0utkast.github.io/antigravity-ai-comics-from-mods/",
+          "primary": true
+        },
+        {
+          "label_es": "Código en GitHub",
+          "label_en": "GitHub Repo",
+          "url": "https://github.com/0utKast/antigravity-ai-comics-from-mods"
+        }
+      ],
+      "url": "posts/mod-a-comic-4k-ia-local.html",
+      "body_es_html": "<p>El repositorio <strong><code>antigravity-ai-comics-from-mods</code></strong> documenta paso a paso todo el flujo técnico que utilizamos para convertir escenas de nuestros mods en novelas gráficas completas a todo color en <strong>100 % ejecución local</strong> sin cuotas por viñeta.</p>\n<ul>\n<li><strong>Estilizado Nivel B sin perder composición:</strong> Extracción automática de <em>frames</em> clave, estilizado con <code>SDXL + ControlNet Canny</code> respetando rostros y encuadres, bocadillos vectoriales y maquetado HTML multipatrón en <strong>Playwright</strong> exportado a <strong>PDF</strong> y <strong>CBZ</strong>.</li>\n<li>Incluye portal web didáctico en <a href=\"https://0utkast.github.io/antigravity-ai-comics-from-mods/\" target=\"_blank\" rel=\"noopener noreferrer\"><code>0utkast.github.io/antigravity-ai-comics-from-mods/</code></a>, visualizador paso a paso y guía descargable en PDF.</li>\n</ul>",
+      "body_en_html": "<p>The <strong><code>antigravity-ai-comics-from-mods</code></strong> repository documents our end-to-end local production pipeline for turning real in-game mod scenes into full-color bilingual graphic novels at <strong>zero per-panel cloud cost</strong>.</p>\n<ul>\n<li><strong>Consistent Level-B Ink &amp; Cel Pipeline:</strong> Timestamped frame extraction, <code>SDXL + ControlNet Canny</code> stylization, crisp vector speech balloons, responsive multi-layout HTML rendering via <strong>Playwright</strong>, and automated <strong><code>PDF</code> / <code>CBZ</code></strong> export.</li>\n<li>Includes the interactive web portal at <a href=\"https://0utkast.github.io/antigravity-ai-comics-from-mods/\" target=\"_blank\" rel=\"noopener noreferrer\"><code>0utkast.github.io/antigravity-ai-comics-from-mods/</code></a>, code spotlight viewer, and downloadable PDF tutorial.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
+    {
+      "slug": "crimson-veil-dead-channel",
+      "date": "2026-11-27",
+      "category": "mods",
+      "featured": false,
+      "image": "assets/img/crimson-veil.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": "97ip0hhgN1c",
+      "es": {
+        "title": "«Velo Carmesí» y «Canal Muerto»: Dos Expansiones Completas para Cyberpunk 2077 Ya con Cómics Web",
+        "summary": "Misty Olszewski contra El Coro Pálido (410 voces EN/ES, Tarot Codeware, emisores UV 365 nm) y la saga analógica de Canal Muerto v2.1.1 (500 voces, 22 archivos CRT 4K, SimStim HUD), ambas legibles online.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Velo Carmesí",
+          "Canal Muerto",
+          "Cómics"
+        ]
+      },
+      "en": {
+        "title": "«Crimson Veil» & «Dead Channel»: Two Full Cyberpunk 2077 Expansions Now with Online Web Comics",
+        "summary": "Misty Olszewski's techno-occult investigation (410 EN/ES voices, 365 nm UV combat) and Dead Channel v2.1.1's 1984 analog saga (500 voices, 22 4K CRT dossiers, SimStim HUD)—both playable and readable online.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Crimson Veil",
+          "Dead Channel",
+          "Web Comics"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Velo Carmesí (Nexus #39814)",
+          "label_en": "Crimson Veil (#39814)",
+          "url": "https://www.nexusmods.com/cyberpunk2077/mods/39814",
+          "primary": true
+        },
+        {
+          "label_es": "Canal Muerto (Nexus #39478)",
+          "label_en": "Dead Channel (#39478)",
+          "url": "https://www.nexusmods.com/cyberpunk2077/mods/39478"
+        },
+        {
+          "label_es": "Cómic Velo Carmesí",
+          "label_en": "Crimson Veil Comic",
+          "url": "https://0utkast.github.io/comics/#read/crimson-veil/es/1",
+          "url_en": "https://0utkast.github.io/comics/#read/crimson-veil/en/1"
+        },
+        {
+          "label_es": "Cómic Canal Muerto",
+          "label_en": "Dead Channel Comic",
+          "url": "https://0utkast.github.io/comics/#read/dead-channel/es/1",
+          "url_en": "https://0utkast.github.io/comics/#read/dead-channel/en/1"
+        }
+      ],
+      "url": "posts/crimson-veil-dead-channel.html",
+      "body_es_html": "<p>Tanto <strong>Velo Carmesí (<code>v0.9.1</code>)</strong> como <strong>Canal Muerto (<code>v2.1.1</code>)</strong> forman parte del archivo jugable 100 % compatible con el <strong>Juego Base 2.x</strong> y acaban de estrenar sus novelas gráficas de 38 páginas en nuestro portal web gratuito.</p>\n<ul>\n<li><strong>Velo Carmesí (<a href=\"https://www.nexusmods.com/cyberpunk2077/mods/39814\" target=\"_blank\" rel=\"noopener noreferrer\">Nexus #39814</a> · <a href=\"https://youtu.be/97ip0hhgN1c\" target=\"_blank\" rel=\"noopener noreferrer\">Tráiler 4K</a>):</strong> Investigación tecno-ocultista en 3 partes protagonizada junto a <strong>Misty Olszewski</strong> contra el culto biomédico <em>El Coro Pálido</em>, con mecánicas UV de 365 nm, Tarot interactivo en Codeware y <code>410</code> líneas dobladas EN/ES.</li>\n<li><strong>Canal Muerto (<a href=\"https://www.nexusmods.com/cyberpunk2077/mods/39478\" target=\"_blank\" rel=\"noopener noreferrer\">Nexus #39478</a> · <a href=\"https://youtu.be/taogYMiLWqQ\" target=\"_blank\" rel=\"noopener noreferrer\">Tráiler 4K</a>):</strong> Expansión de 4 Actos + Fase 0 inspirada en el ciberpunk cableado de los años 80, con apagón inalámbrico real, <code>22</code> expedientes CRT de fósforo verde en 4K, monitor coaxial SimStim <code>440×440</code>, <code>500</code> clips de voz y <code>5</code> armas icónicas.</li>\n</ul>",
+      "body_en_html": "<p>Both <strong>Crimson Veil (<code>v0.9.1</code>)</strong> and <strong>Dead Channel (<code>v2.1.1</code>)</strong> are 100% Base Game <code>2.x</code> compatible expansions (<code>0 ep1</code>) and now feature full 38-page graphic novel adaptations on <strong>0utKast Comics</strong>.</p>\n<ul>\n<li><strong>Crimson Veil (<a href=\"https://www.nexusmods.com/cyberpunk2077/mods/39814\" target=\"_blank\" rel=\"noopener noreferrer\">Nexus #39814</a> · <a href=\"https://youtu.be/97ip0hhgN1c\" target=\"_blank\" rel=\"noopener noreferrer\">4K Trailer</a>):</strong> A 3-part techno-occult investigation starring <strong>Misty Olszewski</strong> vs. <em>The Pale Chorus</em>, with 365 nm UV combat mechanics, Codeware Tarot UI, and <code>410</code> bilingual EN/ES studio voice lines.</li>\n<li><strong>Dead Channel (<a href=\"https://www.nexusmods.com/cyberpunk2077/mods/39478\" target=\"_blank\" rel=\"noopener noreferrer\">Nexus #39478</a> · <a href=\"https://youtu.be/taogYMiLWqQ\" target=\"_blank\" rel=\"noopener noreferrer\">4K Trailer</a>):</strong> Phase 0 + 4-Act wired 1984 cyberpunk campaign with true wireless blackout corridors, <code>22</code> 4K green-phosphor CRT dossiers, <code>440×440</code> SimStim HUD, <code>500</code> voice lines, and <code>5</code> iconic weapons.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "Mods",
+        "en": "Mods"
+      }
+    },
+    {
+      "slug": "antigravity-memoria-y-cursos-ia",
+      "date": "2026-11-18",
+      "category": "ia-cursos",
+      "featured": false,
+      "image": "assets/img/antigravity-ai-courses.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Ecosistema Open Source de IA Local y Cursos Técnicos: Memoria L0–L3, Agent Harnesses, WebGPU y Kokoro",
+        "summary": "Recopilación de repositorios abiertos para ingeniería con agentes IA y GPU local: plugin de Memoria Persistente L0–L3, curso de Arneses para Agentes, WebGPU/WGSL y lector de PDFs acelerado con Kokoro-82M.",
+        "tags": [
+          "IA & Cursos",
+          "Memoria L0-L3",
+          "WebGPU",
+          "Open Source"
+        ]
+      },
+      "en": {
+        "title": "Open-Source Local AI & Engineering Courses: L0–L3 Persistent Memory, Agent Harnesses, WebGPU & Kokoro",
+        "summary": "Explore our open-source AI engineering and GPU projects on GitHub: Local-First L0–L3 Persistent Memory plugin for Antigravity, Agent Harness Engineering course, WebGPU/WGSL workshop, and Kokoro AI Voice Reader.",
+        "tags": [
+          "AI & Courses",
+          "L0-L3 Memory",
+          "WebGPU",
+          "Open Source"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Memoria Persistente L0–L3",
+          "label_en": "L0-L3 Persistent Memory",
+          "url": "https://github.com/0utKast/antigravity-persistent-memory",
+          "primary": true
+        },
+        {
+          "label_es": "Curso Arneses de Agentes",
+          "label_en": "Agent Harnesses Course",
+          "url": "https://github.com/0utKast/curso-arneses-agentes-ia"
+        },
+        {
+          "label_es": "Curso WebGPU & WGSL",
+          "label_en": "WebGPU & WGSL Course",
+          "url": "https://github.com/0utKast/curso-webgpu-wgsl"
+        },
+        {
+          "label_es": "Kokoro AI Voice Reader",
+          "label_en": "Kokoro AI Voice Reader",
+          "url": "https://github.com/0utKast/kokoro-ai-voice-reader"
+        }
+      ],
+      "url": "posts/antigravity-memoria-y-cursos-ia.html",
+      "body_es_html": "<p>Además del modding narrativo, publicamos herramientas y cursos técnicos abiertos centrados en <strong>IA local soberana</strong>, rendimiento en <strong>WebGPU</strong> y flujos reproducibles con agentes:</p>\n<ul>\n<li><strong><code>antigravity-persistent-memory</code>:</strong> Plugin en 4 capas (<code>L0–L3</code>) basado en diarios Markdown bajo Git, índice <code>SQLite FTS5 / BM25</code> por MCP y compuerta anti-envenenamiento (<code>PROVISIONAL → VERIFIED</code>), acompañado de un caso práctico, laboratorio 16:9 y guía PDF.</li>\n<li><strong><code>curso-arneses-agentes-ia</code>:</strong> Curso completo de ingeniería de arneses (<em>Agent Harnesses</em>) para orquestar agentes de código y verificación en entornos reales.</li>\n<li><strong><code>curso-webgpu-wgsl</code> y <code>kokoro-ai-voice-reader</code>:</strong> Talleres de arquitectura de GPU y <em>compute shaders</em> en WGSL junto a un lector local de documentos con síntesis neuronal <strong>Kokoro-82M</strong> acelerada por WebGPU.</li>\n</ul>",
+      "body_en_html": "<p>Alongside our narrative game expansions, we publish open-source tools and technical courses focused on <strong>local-first AI agents</strong>, <strong>WebGPU shaders</strong>, and reproducible engineering:</p>\n<ul>\n<li><strong><code>antigravity-persistent-memory</code>:</strong> 4-layer (<code>L0–L3</code>) local-first persistent memory plugin built with Git Markdown diaries, <code>SQLite FTS5 / BM25</code> MCP search, and an anti-poisoning verification gate, paired with an interactive 16:9 lab &amp; PDF.</li>\n<li><strong><code>curso-arneses-agentes-ia</code>:</strong> Complete Agent Harness Engineering curriculum for designing reliable tool loops, sandboxes, and verification pipelines.</li>\n<li><strong><code>curso-webgpu-wgsl</code> &amp; <code>kokoro-ai-voice-reader</code>:</strong> Full WebGPU / WGSL compute shader workshops plus a local PDF/document voice reader powered by <strong>Kokoro-82M</strong> on WebGPU.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
+    {
+      "slug": "coleccion-mods-fallout4",
+      "date": "2026-11-16",
+      "category": "herramientas",
+      "featured": false,
+      "image": "assets/img/fallout4-collection.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Serie Fallout 4 y Curso de Ingeniería de Modding: Project Astro-Cosmos, Vault 13 y Lucy MacLean IA",
+        "summary": "Vuelo 3D real con 714 animaciones Havok HKX, recreación del Fallout 1 de 1997 dentro de Fallout 4, acompañante neuronal 100 % local y curso de ingeniería binaria ESP/BA2 de cero a producción.",
+        "tags": [
+          "Fallout 4",
+          "Modding",
+          "Vuelo 3D",
+          "Curso Ingeniería"
+        ]
+      },
+      "en": {
+        "title": "Fallout 4 Mod Collection & Modding Engineering Course: Astro-Cosmos, Vault 13 & Lucy MacLean AI",
+        "summary": "True 3D superhero free flight (8 regimes, 714 Havok HKX anims), Fallout 1 (1997) recreated inside Fallout 4, 100% local AI companion Lucy MacLean, and binary ESP/BA2 engineering course (Chapters 00–06).",
+        "tags": [
+          "Fallout 4",
+          "Modding",
+          "3D Flight",
+          "Engineering Course"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Curso Modding Fallout",
+          "label_en": "Fallout Modding Course",
+          "url": "https://github.com/0utKast/fallout-modding-course",
+          "primary": true
+        },
+        {
+          "label_es": "Project Astro-Cosmos",
+          "label_en": "Project Astro-Cosmos",
+          "url": "https://github.com/0utKast/fallout4-project-astro-cosmos"
+        },
+        {
+          "label_es": "Vault 13 Chronicles",
+          "label_en": "Vault 13 Chronicles",
+          "url": "https://github.com/0utKast/fallout4-vault13-chronicles"
+        },
+        {
+          "label_es": "Lucy MacLean IA",
+          "label_en": "Lucy MacLean AI",
+          "url": "https://github.com/0utKast/fallout4-lucy-ai-companion"
+        }
+      ],
+      "url": "posts/coleccion-mods-fallout4.html",
+      "body_es_html": "<p>Toda nuestra línea anterior para *<em>Fallout 4 (<code>1.10.163</code> y </em>Next-Gen<em>, <code>0 CC</code>)</em>* y su curso técnico completo siguen disponibles en GitHub con código fuente, activos PBR/Havok y documentación bilingüe:</p>\n<ul>\n<li><strong>Fallout Modding Engineering from Scratch (<code>Capítulos 00–06</code>):</strong> Arquitectura binaria <code>ESP/BA2</code>, pipelines 3D PBR/Havok, Papyrus, orquestación con agentes IA, 14 laboratorios interactivos HTML y PDFs en español e inglés.</li>\n<li><strong>Project Astro-Cosmos:</strong> Vuelo libre 3D real en 8 regímenes (<code>714</code> animaciones Havok HKX), 4 trajes PBR y armas aéreas.</li>\n<li><strong>Vault 13 Chronicles (2161):</strong> Recreación independiente de <em>Fallout 1 (1997)</em> dentro de <em>Fallout 4</em> con mapa Pip-Boy 1:1 del sur de California, radio Hub 84.5 y los 6 encuentros especiales.</li>\n<li><strong>Lucy MacLean (Refugio 33):</strong> Compañera con IA generativa y voz neuronal <strong>100 % local</strong> sin nube ni costes por consulta.</li>\n</ul>",
+      "body_en_html": "<p>Our complete *<em>Fallout 4 (<code>1.10.163</code> &amp; </em>Next-Gen<em>, <code>0 CC</code>)</em>* modding series and engineering course remain available open source on GitHub:</p>\n<ul>\n<li><strong>Fallout Modding Engineering from Scratch (<code>Chapters 00–06</code>):</strong> Binary <code>ESP/BA2</code> architecture, 3D PBR/Havok pipelines, Papyrus, AI agent orchestration, 14 interactive HTML labs, and bilingual PDFs.</li>\n<li><strong>Project Astro-Cosmos:</strong> True 3D superhero free flight across 8 flight regimes (<code>714</code> Havok HKX animations), 4 custom PBR suits, and aerial weapons.</li>\n<li><strong>Vault 13 Chronicles (2161):</strong> Standalone recreation of <em>Fallout 1 (1997)</em> inside <em>Fallout 4</em> with a 1:1 Southern California Pip-Boy map, Hub Radio 84.5, and all 6 Special Encounters.</li>\n<li><strong>Lucy MacLean (Vault 33):</strong> 100% local generative AI &amp; neural voice companion with zero cloud API fees.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "Otros Juegos",
+        "en": "Other Games"
+      }
+    }
+  ]
+}

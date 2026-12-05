@@ -1,0 +1,383 @@
+{
+  "updatedAt": "2026-12-05T10:03:52Z",
+  "count": 29,
+  "repos": [
+    {
+      "name": "comics",
+      "url": "https://github.com/0utKast/comics",
+      "homepage": "",
+      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-05",
+      "topics": [
+        "bilingual",
+        "comic-reader",
+        "comics",
+        "cyberpunk2077",
+        "github-pages",
+        "graphic-novel",
+        "open-permissions"
+      ]
+    },
+    {
+      "name": "cyberpunk2077-netrunners-creed",
+      "url": "https://github.com/0utKast/cyberpunk2077-netrunners-creed",
+      "homepage": "",
+      "description": "The Netrunner's Creed / El Credo de un Netrunner (v1.0.0) - 7-Episode Bilingual Campaign (526 EN/ES Voices, 30 FPS Lip-Sync), Camera Takeovers, 4 Endings, 4K Cyberspace, Codex-0 Tier 5++ Decks, 45-Page Graphic Novel & 4K Animated Short Film for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-05",
+      "topics": [
+        "archivexl",
+        "audioware",
+        "cyber-engine-tweaks",
+        "cyberpunk-2077-mod",
+        "cyberpunk2077",
+        "graphic-novel",
+        "netrunner",
+        "open-permissions",
+        "redscript",
+        "tweakxl"
+      ]
+    },
+    {
+      "name": "antigravity-ai-comics-from-mods",
+      "url": "https://github.com/0utKast/antigravity-ai-comics-from-mods",
+      "homepage": "",
+      "description": "De Mod de Videojuego a Comic 4K con IA Local (Antigravity + Gemini 4 Neon High + SDXL ControlNet LoRA): Portal Web, 6 Novelas Graficas HTML Bilingues (ES/EN), Codigo del Pipeline, Visualizador Code Spotlight y Guia PDF",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2026-11-30",
+      "topics": []
+    },
+    {
+      "name": "cyberpunk2077-project-icarus",
+      "url": "https://github.com/0utKast/cyberpunk2077-project-icarus",
+      "homepage": "https://youtu.be/ZGajwsbr6O8",
+      "description": "Project Icarus: The 2022 Ghost (v1.0.0) — Silent Antigravity Free Flight (1P/3P, Custom 152-Bone Anims, Full V Head), 5-Act Bilingual Campaign (282 EN & ES Studio Voices), Aerial Arsenal & 38-Page Graphic Novel (PDF & CBZ) for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)",
+      "language": "Redscript",
+      "stars": 0,
+      "pushedAt": "2026-11-30",
+      "topics": []
+    },
+    {
+      "name": "cyberpunk2077-dead-channel",
+      "url": "https://github.com/0utKast/cyberpunk2077-dead-channel",
+      "homepage": "",
+      "description": "Dead Channel / Canal Muerto (v1.0.0) — Standalone Fully Voiced 4-Act Wired Cyberpunk Quest Expansion for Cyberpunk 2077 (2.x Base Game Compatible, 404 EN & ES Voice Lines, 1984 CRT Archive, 440x440 SimStim HUD, 5 Iconic Weapons, 3 RPG Endings, 100% Open Permissions)",
+      "language": "Redscript",
+      "stars": 0,
+      "pushedAt": "2026-11-27",
+      "topics": [
+        "archivexl",
+        "audioware",
+        "cyber-engine-tweaks",
+        "cyberpunk-2077",
+        "cyberpunk2077",
+        "cyberpunk2077-mods",
+        "neuromancer",
+        "nexusmods",
+        "open-source",
+        "quest-mod",
+        "redscript",
+        "tweakxl"
+      ]
+    },
+    {
+      "name": "cyberpunk2077-crimson-veil",
+      "url": "https://github.com/0utKast/cyberpunk2077-crimson-veil",
+      "homepage": "",
+      "description": "Cyberpunk 2077 2.x standalone bilingual (EN & ES) techno-occult narrative expansion starring Misty Olszewski & V vs. The Pale Chorus (Prologue + Act I + Act II, 3 endings, 410 voices, 30 FPS JALI lip-sync, and Illustrated Novella)",
+      "language": "Redscript",
+      "stars": 0,
+      "pushedAt": "2026-11-27",
+      "topics": [
+        "archivexl",
+        "audioware",
+        "bilingual",
+        "cyberpunk-2077-mod",
+        "cyberpunk2077",
+        "open-permissions",
+        "redscript",
+        "tweakxl"
+      ]
+    },
+    {
+      "name": "cyberpunk2077-sparky-protocol",
+      "url": "https://github.com/0utKast/cyberpunk2077-sparky-protocol",
+      "homepage": "",
+      "description": "SPARKY Protocol / Protocolo C.H.I.S.P.A. — Standalone Voiced Kiroshi AI Companion & 6-Episode Quest Campaign for Cyberpunk 2077 (2.x Base Game Compatible, 144 Studio Voice Lines EN & ES, 6 Iconic Weapons, 3 RPG Endings, 100% Open Permissions)",
+      "language": "Redscript",
+      "stars": 0,
+      "pushedAt": "2026-11-21",
+      "topics": [
+        "ai-companion",
+        "archivexl",
+        "audioware",
+        "cyberpunk-2077",
+        "cyberpunk2077",
+        "modding",
+        "nexus-mods",
+        "open-source",
+        "redscript",
+        "tweakxl"
+      ]
+    },
+    {
+      "name": "antigravity-persistent-memory",
+      "url": "https://github.com/0utKast/antigravity-persistent-memory",
+      "homepage": "https://0utkast.github.io/antigravity-persistent-memory/",
+      "description": "Local-First 4-Layer Persistent Memory Plugin (L0-L3) for Antigravity AI Agents (Markdown Git Diaries, SQLite FTS5/BM25 MCP, Anti-Poisoning Gate, 24KB/20k-Token Guards) + Practical Modding Case Study, 16:9 Interactive Lab & PDF",
+      "language": "Python",
+      "stars": 1,
+      "pushedAt": "2026-11-18",
+      "topics": [
+        "ai-agents",
+        "context-engineering",
+        "local-first",
+        "mcp-server",
+        "persistent-memory",
+        "sqlite-fts5"
+      ]
+    },
+    {
+      "name": "fallout-modding-course",
+      "url": "https://github.com/0utKast/fallout-modding-course",
+      "homepage": "https://0utkast.github.io/fallout-modding-course/",
+      "description": "Fallout Modding Engineering from Scratch (ES & EN, Chapters 00-06): Binary ESP/BA2 Architecture, 3D PBR/Havok Pipelines, Papyrus, AI Agent Orchestration, 14 Interactive HTML Labs & PDFs",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2026-11-16",
+      "topics": [
+        "ai-agents",
+        "blender-python",
+        "creation-engine",
+        "fallout-modding",
+        "fallout4",
+        "game-engineering",
+        "modding",
+        "papyrus"
+      ]
+    },
+    {
+      "name": "fallout4-project-astro-cosmos",
+      "url": "https://github.com/0utKast/fallout4-project-astro-cosmos",
+      "homepage": "",
+      "description": "Project Astro-Cosmos / Proyecto Astro-Cosmos — True 3D Superhero Free Flight (8 Regimes, 714 Havok HKX), 4 Custom 3D PBR Suits & Aerial Weapons, and Voiced Underground Studio Orbit-7 Campaign for Fallout 4 (1.10.163 & Next-Gen, 0 CC, EN & ES)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-11-16",
+      "topics": []
+    },
+    {
+      "name": "fallout4-vault13-chronicles",
+      "url": "https://github.com/0utKast/fallout4-vault13-chronicles",
+      "homepage": "",
+      "description": "Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-11-15",
+      "topics": [
+        "creation-engine",
+        "fallout-1",
+        "fallout-4",
+        "fallout-mods",
+        "open-source-modding",
+        "papyrus",
+        "python",
+        "rpg",
+        "worldspace"
+      ]
+    },
+    {
+      "name": "fallout4-lucy-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
+      "homepage": "",
+      "description": "Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-11-06",
+      "topics": [
+        "ai-companion",
+        "fallout-4-mod",
+        "fallout4",
+        "generative-ai",
+        "kokoro-tts",
+        "local-ai",
+        "ollama",
+        "rag"
+      ]
+    },
+    {
+      "name": "curso-arneses-agentes-ia",
+      "url": "https://github.com/0utKast/curso-arneses-agentes-ia",
+      "homepage": "",
+      "description": "Curso Completo de Ingeniería de Arneses para Agentes de IA (Agent Harnesses & Harness Engineering): Talleres en Python, Visualizadores Interactivos HTML, PDFs, Notebooks Colab y Bibliografía",
+      "language": "HTML",
+      "stars": 2,
+      "pushedAt": "2026-11-05",
+      "topics": []
+    },
+    {
+      "name": "oreilly-pulse-webgpu",
+      "url": "https://github.com/0utKast/oreilly-pulse-webgpu",
+      "homepage": "",
+      "description": "Centro de Inteligencia Local-First para O'Reilly Learning y O'Reilly Radar con Cliente MCP, SQLite FTS5, Ollama/Gemma 4 y WebGPU/WGSL",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-10-29",
+      "topics": []
+    },
+    {
+      "name": "feedly-local-webgpu",
+      "url": "https://github.com/0utKast/feedly-local-webgpu",
+      "homepage": "",
+      "description": "Lector de feeds RSS/Atom y alertas de búsqueda local estilo Feedly con WebGPU/WGSL y SQLite FTS5",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-10-26",
+      "topics": []
+    },
+    {
+      "name": "kokoro-ai-voice-reader",
+      "url": "https://github.com/0utKast/kokoro-ai-voice-reader",
+      "homepage": "",
+      "description": "Lector inteligente de PDFs, libros y textos con voces Kokoro-82M aceleradas por WebGPU en local. Streaming instantáneo y exportación MP3.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-10-15",
+      "topics": []
+    },
+    {
+      "name": "Jev_AI",
+      "url": "https://github.com/0utKast/Jev_AI",
+      "homepage": "",
+      "description": "Curso completo, cuadernos Google Colab y guía bibliográfica sobre Jev (TypeSafe AI), Modelos System One y RLCD",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "pushedAt": "2026-10-14",
+      "topics": []
+    },
+    {
+      "name": "curso-webgpu-wgsl",
+      "url": "https://github.com/0utKast/curso-webgpu-wgsl",
+      "homepage": "",
+      "description": "Curso completo de WebGPU y WGSL: Arquitectura de GPUs, Compute Shaders, Pipeline Gráfico y Talleres Prácticos",
+      "language": "Python",
+      "stars": 2,
+      "pushedAt": "2026-10-06",
+      "topics": []
+    },
+    {
+      "name": "vaultclip-ai-extension",
+      "url": "https://github.com/0utKast/vaultclip-ai-extension",
+      "homepage": "",
+      "description": "Chrome Extension (Manifest V3) for Local AI Web Clipping, Entity Linking & Obsidian Vault Knowledge Management via File System Access API",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-09-12",
+      "topics": []
+    },
+    {
+      "name": "catastro-sig-extension",
+      "url": "https://github.com/0utKast/catastro-sig-extension",
+      "homepage": "",
+      "description": "Chrome Extension (Manifest V3) for Spanish Cadastre (DGC) GIS & IGN PNOA High-Res Aerial Orthophoto Viewer",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-09-07",
+      "topics": []
+    },
+    {
+      "name": "transparent-video-studio",
+      "url": "https://github.com/0utKast/transparent-video-studio",
+      "homepage": "",
+      "description": "Chrome Extension (Manifest V3) for Real-Time Video Background Removal, WebGPU Matting Shaders & Alpha WebM VP9 Export",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-09-05",
+      "topics": []
+    },
+    {
+      "name": "videofx-studio",
+      "url": "https://github.com/0utKast/videofx-studio",
+      "homepage": "",
+      "description": "Chrome Extension (Manifest V3) for Hardware-Accelerated Video Processing with WebGPU WGSL Shaders & WASM SIMD at 60+ FPS",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2026-09-05",
+      "topics": []
+    },
+    {
+      "name": "medisummary-studio",
+      "url": "https://github.com/0utKast/medisummary-studio",
+      "homepage": "",
+      "description": "Chrome Extension (Manifest V3) for Zero-Knowledge Medical Triage, Clinical Entity Extraction & SOAP Summarization with Gemini Nano",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2026-09-05",
+      "topics": []
+    },
+    {
+      "name": "edge-compute-studio",
+      "url": "https://github.com/0utKast/edge-compute-studio",
+      "homepage": "",
+      "description": "Chrome Extension (Manifest V3) for Client-Side Edge Compute, WebGPU WGSL Shaders, WASM SIMD & Gemini Nano Prompt API",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2026-09-05",
+      "topics": []
+    },
+    {
+      "name": "telegram_mini_app",
+      "url": "https://github.com/0utKast/telegram_mini_app",
+      "homepage": "",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 3,
+      "pushedAt": "2026-08-24",
+      "topics": []
+    },
+    {
+      "name": "got-mapa-interactivo-es",
+      "url": "https://github.com/0utKast/got-mapa-interactivo-es",
+      "homepage": "",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-08-10",
+      "topics": []
+    },
+    {
+      "name": "proyecto_libro_paris",
+      "url": "https://github.com/0utKast/proyecto_libro_paris",
+      "homepage": "",
+      "description": "",
+      "language": "Typst",
+      "stars": 0,
+      "pushedAt": "2026-05-26",
+      "topics": []
+    },
+    {
+      "name": "flutter_antigravity",
+      "url": "https://github.com/0utKast/flutter_antigravity",
+      "homepage": "",
+      "description": "",
+      "language": "C++",
+      "stars": 0,
+      "pushedAt": "2026-03-17",
+      "topics": []
+    },
+    {
+      "name": "proyecto_agente_qwen_adk",
+      "url": "https://github.com/0utKast/proyecto_agente_qwen_adk",
+      "homepage": "",
+      "description": "",
+      "language": "Python",
+      "stars": 9,
+      "pushedAt": "2026-03-04",
+      "topics": []
+    }
+  ]
+}

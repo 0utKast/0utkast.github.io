@@ -1,0 +1,46 @@
+name: Auto-Update Newsroom & GitHub Radar
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "content/**"
+      - "scripts/**"
+      - "assets/**"
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild static portal, RSS, and live GitHub repository radar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/build_site.py
+
+      - name: Commit updated build artifacts if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ posts/ feed.xml sitemap.xml
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-refresh newsroom, RSS, and live GitHub radar"
+            git push
+          else
+            echo "No changes to commit."
+          fi
