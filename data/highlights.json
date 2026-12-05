@@ -1,7 +1,58 @@
 {
-  "updatedAt": "2026-12-05T12:34:40Z",
-  "count": 1,
+  "updatedAt": "2026-12-05T19:16:45Z",
+  "count": 2,
   "highlights": [
+    {
+      "slug": "bitcraft-online-open-source",
+      "date": "2026-12-05",
+      "source": "MMORPG.com",
+      "source_url": "https://www.mmorpg.com/news/bitcraft-online-keeps-promise-to-open-source-nearly-everything-in-the-game-2000139426",
+      "topic": "open-source",
+      "image": "assets/img/highlights/bitcraft-open-source.webp",
+      "es": {
+        "title": "BitCraft Online abre su código casi al completo: qué podemos aprender para NPCs generativos con Qwen 4 y qué prohíbe su licencia",
+        "summary": "Clockwork Labs publica en GitHub el cliente Unity, el servidor MMORPG en Rust/SpacetimeDB y sus servicios de bots y NPCs bajo Apache 2.0, pero mantiene sus assets artísticos y marca bajo una licencia comunitaria restrictiva.",
+        "note": "Lo dejamos apuntado en nuestra hoja de ruta para profundizar más adelante: combinar un mundo persistente local como este con Qwen 4 abre una vía muy prometedora para crear NPCs realmente generativos e interactivos con comportamiento propio, mucho más allá de los diálogos clásicos.",
+        "tags": [
+          "BitCraft",
+          "Open Source",
+          "Apache 2.0",
+          "SpacetimeDB",
+          "Qwen 4"
+        ]
+      },
+      "en": {
+        "title": "BitCraft Online Open-Sources Nearly Its Entire Stack: Learning Value for Qwen 4 Generative NPCs & Real License Limits",
+        "summary": "Clockwork Labs releases the Unity client, Rust/SpacetimeDB MMO server, and bot/NPC services under Apache 2.0 on GitHub—while keeping art assets, world data, and branding under a restrictive community license.",
+        "note": "Bookmarked on our roadmap to explore further later: pairing a local persistent world like this with Qwen 4 opens a promising path toward truly generative, interactive NPCs that act autonomously in the world—far beyond classic scripted dialogues.",
+        "tags": [
+          "BitCraft",
+          "Open Source",
+          "Apache 2.0",
+          "SpacetimeDB",
+          "Qwen 4"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Repositorio BitCraftPublic (GitHub)",
+          "label_en": "BitCraftPublic Repo (GitHub)",
+          "url": "https://github.com/clockworklabs/BitCraftPublic"
+        },
+        {
+          "label_es": "Motor SpacetimeDB (GitHub)",
+          "label_en": "SpacetimeDB Engine (GitHub)",
+          "url": "https://github.com/clockworklabs/SpacetimeDB"
+        }
+      ],
+      "url": "highlights/bitcraft-online-open-source.html",
+      "body_es_html": "<p>Clockwork Labs ha cumplido su promesa de publicar en abierto casi toda la pila técnica de <strong>BitCraft Online</strong> en <a href=\"https://github.com/clockworklabs/BitCraftPublic\" target=\"_blank\" rel=\"noopener noreferrer\">clockworklabs/BitCraftPublic</a>: el cliente completo en <strong>Unity (<code>2022.3.62f2</code>)</strong>, el servidor MMORPG en <strong>Rust</strong> sobre <strong>SpacetimeDB (<code>BitCraftServer/</code>)</strong> y los servicios auxiliares reales de producción (<code>ApiServer/</code>, <code>RelayServer/</code>, <code>WorldMapClient/</code>, <code>MobMonitorClient/</code> y <code>BotClient/</code>).</p>\n<h3>Valor práctico de aprendizaje y NPCs generativos con Qwen 4</h3>\n<ul>\n<li><strong>Un MMO de mundo único ejecutándose en local:</strong> Tener acceso al código real de inventario, crafteo, construcción, economía y sincronización reactiva (<code>tables</code> + <code>reducers</code> de SpacetimeDB) permite estudiar cómo funciona por dentro un mundo persistente compartido sin microservicios tradicionales.</li>\n<li><strong>Base experimental para NPCs verdaderamente generativos:</strong> Los módulos <code>MobMonitorClient/</code> (comportamiento de NPCs y fauna) y <code>BotClient/</code> (bots de prueba conectados al mundo), junto a los SDKs de SpacetimeDB en Python y TypeScript, ofrecen un entorno ideal para conectar modelos locales como <strong>Qwen 4</strong>.</li>\n<li><strong>Más allá del diálogo preguionizado:</strong> En lugar de limitar un NPC a responder texto en una ventana de diálogo, este tipo de arquitectura orientada a estado y acciones en tiempo real permite experimentar con <strong>agentes autónomos capaces de percibir su entorno, decidir objetivos, recolectar recursos, fabricar objetos, comerciar o reaccionar de forma emergente</strong> ante lo que ocurre en el mundo.</li>\n</ul>\n<h3>Limitaciones reales: no se puede reutilizar todo el juego</h3>\n<p>El titular puede inducir a error porque el repositorio combina <strong>licencias distintas</strong>:</p>\n<ul>\n<li><strong>Código fuente (<code>Apache License 2.0</code>):</strong> Totalmente abierto. Permite estudiar, modificar, redistribuir e incluso crear y publicar proyectos o juegos propios sobre esa base técnica, conservando los avisos de atribución (<code>NOTICE</code>).</li>\n<li><strong>Arte, modelos 3D, audio, datos del mundo y marca (<code>BITCRAFT-COMMUNITY-LICENSE.md</code>):</strong> <strong>No son open source.</strong> Queda prohibido redistribuir esos archivos, incluirlos en un juego o mod publicado, usarlos para entrenar modelos de IA, crear clientes modificados para servidores oficiales o montar servidores privados de BitCraft para terceros.</li>\n<li><strong>Motor <code>SpacetimeDB</code> (<code>BSL 1.1</code> → <code>AGPL v3.0</code>):</strong> Gratuito para tus propios juegos y aplicaciones (incluso comerciales); solo prohíbe ofrecerlo como servicio comercial competidor de base de datos gestionada.</li>\n</ul>\n<h3>Uso local de aprendizaje vs. publicar un proyecto propio</h3>\n<ul>\n<li><strong>En tu propio ordenador (aprendizaje y laboratorio):</strong> Puedes descargar, compilar y ejecutar en local el código junto a los assets (sustituyendo o prescindiendo de los paquetes comerciales de Unity Asset Store excluidos) para estudiar su arquitectura, hacer pruebas con bots IA en local o practicar modelado/animación personal sin redistribuir los archivos.</li>\n<li><strong>Si quieres publicar un proyecto propio (gratis o comercial):</strong> No puedes usar ni un solo asset, dato de mundo, audio o marca de BitCraft. Debes partir <strong>exclusivamente del código Apache 2.0</strong>, construir tus propios recursos (o usar activos libres <code>CC0</code>/abiertos) y acreditar correctamente a Clockwork Labs.</li>\n</ul>",
+      "body_en_html": "<p>Clockwork Labs has followed through on its promise by opening nearly the entire technical stack of <strong>BitCraft Online</strong> in <a href=\"https://github.com/clockworklabs/BitCraftPublic\" target=\"_blank\" rel=\"noopener noreferrer\">clockworklabs/BitCraftPublic</a>: the <strong>Unity (<code>2022.3.62f2</code>)</strong> client, the <strong>Rust / SpacetimeDB</strong> MMO server (<code>BitCraftServer/</code>), and production helper services (<code>ApiServer/</code>, <code>RelayServer/</code>, <code>WorldMapClient/</code>, <code>MobMonitorClient/</code>, and <code>BotClient/</code>).</p>\n<h3>Practical Learning Value &amp; Generative NPCs with Qwen 4</h3>\n<ul>\n<li><strong>A single-world MMO running locally:</strong> Full access to real-world inventory, crafting, building, economy, and reactive state logic (SpacetimeDB <code>tables</code> + <code>reducers</code>) makes this a rare reference for studying persistent multiplayer systems without sprawling microservice layers.</li>\n<li><strong>Sandbox for truly generative NPCs:</strong> <code>MobMonitorClient/</code> (NPC &amp; wildlife behavior) and <code>BotClient/</code> (automated world bots), combined with SpacetimeDB SDKs for Python and TypeScript, form an ideal testbed for connecting local models like <strong>Qwen 4</strong>.</li>\n<li><strong>Beyond scripted dialogue boxes:</strong> Rather than restricting NPCs to static text replies, a reactive state-and-action server lets us prototype <strong>autonomous characters that observe world state, choose goals, gather, craft, trade, and adapt dynamically</strong> to players and events.</li>\n</ul>\n<h3>Real Limitations: You Cannot Reuse the Whole Game</h3>\n<p>Headlines can be misleading because the repository splits permissions across <strong>separate licenses</strong>:</p>\n<ul>\n<li><strong>Source code (<code>Apache License 2.0</code>):</strong> Fully open. You may study, modify, redistribute, and even ship original games or tools built on top of the codebase while preserving attribution (<code>NOTICE</code>).</li>\n<li><strong>Art, 3D models, audio, world data, and branding (<code>BITCRAFT-COMMUNITY-LICENSE.md</code>):</strong> <strong>Not open source.</strong> You cannot redistribute asset files, bundle them into any published game or mod, train AI models on them, connect modified clients to official servers, or host public/private BitCraft servers for others.</li>\n<li><strong><code>SpacetimeDB</code> engine (<code>BSL 1.1</code> → <code>AGPL v3.0</code>):</strong> Free to run for your own games and apps (including commercial projects), restricting only competing managed Database-as-a-Service offerings.</li>\n</ul>\n<h3>Local Learning vs. Publishing Your Own Project</h3>\n<ul>\n<li><strong>Locally on your machine (learning &amp; R&amp;D):</strong> You may build and run the code alongside the included assets on your own computer (the repo includes open fallbacks for excluded paid Unity Store packages) to study MMO architecture, prototype local AI agents, or do personal non-commercial practice without redistributing files.</li>\n<li><strong>When publishing your own project (free or commercial):</strong> You must strip 100% of BitCraft&#x27;s art, audio, world data, and trademarks. Build strictly on the <strong>Apache 2.0 codebase</strong>, supply your own or <code>CC0</code>/open-permission assets, and credit Clockwork Labs properly.</li>\n</ul>",
+      "topicLabel": {
+        "es": "Open Source",
+        "en": "Open Source"
+      }
+    },
     {
       "slug": "qwen-4-hugging-face",
       "date": "2026-12-04",

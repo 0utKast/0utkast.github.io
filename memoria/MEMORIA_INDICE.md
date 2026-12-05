@@ -7,3 +7,4 @@
 - **CLI noticia destacada:** `python scripts/new_highlight.py --slug <slug> --source "<fuente>" --source-url "<url>" --topic <ia|oreilly|dev|open-source|otros>`
 - **Plantilla destacada:** `content/templates/highlight_template.md`
 - **Automatización:** `.github/workflows/auto-update.yml` (cron diario + trigger en `content/` y `scripts/`)
+- **Hoja de ruta futura (apuntado 2026-12-05):** Explorar creación de NPCs verdaderamente generativos e interactivos combinando Qwen 4 local con arquitectura persistente tipo BitCraftServer/SpacetimeDB (`BotClient` / `MobMonitorClient`, solo código Apache 2.0).

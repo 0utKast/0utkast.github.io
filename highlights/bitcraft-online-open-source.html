@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BitCraft Online abre su código casi al completo: qué podemos aprender para NPCs generativos con Qwen 4 y qué prohíbe su licencia — 0utKast Dispatch</title>
+  <meta name="description" content="Clockwork Labs publica en GitHub el cliente Unity, el servidor MMORPG en Rust/SpacetimeDB y sus servicios de bots y NPCs bajo Apache 2.0, pero mantiene sus assets artísticos y marca bajo una licencia comunitaria restrictiva." />
+  <meta property="og:title" content="BitCraft Online abre su código casi al completo: qué podemos aprender para NPCs generativos con Qwen 4 y qué prohíbe su licencia" />
+  <meta property="og:description" content="Clockwork Labs publica en GitHub el cliente Unity, el servidor MMORPG en Rust/SpacetimeDB y sus servicios de bots y NPCs bajo Apache 2.0, pero mantiene sus assets artísticos y marca bajo una licencia comunitaria restrictiva." />
+  <meta property="og:image" content="https://0utkast.github.io/assets/img/highlights/bitcraft-open-source.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=80e4db93" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="index.html" data-es="← Volver al subportal de Destacadas" data-en="← Back to Highlights Subportal">← Volver al subportal de Destacadas</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="source-badge">MMORPG.com</span>
+        <span class="cat-badge lang-es">Open Source</span>
+        <span class="cat-badge lang-en" hidden>Open Source</span>
+        <time datetime="2026-12-05">2026-12-05</time>
+      </div>
+
+      <h1 class="article-headline lang-es">BitCraft Online abre su código casi al completo: qué podemos aprender para NPCs generativos con Qwen 4 y qué prohíbe su licencia</h1>
+      <h1 class="article-headline lang-en" hidden>BitCraft Online Open-Sources Nearly Its Entire Stack: Learning Value for Qwen 4 Generative NPCs &amp; Real License Limits</h1>
+
+      <p class="article-deck lang-es">Clockwork Labs publica en GitHub el cliente Unity, el servidor MMORPG en Rust/SpacetimeDB y sus servicios de bots y NPCs bajo Apache 2.0, pero mantiene sus assets artísticos y marca bajo una licencia comunitaria restrictiva.</p>
+      <p class="article-deck lang-en" hidden>Clockwork Labs releases the Unity client, Rust/SpacetimeDB MMO server, and bot/NPC services under Apache 2.0 on GitHub—while keeping art assets, world data, and branding under a restrictive community license.</p>
+
+      <div class="article-cover"><img src="../assets/img/highlights/bitcraft-open-source.webp" alt="BitCraft Online abre su código casi al completo: qué podemos aprender para NPCs generativos con Qwen 4 y qué prohíbe su licencia" width="1280" height="720" /></div>
+      <aside class="curator-note lang-es"><span class="curator-note-label"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg> Nota de 0utKast</span><p>Lo dejamos apuntado en nuestra hoja de ruta para profundizar más adelante: combinar un mundo persistente local como este con Qwen 4 abre una vía muy prometedora para crear NPCs realmente generativos e interactivos con comportamiento propio, mucho más allá de los diálogos clásicos.</p></aside>
+      <aside class="curator-note lang-en" hidden><span class="curator-note-label"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg> 0utKast's Note</span><p>Bookmarked on our roadmap to explore further later: pairing a local persistent world like this with Qwen 4 opens a promising path toward truly generative, interactive NPCs that act autonomously in the world—far beyond classic scripted dialogues.</p></aside>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://www.mmorpg.com/news/bitcraft-online-keeps-promise-to-open-source-nearly-everything-in-the-game-2000139426" target="_blank" rel="noopener noreferrer">Abrir fuente original (MMORPG.com) ↗</a><a class="btn btn-secondary" href="https://github.com/clockworklabs/BitCraftPublic" target="_blank" rel="noopener noreferrer">Repositorio BitCraftPublic (GitHub) ↗</a><a class="btn btn-secondary" href="https://github.com/clockworklabs/SpacetimeDB" target="_blank" rel="noopener noreferrer">Motor SpacetimeDB (GitHub) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://www.mmorpg.com/news/bitcraft-online-keeps-promise-to-open-source-nearly-everything-in-the-game-2000139426" target="_blank" rel="noopener noreferrer">Open original source (MMORPG.com) ↗</a><a class="btn btn-secondary" href="https://github.com/clockworklabs/BitCraftPublic" target="_blank" rel="noopener noreferrer">BitCraftPublic Repo (GitHub) ↗</a><a class="btn btn-secondary" href="https://github.com/clockworklabs/SpacetimeDB" target="_blank" rel="noopener noreferrer">SpacetimeDB Engine (GitHub) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Clockwork Labs ha cumplido su promesa de publicar en abierto casi toda la pila técnica de <strong>BitCraft Online</strong> en <a href="https://github.com/clockworklabs/BitCraftPublic" target="_blank" rel="noopener noreferrer">clockworklabs/BitCraftPublic</a>: el cliente completo en <strong>Unity (<code>2022.3.62f2</code>)</strong>, el servidor MMORPG en <strong>Rust</strong> sobre <strong>SpacetimeDB (<code>BitCraftServer/</code>)</strong> y los servicios auxiliares reales de producción (<code>ApiServer/</code>, <code>RelayServer/</code>, <code>WorldMapClient/</code>, <code>MobMonitorClient/</code> y <code>BotClient/</code>).</p>
+<h3>Valor práctico de aprendizaje y NPCs generativos con Qwen 4</h3>
+<ul>
+<li><strong>Un MMO de mundo único ejecutándose en local:</strong> Tener acceso al código real de inventario, crafteo, construcción, economía y sincronización reactiva (<code>tables</code> + <code>reducers</code> de SpacetimeDB) permite estudiar cómo funciona por dentro un mundo persistente compartido sin microservicios tradicionales.</li>
+<li><strong>Base experimental para NPCs verdaderamente generativos:</strong> Los módulos <code>MobMonitorClient/</code> (comportamiento de NPCs y fauna) y <code>BotClient/</code> (bots de prueba conectados al mundo), junto a los SDKs de SpacetimeDB en Python y TypeScript, ofrecen un entorno ideal para conectar modelos locales como <strong>Qwen 4</strong>.</li>
+<li><strong>Más allá del diálogo preguionizado:</strong> En lugar de limitar un NPC a responder texto en una ventana de diálogo, este tipo de arquitectura orientada a estado y acciones en tiempo real permite experimentar con <strong>agentes autónomos capaces de percibir su entorno, decidir objetivos, recolectar recursos, fabricar objetos, comerciar o reaccionar de forma emergente</strong> ante lo que ocurre en el mundo.</li>
+</ul>
+<h3>Limitaciones reales: no se puede reutilizar todo el juego</h3>
+<p>El titular puede inducir a error porque el repositorio combina <strong>licencias distintas</strong>:</p>
+<ul>
+<li><strong>Código fuente (<code>Apache License 2.0</code>):</strong> Totalmente abierto. Permite estudiar, modificar, redistribuir e incluso crear y publicar proyectos o juegos propios sobre esa base técnica, conservando los avisos de atribución (<code>NOTICE</code>).</li>
+<li><strong>Arte, modelos 3D, audio, datos del mundo y marca (<code>BITCRAFT-COMMUNITY-LICENSE.md</code>):</strong> <strong>No son open source.</strong> Queda prohibido redistribuir esos archivos, incluirlos en un juego o mod publicado, usarlos para entrenar modelos de IA, crear clientes modificados para servidores oficiales o montar servidores privados de BitCraft para terceros.</li>
+<li><strong>Motor <code>SpacetimeDB</code> (<code>BSL 1.1</code> → <code>AGPL v3.0</code>):</strong> Gratuito para tus propios juegos y aplicaciones (incluso comerciales); solo prohíbe ofrecerlo como servicio comercial competidor de base de datos gestionada.</li>
+</ul>
+<h3>Uso local de aprendizaje vs. publicar un proyecto propio</h3>
+<ul>
+<li><strong>En tu propio ordenador (aprendizaje y laboratorio):</strong> Puedes descargar, compilar y ejecutar en local el código junto a los assets (sustituyendo o prescindiendo de los paquetes comerciales de Unity Asset Store excluidos) para estudiar su arquitectura, hacer pruebas con bots IA en local o practicar modelado/animación personal sin redistribuir los archivos.</li>
+<li><strong>Si quieres publicar un proyecto propio (gratis o comercial):</strong> No puedes usar ni un solo asset, dato de mundo, audio o marca de BitCraft. Debes partir <strong>exclusivamente del código Apache 2.0</strong>, construir tus propios recursos (o usar activos libres <code>CC0</code>/abiertos) y acreditar correctamente a Clockwork Labs.</li>
+</ul></div>
+      <div class="article-body lang-en" hidden><p>Clockwork Labs has followed through on its promise by opening nearly the entire technical stack of <strong>BitCraft Online</strong> in <a href="https://github.com/clockworklabs/BitCraftPublic" target="_blank" rel="noopener noreferrer">clockworklabs/BitCraftPublic</a>: the <strong>Unity (<code>2022.3.62f2</code>)</strong> client, the <strong>Rust / SpacetimeDB</strong> MMO server (<code>BitCraftServer/</code>), and production helper services (<code>ApiServer/</code>, <code>RelayServer/</code>, <code>WorldMapClient/</code>, <code>MobMonitorClient/</code>, and <code>BotClient/</code>).</p>
+<h3>Practical Learning Value &amp; Generative NPCs with Qwen 4</h3>
+<ul>
+<li><strong>A single-world MMO running locally:</strong> Full access to real-world inventory, crafting, building, economy, and reactive state logic (SpacetimeDB <code>tables</code> + <code>reducers</code>) makes this a rare reference for studying persistent multiplayer systems without sprawling microservice layers.</li>
+<li><strong>Sandbox for truly generative NPCs:</strong> <code>MobMonitorClient/</code> (NPC &amp; wildlife behavior) and <code>BotClient/</code> (automated world bots), combined with SpacetimeDB SDKs for Python and TypeScript, form an ideal testbed for connecting local models like <strong>Qwen 4</strong>.</li>
+<li><strong>Beyond scripted dialogue boxes:</strong> Rather than restricting NPCs to static text replies, a reactive state-and-action server lets us prototype <strong>autonomous characters that observe world state, choose goals, gather, craft, trade, and adapt dynamically</strong> to players and events.</li>
+</ul>
+<h3>Real Limitations: You Cannot Reuse the Whole Game</h3>
+<p>Headlines can be misleading because the repository splits permissions across <strong>separate licenses</strong>:</p>
+<ul>
+<li><strong>Source code (<code>Apache License 2.0</code>):</strong> Fully open. You may study, modify, redistribute, and even ship original games or tools built on top of the codebase while preserving attribution (<code>NOTICE</code>).</li>
+<li><strong>Art, 3D models, audio, world data, and branding (<code>BITCRAFT-COMMUNITY-LICENSE.md</code>):</strong> <strong>Not open source.</strong> You cannot redistribute asset files, bundle them into any published game or mod, train AI models on them, connect modified clients to official servers, or host public/private BitCraft servers for others.</li>
+<li><strong><code>SpacetimeDB</code> engine (<code>BSL 1.1</code> → <code>AGPL v3.0</code>):</strong> Free to run for your own games and apps (including commercial projects), restricting only competing managed Database-as-a-Service offerings.</li>
+</ul>
+<h3>Local Learning vs. Publishing Your Own Project</h3>
+<ul>
+<li><strong>Locally on your machine (learning &amp; R&amp;D):</strong> You may build and run the code alongside the included assets on your own computer (the repo includes open fallbacks for excluded paid Unity Store packages) to study MMO architecture, prototype local AI agents, or do personal non-commercial practice without redistributing files.</li>
+<li><strong>When publishing your own project (free or commercial):</strong> You must strip 100% of BitCraft&#x27;s art, audio, world data, and trademarks. Build strictly on the <strong>Apache 2.0 codebase</strong>, supply your own or <code>CC0</code>/open-permission assets, and credit Clockwork Labs properly.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent highlights">
+      <span></span>
+      <a class="post-nav-card align-right" href="qwen-4-hugging-face.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Lanzamiento de Qwen 4 (Qwen4-35B-A3B): Inteligencia multimodal nativa con 1M de contexto en local</strong><strong class="lang-en" hidden>Qwen 4 Release (Qwen4-35B-A3B): Natively Multimodal On-Device Intelligence with 1M Context</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="highlight:bitcraft-online-open-source" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=43d9da2e"></script>
+</body>
+</html>
