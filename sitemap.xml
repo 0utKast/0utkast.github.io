@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://0utkast.github.io/</loc><priority>1.0</priority></url>
   <url><loc>https://0utkast.github.io/highlights/</loc><priority>0.9</priority></url>
+  <url><loc>https://0utkast.github.io/community/</loc><priority>0.85</priority></url>
   <url><loc>https://0utkast.github.io/posts/the-netrunners-creed-v1.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://0utkast.github.io/posts/portal-0utkast-comics.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://0utkast.github.io/posts/project-icarus-free-flight.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>

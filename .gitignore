@@ -5,3 +5,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .env
+memoria/.cache/
+cloudflare-backend/node_modules/
+cloudflare-backend/.wrangler/
+cloudflare-backend/.dev.vars
