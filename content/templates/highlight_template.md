@@ -2,6 +2,7 @@
 {
   "slug": "ejemplo-noticia-destacada",
   "date": "2026-12-05",
+  "published_at": "2026-12-05T12:00:00Z",
   "source": "Nombre de la fuente (ej. Hugging Face, O'Reilly)",
   "source_url": "https://ejemplo.com/articulo-original",
   "topic": "ia",

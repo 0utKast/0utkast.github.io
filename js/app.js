@@ -120,21 +120,24 @@
     const own = state.news.map((p) => ({ ...p, isHighlight: false }));
     const curated = state.highlights.map((h) => ({ ...h, isHighlight: true, category: "destacadas" }));
     return own.concat(curated).sort((a, b) => {
-      if (a.date !== b.date) return a.date < b.date ? 1 : -1;
-      if (a.isHighlight !== b.isHighlight) return a.isHighlight ? 1 : -1;
+      const ta = a.published_at || `${a.date}T00:00:00Z`;
+      const tb = b.published_at || `${b.date}T00:00:00Z`;
+      if (ta !== tb) return ta < tb ? 1 : -1;
       return a.slug < b.slug ? 1 : -1;
     });
   }
 
   function renderFrontPage() {
     if (!state.news.length) return;
+    const unified = getUnifiedFeed();
+    const latestItem = unified[0] || state.news[0];
+    $("tickerLink").href = latestItem.url;
+    $("tickerLink").textContent = latestItem[state.lang].title;
+    $("tickerDate").textContent = latestItem.date;
+
     const lead = state.news.find((p) => p.featured) || state.news[0];
     const m = lead[state.lang];
     const cat = lead.categoryLabel[state.lang];
-
-    $("tickerLink").href = lead.url;
-    $("tickerLink").textContent = m.title;
-    $("tickerDate").textContent = lead.date;
 
     const ctas = (lead.links || []).slice(0, 3).map((lk) => {
       const lbl = state.lang === "es" ? lk.label_es : lk.label_en;
@@ -149,7 +152,7 @@
         </a>
         <div class="lead-body">
           <div class="post-meta-row">
-            <span class="cat-badge">${cat}</span>
+            <span class="cat-badge cat-${escHtml(lead.category)}">${cat}</span>
             <time datetime="${lead.date}">${lead.date}</time>
           </div>
           <h1 class="lead-title"><a href="${lead.url}">${m.title}</a></h1>
@@ -162,12 +165,13 @@
       </article>
     `;
 
-    const unified = getUnifiedFeed();
     $("wireList").innerHTML = unified.slice(0, 6).map((item) => {
       const metaLabel = item.isHighlight
         ? `${t("highlightBadgePrefix").toUpperCase()} · ${escHtml(item.source).toUpperCase()}`
         : escHtml(item.categoryLabel[state.lang]).toUpperCase();
-      const metaCls = item.isHighlight ? "wire-item-meta is-highlight" : "wire-item-meta";
+      const metaCls = item.isHighlight
+        ? "wire-item-meta is-highlight"
+        : `wire-item-meta cat-${escHtml(item.category)}`;
       return `
         <a class="wire-item" href="${escHtml(item.url)}">
           <div class="${metaCls}">
@@ -244,7 +248,7 @@
           <div class="news-card-body">
             <div>
               <div class="post-meta-row">
-                <span class="cat-badge">${escHtml(item.categoryLabel[state.lang])}</span>
+                <span class="cat-badge cat-${escHtml(item.category)}">${escHtml(item.categoryLabel[state.lang])}</span>
                 <time datetime="${escHtml(item.date)}">${escHtml(item.date)}</time>
               </div>
               <h3 class="news-card-title"><a href="${escHtml(item.url)}">${escHtml(m.title)}</a></h3>

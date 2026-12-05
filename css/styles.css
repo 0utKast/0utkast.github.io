@@ -11,6 +11,11 @@ html[data-theme="dark"] {
   --cta: #F97316;
   --cta-hover: #FB923C;
   --cta-text: #FB923C;
+  --cat-mods: #60A5FA;
+  --cat-comics: #C084FC;
+  --cat-cortos: #FB7185;
+  --cat-ia: #34D399;
+  --cat-other: #38BDF8;
   --header-bg: rgba(10, 13, 20, 0.86);
 }
 
@@ -26,6 +31,11 @@ html[data-theme="light"] {
   --cta: #EA580C;
   --cta-hover: #C2410C;
   --cta-text: #C2410C;
+  --cat-mods: #1D4ED8;
+  --cat-comics: #6D28D9;
+  --cat-cortos: #BE123C;
+  --cat-ia: #047857;
+  --cat-other: #0369A1;
   --header-bg: rgba(248, 250, 252, 0.90);
 }
 
@@ -157,6 +167,11 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700;
   padding: 3px 9px; border-radius: 6px; text-transform: uppercase;
 }
+.cat-badge.cat-mods { background: rgba(59, 130, 246, 0.14); color: var(--cat-mods); border-color: rgba(59, 130, 246, 0.38); }
+.cat-badge.cat-comics { background: rgba(168, 85, 247, 0.14); color: var(--cat-comics); border-color: rgba(168, 85, 247, 0.38); }
+.cat-badge.cat-cortos { background: rgba(244, 63, 94, 0.14); color: var(--cat-cortos); border-color: rgba(244, 63, 94, 0.38); }
+.cat-badge.cat-ia-cursos { background: rgba(16, 185, 129, 0.14); color: var(--cat-ia); border-color: rgba(16, 185, 129, 0.38); }
+.cat-badge.cat-herramientas { background: rgba(14, 165, 233, 0.14); color: var(--cat-other); border-color: rgba(14, 165, 233, 0.38); }
 .lead-title {
   margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 800;
   font-size: clamp(1.6rem, 2.7vw, 2.3rem); line-height: 1.15; letter-spacing: -0.015em;
@@ -201,6 +216,11 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   font-size: 0.74rem; color: var(--primary); font-weight: 700;
 }
 .wire-item-meta.is-highlight { color: var(--cta-text); }
+.wire-item-meta.cat-mods { color: var(--cat-mods); }
+.wire-item-meta.cat-comics { color: var(--cat-comics); }
+.wire-item-meta.cat-cortos { color: var(--cat-cortos); }
+.wire-item-meta.cat-ia-cursos { color: var(--cat-ia); }
+.wire-item-meta.cat-herramientas { color: var(--cat-other); }
 .wire-item-date { color: var(--text-dim); font-weight: 500; }
 .wire-item-title {
   color: var(--text); font-weight: 600; font-size: 0.96rem; line-height: 1.35;

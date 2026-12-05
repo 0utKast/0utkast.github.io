@@ -2,6 +2,7 @@
 {
   "slug": "the-netrunners-creed-v1",
   "date": "2026-12-05",
+  "published_at": "2026-12-05T10:00:00Z",
   "category": "mods",
   "featured": true,
   "image": "assets/img/netrunners-creed.webp",

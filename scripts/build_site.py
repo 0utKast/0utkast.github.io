@@ -139,6 +139,7 @@ def _parse_frontmatter_and_body(path: pathlib.Path) -> tuple[dict, str, str]:
 def parse_post(path: pathlib.Path) -> dict:
     meta, body_es_html, body_en_html = _parse_frontmatter_and_body(path)
     slug = meta["slug"]
+    meta["published_at"] = (meta.get("published_at") or "").strip() or f"{meta['date']}T00:00:00Z"
     meta["url"] = f"posts/{slug}.html"
     meta["body_es_html"] = body_es_html
     meta["body_en_html"] = body_en_html
@@ -156,6 +157,7 @@ def parse_highlight(path: pathlib.Path) -> dict:
         block = meta.setdefault(lang_key, {})
         block["note"] = (block.get("note") or "").strip()
         block["tags"] = block.get("tags") or []
+    meta["published_at"] = (meta.get("published_at") or "").strip() or f"{meta['date']}T00:00:00Z"
     meta["topic"] = topic
     meta["image"] = image
     meta["url"] = f"highlights/{slug}.html"
@@ -333,8 +335,8 @@ def render_article_page(
 
     <article class="article-card">
       <div class="article-meta">
-        <span class="cat-badge lang-es">{cat_es}</span>
-        <span class="cat-badge lang-en" hidden>{cat_en}</span>
+        <span class="cat-badge cat-{html.escape(post['category'])} lang-es">{cat_es}</span>
+        <span class="cat-badge cat-{html.escape(post['category'])} lang-en" hidden>{cat_en}</span>
         <time datetime="{post['date']}">{post['date']}</time>
       </div>
 
@@ -948,20 +950,24 @@ def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
         f"  <url><loc>{SITE_URL}/community/</loc><priority>0.85</priority></url>",
     ]
     for p in posts:
-        feed_entries.append((p["date"], p["es"]["title"], f"{SITE_URL}/{p['url']}", p["es"]["summary"]))
+        feed_entries.append((p["published_at"], p["es"]["title"], f"{SITE_URL}/{p['url']}", p["es"]["summary"]))
         url_entries.append(
             f"  <url><loc>{SITE_URL}/{p['url']}</loc><lastmod>{p['date']}</lastmod><priority>0.8</priority></url>"
         )
     for h in highlights:
-        feed_entries.append((h["date"], f"[Destacada] {h['es']['title']}", f"{SITE_URL}/{h['url']}", h["es"]["summary"]))
+        feed_entries.append((h["published_at"], f"[Destacada] {h['es']['title']}", f"{SITE_URL}/{h['url']}", h["es"]["summary"]))
         url_entries.append(
             f"  <url><loc>{SITE_URL}/{h['url']}</loc><lastmod>{h['date']}</lastmod><priority>0.7</priority></url>"
         )
 
     feed_entries.sort(key=lambda x: (x[0], x[2]), reverse=True)
     rss_items = []
-    for date_str, raw_title, link, raw_desc in feed_entries:
-        dt = datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    for ts_str, raw_title, link, raw_desc in feed_entries:
+        dt = (
+            datetime.strptime(ts_str, "%Y-%m-%dT%H:%M:%SZ")
+            if "T" in ts_str
+            else datetime.strptime(ts_str, "%Y-%m-%d")
+        ).replace(tzinfo=timezone.utc)
         pub_date = email.utils.format_datetime(dt)
         rss_items.append(
             "    <item>\n"
@@ -1010,7 +1016,7 @@ def main() -> None:
 
     md_files = sorted(POSTS_DIR.glob("*.md"), reverse=True)
     posts = [parse_post(p) for p in md_files]
-    posts.sort(key=lambda x: (x["date"], x.get("featured", False), x["slug"]), reverse=True)
+    posts.sort(key=lambda x: (x["published_at"], x["slug"]), reverse=True)
 
     # Clean old generated HTML posts cleanly before writing
     for old_html in OUT_POSTS_DIR.glob("*.html"):
@@ -1026,7 +1032,7 @@ def main() -> None:
 
     hl_files = sorted(HIGHLIGHTS_DIR.glob("*.md"), reverse=True) if HIGHLIGHTS_DIR.is_dir() else []
     highlights = [parse_highlight(h) for h in hl_files]
-    highlights.sort(key=lambda x: (x["date"], x["slug"]), reverse=True)
+    highlights.sort(key=lambda x: (x["published_at"], x["slug"]), reverse=True)
 
     for old_html in OUT_HIGHLIGHTS_DIR.glob("*.html"):
         old_html.unlink()

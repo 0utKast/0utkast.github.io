@@ -32,6 +32,7 @@ def main() -> None:
     args = parser.parse_args()
 
     today = datetime.date.today().isoformat()
+    published_at = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     out_file = POSTS_DIR / f"{today}-{args.slug}.md"
     if out_file.exists():
         raise FileExistsError(f"Post already exists: {out_file}")
@@ -39,6 +40,7 @@ def main() -> None:
     front = {
         "slug": args.slug,
         "date": today,
+        "published_at": published_at,
         "category": args.category,
         "featured": bool(args.featured),
         "image": args.image,

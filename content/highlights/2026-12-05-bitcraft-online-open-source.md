@@ -2,6 +2,7 @@
 {
   "slug": "bitcraft-online-open-source",
   "date": "2026-12-05",
+  "published_at": "2026-12-05T20:16:00Z",
   "source": "MMORPG.com",
   "source_url": "https://www.mmorpg.com/news/bitcraft-online-keeps-promise-to-open-source-nearly-everything-in-the-game-2000139426",
   "topic": "open-source",

@@ -2,6 +2,7 @@
 {
   "slug": "portal-0utkast-comics",
   "date": "2026-12-05",
+  "published_at": "2026-12-05T09:00:00Z",
   "category": "comics",
   "featured": false,
   "image": "assets/img/0utkast-comics-portal.webp",

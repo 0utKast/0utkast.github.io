@@ -41,9 +41,11 @@ def main() -> None:
     if out_file.exists():
         raise FileExistsError(f"Highlight already exists: {out_file}")
 
+    published_at = f"{args.date}T{datetime.datetime.now(datetime.timezone.utc).strftime('%H:%M:%SZ')}"
     front = {
         "slug": args.slug,
         "date": args.date,
+        "published_at": published_at,
         "source": args.source,
         "source_url": args.source_url,
         "topic": args.topic,
