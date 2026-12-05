@@ -2,11 +2,14 @@
 """
 build_site.py — Static Newsroom Builder for 0utKast Dispatch (0utkast.github.io)
 ==============================================================================
-Reads all Markdown posts in content/posts/*.md, fetches live public GitHub repos
-for user '0utKast' (falling back to cached data/repos_live.json offline), and builds:
+Reads all Markdown posts in content/posts/*.md and curated external highlights in
+content/highlights/*.md, fetches live public GitHub repos for user '0utKast'
+(falling back to cached data/repos_live.json offline), and builds:
   - data/news.json
+  - data/highlights.json
   - data/repos_live.json
   - posts/<slug>.html (bilingual SEO article pages with embedded YouTube player)
+  - highlights/<slug>.html (bilingual curated highlight pages with curator notes)
   - feed.xml (RSS 2.0)
   - sitemap.xml
 Uses 100% Python standard library so GitHub Actions needs zero pip installs.
@@ -26,6 +29,8 @@ from datetime import datetime, timezone
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "content" / "posts"
 OUT_POSTS_DIR = ROOT / "posts"
+HIGHLIGHTS_DIR = ROOT / "content" / "highlights"
+OUT_HIGHLIGHTS_DIR = ROOT / "highlights"
 DATA_DIR = ROOT / "data"
 
 SITE_URL = "https://0utkast.github.io"
@@ -37,6 +42,14 @@ CATEGORY_LABELS = {
     "cortos": {"es": "Cortos 4K", "en": "4K Shorts"},
     "ia-cursos": {"es": "IA & Cursos", "en": "AI & Courses"},
     "herramientas": {"es": "Otros Juegos", "en": "Other Games"},
+}
+
+TOPIC_LABELS = {
+    "ia": {"es": "IA", "en": "AI"},
+    "oreilly": {"es": "O'Reilly", "en": "O'Reilly"},
+    "dev": {"es": "Desarrollo", "en": "Dev & Tools"},
+    "open-source": {"es": "Open Source", "en": "Open Source"},
+    "otros": {"es": "Otros", "en": "Other"},
 }
 
 
@@ -105,11 +118,12 @@ def md_to_html(md_text: str) -> str:
     return "\n".join(out)
 
 
-def parse_post(path: pathlib.Path) -> dict:
+def _parse_frontmatter_and_body(path: pathlib.Path) -> tuple[dict, str, str]:
+    """Parse JSON frontmatter and bilingual ES/EN Markdown bodies from a post file."""
     raw = path.read_text(encoding="utf-8")
     m = re.match(r"^---\s*\n(.*?)\n---\s*\n(.*)$", raw, re.DOTALL)
     if not m:
-        raise ValueError(f"Invalid post frontmatter in {path}")
+        raise ValueError(f"Invalid frontmatter in {path}")
     meta = json.loads(m.group(1))
     body = m.group(2)
 
@@ -117,12 +131,35 @@ def parse_post(path: pathlib.Path) -> dict:
     en_match = re.search(r"<!--\s*EN\s*-->(.*?)$", body, re.DOTALL)
     body_es_md = es_match.group(1).strip() if es_match else body.strip()
     body_en_md = en_match.group(1).strip() if en_match else body_es_md
+    return meta, md_to_html(body_es_md), md_to_html(body_en_md)
 
+
+def parse_post(path: pathlib.Path) -> dict:
+    meta, body_es_html, body_en_html = _parse_frontmatter_and_body(path)
     slug = meta["slug"]
     meta["url"] = f"posts/{slug}.html"
-    meta["body_es_html"] = md_to_html(body_es_md)
-    meta["body_en_html"] = md_to_html(body_en_md)
+    meta["body_es_html"] = body_es_html
+    meta["body_en_html"] = body_en_html
     meta["categoryLabel"] = CATEGORY_LABELS.get(meta["category"], {"es": meta["category"], "en": meta["category"]})
+    return meta
+
+
+def parse_highlight(path: pathlib.Path) -> dict:
+    """Parse a curated external highlight dispatch from content/highlights/*.md."""
+    meta, body_es_html, body_en_html = _parse_frontmatter_and_body(path)
+    slug = meta["slug"]
+    topic = meta.get("topic") or "otros"
+    image = (meta.get("image") or "").strip() or None
+    for lang_key in ("es", "en"):
+        block = meta.setdefault(lang_key, {})
+        block["note"] = (block.get("note") or "").strip()
+        block["tags"] = block.get("tags") or []
+    meta["topic"] = topic
+    meta["image"] = image
+    meta["url"] = f"highlights/{slug}.html"
+    meta["body_es_html"] = body_es_html
+    meta["body_en_html"] = body_en_html
+    meta["topicLabel"] = TOPIC_LABELS.get(topic, {"es": topic, "en": topic})
     return meta
 
 
@@ -333,28 +370,227 @@ def render_article_page(post: dict, prev_post: dict | None, next_post: dict | No
 """
 
 
-def write_rss_and_sitemap(posts: list[dict]) -> None:
-    rss_items = []
+def _render_nav_card(item: dict | None, is_next: bool) -> str:
+    if not item:
+        return "<span></span>"
+    align_cls = " align-right" if is_next else ""
+    kicker_es = "Siguiente →" if is_next else "← Anterior"
+    kicker_en = "Next →" if is_next else "← Previous"
+    return (
+        f'<a class="post-nav-card{align_cls}" href="{item["slug"]}.html">'
+        f'<span class="post-nav-kicker" data-es="{kicker_es}" data-en="{kicker_en}">{kicker_es}</span>'
+        f'<strong class="lang-es">{html.escape(item["es"]["title"])}</strong>'
+        f'<strong class="lang-en" hidden>{html.escape(item["en"]["title"])}</strong></a>'
+    )
+
+
+def render_highlight_page(item: dict, prev_item: dict | None, next_item: dict | None) -> str:
+    """Render a standalone bilingual curated highlight page under highlights/<slug>.html."""
+    title_es = html.escape(item["es"]["title"])
+    title_en = html.escape(item["en"]["title"])
+    sum_es = html.escape(item["es"]["summary"])
+    sum_en = html.escape(item["en"]["summary"])
+    note_es = html.escape(item["es"]["note"])
+    note_en = html.escape(item["en"]["note"])
+    topic_es = html.escape(item["topicLabel"]["es"])
+    topic_en = html.escape(item["topicLabel"]["en"])
+    source_name = html.escape(item["source"])
+    source_url = html.escape(item["source_url"])
+
+    if item["image"]:
+        og_meta = f'<meta property="og:image" content="{SITE_URL}/{html.escape(item["image"])}" />'
+        cover_block = (
+            f'<div class="article-cover">'
+            f'<img src="../{html.escape(item["image"])}" alt="{title_es}" width="1280" height="720" />'
+            f'</div>'
+        )
+    else:
+        og_meta = ""
+        cover_block = ""
+
+    note_icon = (
+        '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" '
+        'stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path>'
+        '<path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg>'
+    )
+    note_block_es = (
+        f'<aside class="curator-note lang-es">'
+        f'<span class="curator-note-label">{note_icon} Nota de 0utKast</span>'
+        f'<p>{note_es}</p></aside>'
+        if note_es else ""
+    )
+    note_block_en = (
+        f'<aside class="curator-note lang-en" hidden>'
+        f'<span class="curator-note-label">{note_icon} 0utKast\'s Note</span>'
+        f'<p>{note_en}</p></aside>'
+        if note_en else ""
+    )
+
+    links_es_html = [
+        f'<a class="btn btn-primary" href="{source_url}" target="_blank" rel="noopener noreferrer">Abrir fuente original ({source_name}) ↗</a>'
+    ]
+    links_en_html = [
+        f'<a class="btn btn-primary" href="{source_url}" target="_blank" rel="noopener noreferrer">Open original source ({source_name}) ↗</a>'
+    ]
+    for lk in item.get("links", []):
+        u_es = html.escape(lk["url"])
+        u_en = html.escape(lk.get("url_en") or lk["url"])
+        l_es = html.escape(lk["label_es"])
+        l_en = html.escape(lk["label_en"])
+        links_es_html.append(f'<a class="btn btn-secondary" href="{u_es}" target="_blank" rel="noopener noreferrer">{l_es} ↗</a>')
+        links_en_html.append(f'<a class="btn btn-secondary" href="{u_en}" target="_blank" rel="noopener noreferrer">{l_en} ↗</a>')
+
+    nav_prev = _render_nav_card(prev_item, is_next=False)
+    nav_next = _render_nav_card(next_item, is_next=True)
+
+    return f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title_es} — 0utKast Dispatch</title>
+  <meta name="description" content="{sum_es}" />
+  <meta property="og:title" content="{title_es}" />
+  <meta property="og:description" content="{sum_es}" />
+  {og_meta}
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../index.html#highlightsFeed" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html#highlightsFeed" data-es="← Volver a Noticias Destacadas" data-en="← Back to Featured Highlights">← Volver a Noticias Destacadas</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="source-badge">{source_name}</span>
+        <span class="cat-badge lang-es">{topic_es}</span>
+        <span class="cat-badge lang-en" hidden>{topic_en}</span>
+        <time datetime="{item['date']}">{item['date']}</time>
+      </div>
+
+      <h1 class="article-headline lang-es">{title_es}</h1>
+      <h1 class="article-headline lang-en" hidden>{title_en}</h1>
+
+      <p class="article-deck lang-es">{sum_es}</p>
+      <p class="article-deck lang-en" hidden>{sum_en}</p>
+
+      {cover_block}
+      {note_block_es}
+      {note_block_en}
+
+      <div class="article-cta-row lang-es">{''.join(links_es_html)}</div>
+      <div class="article-cta-row lang-en" hidden>{''.join(links_en_html)}</div>
+
+      <div class="article-body lang-es">{item['body_es_html']}</div>
+      <div class="article-body lang-en" hidden>{item['body_en_html']}</div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent highlights">
+      {nav_prev}
+      {nav_next}
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {{
+      const applyTheme = (th) => {{
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      }};
+      const applyLang = (lg) => {{
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => {{ el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; }});
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      }};
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) {{ return document.getElementById(id); }}
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    }})();
+  </script>
+</body>
+</html>
+"""
+
+
+def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
+    feed_entries = []
     url_entries = [
         f"  <url><loc>{SITE_URL}/</loc><priority>1.0</priority></url>"
     ]
     for p in posts:
-        dt = datetime.strptime(p["date"], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        feed_entries.append((p["date"], p["es"]["title"], f"{SITE_URL}/{p['url']}", p["es"]["summary"]))
+        url_entries.append(
+            f"  <url><loc>{SITE_URL}/{p['url']}</loc><lastmod>{p['date']}</lastmod><priority>0.8</priority></url>"
+        )
+    for h in highlights:
+        feed_entries.append((h["date"], f"[Destacada] {h['es']['title']}", f"{SITE_URL}/{h['url']}", h["es"]["summary"]))
+        url_entries.append(
+            f"  <url><loc>{SITE_URL}/{h['url']}</loc><lastmod>{h['date']}</lastmod><priority>0.7</priority></url>"
+        )
+
+    feed_entries.sort(key=lambda x: (x[0], x[2]), reverse=True)
+    rss_items = []
+    for date_str, raw_title, link, raw_desc in feed_entries:
+        dt = datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
         pub_date = email.utils.format_datetime(dt)
-        link = f"{SITE_URL}/{p['url']}"
-        title = html.escape(p["es"]["title"])
-        desc = html.escape(p["es"]["summary"])
         rss_items.append(
             "    <item>\n"
-            f"      <title>{title}</title>\n"
-            f"      <link>{link}</link>\n"
-            f"      <guid>{link}</guid>\n"
+            f"      <title>{html.escape(raw_title)}</title>\n"
+            f"      <link>{html.escape(link)}</link>\n"
+            f"      <guid>{html.escape(link)}</guid>\n"
             f"      <pubDate>{pub_date}</pubDate>\n"
-            f"      <description>{desc}</description>\n"
+            f"      <description>{html.escape(raw_desc)}</description>\n"
             "    </item>"
-        )
-        url_entries.append(
-            f"  <url><loc>{link}</loc><lastmod>{p['date']}</lastmod><priority>0.8</priority></url>"
         )
 
     rss_xml = (
@@ -383,6 +619,7 @@ def write_rss_and_sitemap(posts: list[dict]) -> None:
 def main() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     OUT_POSTS_DIR.mkdir(parents=True, exist_ok=True)
+    OUT_HIGHLIGHTS_DIR.mkdir(parents=True, exist_ok=True)
 
     md_files = sorted(POSTS_DIR.glob("*.md"), reverse=True)
     posts = [parse_post(p) for p in md_files]
@@ -400,6 +637,21 @@ def main() -> None:
             encoding="utf-8",
         )
 
+    hl_files = sorted(HIGHLIGHTS_DIR.glob("*.md"), reverse=True) if HIGHLIGHTS_DIR.is_dir() else []
+    highlights = [parse_highlight(h) for h in hl_files]
+    highlights.sort(key=lambda x: (x["date"], x["slug"]), reverse=True)
+
+    for old_html in OUT_HIGHLIGHTS_DIR.glob("*.html"):
+        old_html.unlink()
+
+    for idx, h in enumerate(highlights):
+        prev_h = highlights[idx - 1] if idx > 0 else None
+        next_h = highlights[idx + 1] if idx + 1 < len(highlights) else None
+        (OUT_HIGHLIGHTS_DIR / f"{h['slug']}.html").write_text(
+            render_highlight_page(h, prev_h, next_h),
+            encoding="utf-8",
+        )
+
     repos_cache = DATA_DIR / "repos_live.json"
     repos = fetch_github_repos(repos_cache)
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -410,8 +662,16 @@ def main() -> None:
     news_payload = {"updatedAt": now_utc, "count": len(posts), "posts": posts}
     (DATA_DIR / "news.json").write_text(json.dumps(news_payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    write_rss_and_sitemap(posts)
-    print(f"[BUILD OK] {len(posts)} posts HTML + data/news.json + {len(repos)} live repos + feed.xml + sitemap.xml")
+    highlights_payload = {"updatedAt": now_utc, "count": len(highlights), "highlights": highlights}
+    (DATA_DIR / "highlights.json").write_text(
+        json.dumps(highlights_payload, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+
+    write_rss_and_sitemap(posts, highlights)
+    print(
+        f"[BUILD OK] {len(posts)} posts HTML + {len(highlights)} highlights HTML + "
+        f"data/news.json + data/highlights.json + {len(repos)} live repos + feed.xml + sitemap.xml"
+    )
 
 
 if __name__ == "__main__":

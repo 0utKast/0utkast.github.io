@@ -4,6 +4,7 @@
       skipToNews: "Ir a noticias",
       navFront: "Portada",
       navNews: "Noticias",
+      navHighlights: "Destacadas",
       navRadar: "Radar GitHub",
       navComics: "0utKast Comics",
       searchPlaceholder: "Buscar...",
@@ -18,6 +19,17 @@
       catShorts: "Cortos 4K",
       catAi: "IA & Cursos",
       catOther: "Otros Juegos",
+      highlightsKicker: "RADAR EXTERNO · SELECCIÓN CURADA",
+      highlightsTitle: "Noticias y Enlaces Destacados",
+      topicAll: "Todas",
+      topicAi: "IA",
+      topicOreilly: "O'Reilly",
+      topicDev: "Desarrollo",
+      topicOss: "Open Source",
+      readSummary: "Leer resumen",
+      openSource: "Fuente",
+      curatorNoteLbl: "Nota de 0utKast",
+      noHighlights: "No hay enlaces destacados para ese filtro.",
       radarKicker: "SINCRONIZACIÓN AUTOMÁTICA · GITHUB ACTIONS",
       radarTitle: "Radar en Vivo de Repositorios (0utKast)",
       updatedLbl: "Actualizado",
@@ -29,6 +41,7 @@
       skipToNews: "Skip to news",
       navFront: "Front Page",
       navNews: "News",
+      navHighlights: "Highlights",
       navRadar: "GitHub Radar",
       navComics: "0utKast Comics",
       searchPlaceholder: "Search...",
@@ -43,6 +56,17 @@
       catShorts: "4K Shorts",
       catAi: "AI & Courses",
       catOther: "Other Games",
+      highlightsKicker: "EXTERNAL RADAR · CURATED PICKS",
+      highlightsTitle: "Featured News & Links",
+      topicAll: "All",
+      topicAi: "AI",
+      topicOreilly: "O'Reilly",
+      topicDev: "Dev & Tools",
+      topicOss: "Open Source",
+      readSummary: "Read summary",
+      openSource: "Source",
+      curatorNoteLbl: "0utKast's Note",
+      noHighlights: "No highlighted links match this filter.",
       radarKicker: "AUTO-SYNCED · GITHUB ACTIONS",
       radarTitle: "Live GitHub Repository Radar (0utKast)",
       updatedLbl: "Updated",
@@ -54,15 +78,25 @@
 
   const state = {
     news: [],
+    highlights: [],
     repos: [],
     updatedAt: "",
     lang: "es",
     theme: "dark",
     cat: "all",
+    highlightTopic: "all",
     query: "",
   };
 
   const $ = (id) => document.getElementById(id);
+
+  function escHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
 
   function t(k) {
     return (I18N[state.lang] && I18N[state.lang][k]) || k;
@@ -180,6 +214,62 @@
     }).join("");
   }
 
+  function renderHighlights() {
+    const grid = $("highlightsGrid");
+    if (!grid) return;
+    const q = state.query.trim().toLowerCase();
+    const filtered = state.highlights.filter((h) => {
+      if (state.highlightTopic !== "all" && h.topic !== state.highlightTopic) return false;
+      if (!q) return true;
+      const m = h[state.lang] || {};
+      const hay = `${m.title || ""} ${m.summary || ""} ${m.note || ""} ${h.source || ""} ${(m.tags || []).join(" ")}`.toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (!filtered.length) {
+      grid.innerHTML = `<p style="color:var(--text-dim)">${t("noHighlights")}</p>`;
+      return;
+    }
+
+    const noteSvg = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg>';
+
+    grid.innerHTML = filtered.map((h) => {
+      const m = h[state.lang];
+      const tagsHtml = (m.tags || []).slice(0, 4).map((tg) => `<span class="tag">${escHtml(tg)}</span>`).join("");
+      const imgHtml = h.image
+        ? `<a class="highlight-card-img" href="${escHtml(h.url)}"><img src="${escHtml(h.image)}" alt="${escHtml(m.title)}" loading="lazy" width="1280" height="720" /></a>`
+        : "";
+      const noteHtml = m.note
+        ? `<div class="curator-note"><span class="curator-note-label">${noteSvg} ${escHtml(t("curatorNoteLbl"))}</span><p>${escHtml(m.note)}</p></div>`
+        : "";
+
+      return `
+        <article class="highlight-card">
+          ${imgHtml}
+          <div class="highlight-card-body">
+            <div>
+              <div class="post-meta-row">
+                <div class="badge-group">
+                  <span class="source-badge">${escHtml(h.source)}</span>
+                  <span class="cat-badge">${escHtml(h.topicLabel[state.lang])}</span>
+                </div>
+                <time datetime="${escHtml(h.date)}">${escHtml(h.date)}</time>
+              </div>
+              <h3 class="news-card-title"><a href="${escHtml(h.url)}">${escHtml(m.title)}</a></h3>
+              <p class="news-card-sum">${escHtml(m.summary)}</p>
+              ${noteHtml}
+              <div class="tag-row">${tagsHtml}</div>
+            </div>
+            <div class="card-links">
+              <a href="${escHtml(h.url)}">${escHtml(t("readSummary"))} →</a>
+              <a href="${escHtml(h.source_url)}" target="_blank" rel="noopener noreferrer">${escHtml(t("openSource"))}: ${escHtml(h.source)} ↗</a>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
   function renderRadar() {
     const q = state.query.trim().toLowerCase();
     const list = state.repos.filter((r) => {
@@ -215,6 +305,7 @@
         applyLang(btn.dataset.lang);
         renderFrontPage();
         renderNewsGrid();
+        renderHighlights();
         renderRadar();
       });
     });
@@ -227,9 +318,18 @@
       });
     });
 
+    document.querySelectorAll(".highlight-filter-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        state.highlightTopic = chip.dataset.topic;
+        document.querySelectorAll(".highlight-filter-chip").forEach((c) => c.classList.toggle("is-active", c === chip));
+        renderHighlights();
+      });
+    });
+
     $("searchInput").addEventListener("input", (e) => {
       state.query = e.target.value;
       renderNewsGrid();
+      renderHighlights();
       renderRadar();
     });
   }
@@ -241,17 +341,20 @@
       ? savedLang
       : ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
 
-    const [newsRes, reposRes] = await Promise.all([
+    const [newsRes, highlightsRes, reposRes] = await Promise.all([
       fetch("data/news.json").then((r) => r.json()),
+      fetch("data/highlights.json").then((r) => r.json()).catch(() => ({ highlights: [] })),
       fetch("data/repos_live.json").then((r) => r.json()),
     ]);
     state.news = newsRes.posts || [];
+    state.highlights = highlightsRes.highlights || [];
     state.repos = reposRes.repos || [];
     state.updatedAt = reposRes.updatedAt || newsRes.updatedAt || "";
 
     applyLang(autoLang);
     renderFrontPage();
     renderNewsGrid();
+    renderHighlights();
     renderRadar();
     bindEvents();
   }

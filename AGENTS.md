@@ -3,8 +3,9 @@
 Este repositorio (`C:\Users\educa\Documents\web_dinamica_github`) actúa como **portal central de noticias, lanzamientos y creaciones de 0utKast** en **https://0utkast.github.io/**.
 
 ## 1. Arquitectura Obligatoria del Sitio
-- **Fuente única de noticias:** todos los artículos viven en `content/posts/YYYY-MM-DD-<slug>.md` con cabecera JSON entre líneas `---` y cuerpo bilingüe separado por `<!-- ES -->` y `<!-- EN -->`.
-- **Generación estática reproducible:** ejecutar siempre `python scripts/build_site.py` tras añadir o editar un artículo para regenerar `data/news.json`, `data/repos_live.json`, `index.html`, `posts/<slug>.html`, `feed.xml` y `sitemap.xml`.
+- **Fuente única de noticias:** todos los artículos propios viven en `content/posts/YYYY-MM-DD-<slug>.md` con cabecera JSON entre líneas `---` y cuerpo bilingüe separado por `<!-- ES -->` y `<!-- EN -->`.
+- **Noticias y enlaces destacados externos:** la selección curada (O'Reilly, Hugging Face, feeds) vive en `content/highlights/YYYY-MM-DD-<slug>.md` (plantilla en `content/templates/highlight_template.md`, CLI `python scripts/new_highlight.py ...`) con campo `note` opcional para comentarios de 0utKast.
+- **Generación estática reproducible:** ejecutar siempre `python scripts/build_site.py` tras añadir o editar un artículo o destacada para regenerar `data/news.json`, `data/highlights.json`, `data/repos_live.json`, `index.html`, `posts/<slug>.html`, `highlights/<slug>.html`, `feed.xml` y `sitemap.xml`.
 - **Automatización diaria:** `.github/workflows/auto-update.yml` actualiza automáticamente `data/repos_live.json` con la actividad pública reciente de `0utKast` en GitHub cada día y ante cambios en `content/` o `scripts/`.
 - **Respaldo del sitio histórico:** la web original previa a la renovación se conserva intacta en la rama remota `origin/archive-old-site` (y en copia local excluida de Git en `backup_old_site/`).
 

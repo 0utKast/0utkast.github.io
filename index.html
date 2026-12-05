@@ -31,6 +31,7 @@
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="#top" class="nav-link" data-i18n="navFront">Portada</a>
         <a href="#newsFeed" class="nav-link" data-i18n="navNews">Noticias</a>
+        <a href="#highlightsFeed" class="nav-link" data-i18n="navHighlights">Destacadas</a>
         <a href="#githubRadar" class="nav-link" data-i18n="navRadar">Radar GitHub</a>
         <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-i18n="navComics">0utKast Comics</a>
       </nav>
@@ -109,6 +110,26 @@
       </div>
 
       <div class="news-grid" id="newsGrid"></div>
+    </section>
+
+    <!-- Curated External Highlights & Feed Picks -->
+    <section class="highlights-section" id="highlightsFeed" aria-labelledby="highlightsHeading">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker" data-i18n="highlightsKicker">RADAR EXTERNO · SELECCIÓN CURADA</span>
+          <h2 class="section-title" id="highlightsHeading" data-i18n="highlightsTitle">Noticias y Enlaces Destacados</h2>
+        </div>
+
+        <div class="filter-bar" id="highlightFilterBar" role="group" aria-label="Highlights topic filter">
+          <button type="button" class="highlight-filter-chip is-active" data-topic="all" data-i18n="topicAll">Todas</button>
+          <button type="button" class="highlight-filter-chip" data-topic="ia" data-i18n="topicAi">IA</button>
+          <button type="button" class="highlight-filter-chip" data-topic="oreilly" data-i18n="topicOreilly">O'Reilly</button>
+          <button type="button" class="highlight-filter-chip" data-topic="dev" data-i18n="topicDev">Desarrollo</button>
+          <button type="button" class="highlight-filter-chip" data-topic="open-source" data-i18n="topicOss">Open Source</button>
+        </div>
+      </div>
+
+      <div class="highlights-grid" id="highlightsGrid"></div>
     </section>
 
     <!-- Live GitHub Radar -->
