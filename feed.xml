@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio</title>
+      <link>https://0utkast.github.io/posts/graviqwen4-agente-local.html</link>
+      <guid>https://0utkast.github.io/posts/graviqwen4-agente-local.html</guid>
+      <pubDate>Sun, 06 Dec 2026 12:55:00 +0000</pubDate>
+      <description>Nuevo análisis y demostración en 4K: recorremos la cabina visual de GraviQwen 4 ejecutándose 100 % en local sobre Qwen 4 MoE (35B / 3B activos), auditamos un lector de feeds creado desde cero en una pasada (32 tests en 0,52 s) y clonamos y arrancamos O&#x27;Reilly Pulse desde GitHub en Windows.</description>
+    </item>
+    <item>
       <title>[Destacada] BitCraft Online abre su código casi al completo: qué podemos aprender para NPCs generativos con Qwen 4 y qué prohíbe su licencia</title>
       <link>https://0utkast.github.io/highlights/bitcraft-online-open-source.html</link>
       <guid>https://0utkast.github.io/highlights/bitcraft-online-open-source.html</guid>

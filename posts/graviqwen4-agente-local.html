@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio — 0utKast Dispatch</title>
+  <meta name="description" content="Nuevo análisis y demostración en 4K: recorremos la cabina visual de GraviQwen 4 ejecutándose 100 % en local sobre Qwen 4 MoE (35B / 3B activos), auditamos un lector de feeds creado desde cero en una pasada (32 tests en 0,52 s) y clonamos y arrancamos O&#x27;Reilly Pulse desde GitHub en Windows." />
+  <meta property="og:title" content="GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio" />
+  <meta property="og:description" content="Nuevo análisis y demostración en 4K: recorremos la cabina visual de GraviQwen 4 ejecutándose 100 % en local sobre Qwen 4 MoE (35B / 3B activos), auditamos un lector de feeds creado desde cero en una pasada (32 tests en 0,52 s) y clonamos y arrancamos O&#x27;Reilly Pulse desde GitHub en Windows." />
+  <meta property="og:image" content="https://0utkast.github.io/assets/img/graviqwen4-agente-local.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=1e01536f" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-herramientas lang-es">Otros Juegos</span>
+        <span class="cat-badge cat-herramientas lang-en" hidden>Other Games</span>
+        <time datetime="2026-12-06">2026-12-06</time>
+      </div>
+
+      <h1 class="article-headline lang-es">GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio</h1>
+      <h1 class="article-headline lang-en" hidden>GraviQwen 4: Local Agent — Building &amp; Deploying Apps with Qwen 4 MoE at Zero Cloud Cost</h1>
+
+      <p class="article-deck lang-es">Nuevo análisis y demostración en 4K: recorremos la cabina visual de GraviQwen 4 ejecutándose 100 % en local sobre Qwen 4 MoE (35B / 3B activos), auditamos un lector de feeds creado desde cero en una pasada (32 tests en 0,52 s) y clonamos y arrancamos O&#x27;Reilly Pulse desde GitHub en Windows.</p>
+      <p class="article-deck lang-en" hidden>New 4K deep-dive and live demo: explore the GraviQwen 4 visual cockpit running 100% locally on Qwen 4 MoE (35B total / 3B active), audit a feed reader built from scratch in a single pass (32 tests passing in 0.52s), and clone and launch O&#x27;Reilly Pulse from GitHub on Windows.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/graviqwen4-agente-local.webp" alt="GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/FlAcvQ-Yep0" target="_blank" rel="noopener noreferrer">Ver Vídeo 4K en YouTube ↗</a><a class="btn btn-secondary" href="https://0utkast.github.io/" target="_blank" rel="noopener noreferrer">Outkast Dispatch (La Central) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/graviqwen4-local" target="_blank" rel="noopener noreferrer">GraviQwen 4 en GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/oreilly-pulse-webgpu" target="_blank" rel="noopener noreferrer">Demo: O&#x27;Reilly Pulse (GitHub) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/FlAcvQ-Yep0" target="_blank" rel="noopener noreferrer">Watch 4K Video on YouTube ↗</a><a class="btn btn-secondary" href="https://0utkast.github.io/" target="_blank" rel="noopener noreferrer">Outkast Dispatch (Central Hub) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/graviqwen4-local" target="_blank" rel="noopener noreferrer">GraviQwen 4 on GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/oreilly-pulse-webgpu" target="_blank" rel="noopener noreferrer">Demo: O&#x27;Reilly Pulse (GitHub) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está disponible en <strong>YouTube en 4K UHD</strong> el vídeo de presentación y demostración práctica de <strong><a href="https://youtu.be/FlAcvQ-Yep0" target="_blank" rel="noopener noreferrer">GraviQwen 4: Agente local</a></strong>, acompañado de todos nuestros lanzamientos, guías y repositorios centralizados en <strong><a href="https://0utkast.github.io/" target="_blank" rel="noopener noreferrer">Outkast Dispatch (<code>0utkast.github.io</code>)</a></strong>.</p>
+<p>Partimos de una pregunta real que inquieta hoy a muchos desarrolladores: por qué otros equipos entregan aplicaciones completas en una sola tarde. La respuesta está en pasar del chat de copiar y pegar a trabajar con <strong>agentes integrados</strong>, sin que el coste siga siendo una excusa gracias a modelos abiertos como <strong>Qwen 4 MoE (<code>35B</code> totales / <code>3B</code> activos, <code>&gt; 60 tok/s</code> en consumo doméstico)</strong> y estrategias híbridas —recordando siempre que no se trata de pulsar un botón mágico, sino de dirigir, revisar y verificar.</p>
+<h3>Qué verás en este lanzamiento y demostración en 4K</h3>
+<ul>
+<li><strong>Portal central:</strong> Todos nuestros proyectos, artículos y actualizaciones quedan enlazados desde <strong><a href="https://0utkast.github.io/" target="_blank" rel="noopener noreferrer">Outkast Dispatch</a></strong>.</li>
+<li><strong>Cabina visual de GraviQwen 4 al detalle:</strong> Arranque en un clic, explorador integrado de carpetas y ramas Git, modos <strong><code>Plan</code> vs. <code>Ejecutar</code></strong>, políticas <strong><code>Revisar</code> vs. <code>Auto</code></strong> con botón <strong><code>Revertir</code></strong>, avisos sonoros, chat con caja desplegable de <code>Pensamiento</code>, entrada multimodal (<code>Ctrl+V</code> 4K optimizado o nativo), selector de esfuerzo (<code>off</code> / <code>low</code> / <code>high</code> / <code>xhigh</code>) y barra de telemetría en vivo (<code>VRAM</code>, <code>RAM</code>, <code>tok/s</code>, ventana de contexto <code>32K</code> y carga GPU/CPU).</li>
+<li><strong>Prueba real 1 — Lector de feeds completo en una sola pasada:</strong> Partiendo de una carpeta vacía, el agente generó plan, servidor modular Python, SQLite, interfaz web offline y <strong><code>32</code> pruebas en verde en <code>0,52 s</code></strong>, junto a una auditoría honesta (<code>8,5 / 10</code>) señalando los 4 ajustes concretos donde el criterio humano sigue marcando la diferencia.</li>
+<li><strong>Prueba real 2 — Clonar, instalar y arrancar <a href="https://github.com/0utKast/oreilly-pulse-webgpu" target="_blank" rel="noopener noreferrer"><code>O&#x27;Reilly Pulse</code></a> desde GitHub:</strong> Le pegamos la URL del repositorio público en una carpeta vacía, el agente lee su documentación, verifica <code>Node.js</code> y <code>node:sqlite</code>, adapta el entorno en Windows y deja la aplicación funcionando en el navegador local.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/FlAcvQ-Yep0" title="GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>The <strong>4K UHD walkthrough and live demo</strong> of <strong><a href="https://youtu.be/FlAcvQ-Yep0" target="_blank" rel="noopener noreferrer">GraviQwen 4: Local Agent</a></strong> is now live on YouTube, alongside all our releases, tutorials, and open-source repositories centralized at <strong><a href="https://0utkast.github.io/" target="_blank" rel="noopener noreferrer">Outkast Dispatch (<code>0utkast.github.io</code>)</a></strong>.</p>
+<p>We start from a real question facing many developers today: how small teams ship complete applications in a single afternoon. The answer lies in moving from copy-paste chat windows to <strong>workspace-integrated coding agents</strong>, where cloud pricing is no longer an excuse thanks to open quantized models like <strong>Qwen 4 MoE (<code>35B</code> total / <code>3B</code> active, <code>60+ tok/s</code> on consumer hardware)</strong> and hybrid workflows — while emphasizing that agents are never a &quot;magic button&quot;, but a tool that demands planning, diff review, and verification.</p>
+<h3>Highlights Featured in This 4K Release</h3>
+<ul>
+<li><strong>Central Hub:</strong> Access every tool, comic, course, and release dispatch at <strong><a href="https://0utkast.github.io/" target="_blank" rel="noopener noreferrer">Outkast Dispatch</a></strong>.</li>
+<li><strong>Full Tour of the GraviQwen 4 Cockpit:</strong> One-click desktop launch, built-in folder and Git branch browser, <strong><code>Plan</code> vs. <code>Execute</code></strong> modes, <strong><code>Review</code> vs. <code>Auto</code></strong> policies with one-click <strong><code>Revert</code></strong>, audio approval alerts, transparent <code>Thinking</code> traces, multimodal input (<code>Ctrl+V</code> 4K-&gt;1280px or native), 4-tier reasoning effort selector, and live hardware telemetry (<code>VRAM</code>, <code>RAM</code>, <code>tok/s</code>, <code>32K</code> context meter, and GPU/CPU split).</li>
+<li><strong>Live Test #1 — Full RSS/Atom Feed Reader in One Pass:</strong> Starting from an empty folder, the local agent produced a modular Python backend, SQLite schema, offline web UI, and <strong><code>32</code> passing tests in <code>0.52s</code></strong>, paired with an honest <code>8.5 / 10</code> code audit highlighting the remaining 15% for human-guided iteration.</li>
+<li><strong>Live Test #2 — Cloning &amp; Launching <a href="https://github.com/0utKast/oreilly-pulse-webgpu" target="_blank" rel="noopener noreferrer"><code>O&#x27;Reilly Pulse</code></a> from GitHub on Windows:</strong> Pasting a public GitHub URL lets the agent read the docs, verify <code>Node.js</code> + <code>node:sqlite</code>, configure the local environment, and bring the app live in the browser.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="the-netrunners-creed-v1.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Lanzamiento de «El Credo de un Netrunner v1.0.0»: Campaña de 7 Episodios, Cortos 4K y Cómic de 45 Páginas</strong><strong class="lang-en" hidden>Out Now: «The Netrunner&#x27;s Creed v1.0.0» — 7-Episode Campaign, 4K Animated Shorts &amp; 45-Page Graphic Novel</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:graviqwen4-agente-local" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=43d9da2e"></script>
+</body>
+</html>
