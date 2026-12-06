@@ -73,12 +73,14 @@ def md_to_html(md_text: str) -> str:
 
     def inline_fmt(s: str) -> str:
         s = html.escape(s)
-        # Links [text](url)
-        s = re.sub(
-            r"\[([^\]]+)\]\((https?://[^)]+)\)",
-            r'<a href="\2" target="_blank" rel="noopener noreferrer">\1</a>',
-            s,
-        )
+        # Links [text](url) — keep internal 0utkast.github.io links in same tab
+        def _repl_link(m: re.Match[str]) -> str:
+            label, href = m.group(1), m.group(2)
+            if href.startswith(f"{SITE_URL}/") or href == SITE_URL:
+                return f'<a href="{href}">{label}</a>'
+            return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{label}</a>'
+
+        s = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", _repl_link, s)
         # Inline code
         s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
         # Bold & italic
@@ -242,12 +244,16 @@ def render_article_page(
     links_en_html = []
     for lk in post.get("links", []):
         cls = "btn btn-primary" if lk.get("primary") else "btn btn-secondary"
-        u_es = html.escape(lk["url"])
-        u_en = html.escape(lk.get("url_en") or lk["url"])
+        raw_es = lk["url"]
+        raw_en = lk.get("url_en") or raw_es
+        u_es = html.escape(raw_es)
+        u_en = html.escape(raw_en)
         l_es = html.escape(lk["label_es"])
         l_en = html.escape(lk["label_en"])
-        links_es_html.append(f'<a class="{cls}" href="{u_es}" target="_blank" rel="noopener noreferrer">{l_es} ↗</a>')
-        links_en_html.append(f'<a class="{cls}" href="{u_en}" target="_blank" rel="noopener noreferrer">{l_en} ↗</a>')
+        attr_es = "" if raw_es.startswith(f"{SITE_URL}/") else ' target="_blank" rel="noopener noreferrer"'
+        attr_en = "" if raw_en.startswith(f"{SITE_URL}/") else ' target="_blank" rel="noopener noreferrer"'
+        links_es_html.append(f'<a class="{cls}" href="{u_es}"{attr_es}>{l_es} ↗</a>')
+        links_en_html.append(f'<a class="{cls}" href="{u_en}"{attr_en}>{l_en} ↗</a>')
 
     yt_es = post.get("youtube_es") or post.get("youtube_trailer") or ""
     yt_en = post.get("youtube_en") or post.get("youtube_trailer") or ""
@@ -314,7 +320,7 @@ def render_article_page(
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
-        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -517,7 +523,7 @@ def render_highlight_page(
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
         <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
-        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -716,7 +722,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
         <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
-        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -878,7 +884,7 @@ def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="index.html" class="nav-link is-current" data-es="Comunidad" data-en="Community">Comunidad</a>
-        <a href="https://0utkast.github.io/comics/" target="_blank" rel="noopener noreferrer" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 

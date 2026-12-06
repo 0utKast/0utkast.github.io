@@ -142,7 +142,8 @@
     const ctas = (lead.links || []).slice(0, 3).map((lk) => {
       const lbl = state.lang === "es" ? lk.label_es : lk.label_en;
       const url = (state.lang === "en" && lk.url_en) ? lk.url_en : lk.url;
-      return `<a class="btn btn-secondary" href="${url}" target="_blank" rel="noopener noreferrer">${lbl} ↗</a>`;
+      const extAttrs = url.startsWith("https://0utkast.github.io/") ? "" : ' target="_blank" rel="noopener noreferrer"';
+      return `<a class="btn btn-secondary" href="${url}"${extAttrs}>${lbl} ↗</a>`;
     }).join("");
 
     $("leadStory").innerHTML = `
@@ -239,6 +240,7 @@
       const firstExt = (item.links || [])[0];
       const extUrl = firstExt ? ((state.lang === "en" && firstExt.url_en) ? firstExt.url_en : firstExt.url) : null;
       const extLbl = firstExt ? (state.lang === "es" ? firstExt.label_es : firstExt.label_en) : "";
+      const extAttrs = extUrl && extUrl.startsWith("https://0utkast.github.io/") ? "" : ' target="_blank" rel="noopener noreferrer"';
 
       return `
         <article class="news-card">
@@ -257,7 +259,7 @@
             </div>
             <div class="card-links">
               <a href="${escHtml(item.url)}">${escHtml(t("readFull"))} →</a>
-              ${extUrl ? `<a href="${escHtml(extUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(extLbl)} ↗</a>` : ""}
+              ${extUrl ? `<a href="${escHtml(extUrl)}"${extAttrs}>${escHtml(extLbl)} ↗</a>` : ""}
             </div>
           </div>
         </article>
