@@ -3,6 +3,24 @@
   "count": 29,
   "repos": [
     {
+      "name": "graviqwen4-local",
+      "url": "https://github.com/0utKast/graviqwen4-local",
+      "homepage": "https://0utkast.github.io/",
+      "description": "GraviQwen 4: Agente local 100% offline con Qwen 4 MoE (35B/3B), diffs reversibles, aprobacion PowerShell, multimodalidad y telemetria en vivo",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-06",
+      "topics": [
+        "ai-agents",
+        "fastapi",
+        "llama-cpp",
+        "local-llm",
+        "qwen4",
+        "react",
+        "windows"
+      ]
+    },
+    {
       "name": "comics",
       "url": "https://github.com/0utKast/comics",
       "homepage": "",
@@ -367,16 +385,6 @@
       "language": "C++",
       "stars": 0,
       "pushedAt": "2026-03-17",
-      "topics": []
-    },
-    {
-      "name": "proyecto_agente_qwen_adk",
-      "url": "https://github.com/0utKast/proyecto_agente_qwen_adk",
-      "homepage": "",
-      "description": "",
-      "language": "Python",
-      "stars": 9,
-      "pushedAt": "2026-03-04",
       "topics": []
     }
   ]
