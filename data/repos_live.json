@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-06T15:17:24Z",
+  "updatedAt": "2026-12-06T16:05:59Z",
   "count": 29,
   "repos": [
+    {
+      "name": "comics",
+      "url": "https://github.com/0utKast/comics",
+      "homepage": "",
+      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-06",
+      "topics": [
+        "bilingual",
+        "comic-reader",
+        "comics",
+        "cyberpunk2077",
+        "github-pages",
+        "graphic-novel",
+        "open-permissions"
+      ]
+    },
     {
       "name": "graviqwen4-local",
       "url": "https://github.com/0utKast/graviqwen4-local",
@@ -18,24 +36,6 @@
         "qwen4",
         "react",
         "windows"
-      ]
-    },
-    {
-      "name": "comics",
-      "url": "https://github.com/0utKast/comics",
-      "homepage": "",
-      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-05",
-      "topics": [
-        "bilingual",
-        "comic-reader",
-        "comics",
-        "cyberpunk2077",
-        "github-pages",
-        "graphic-novel",
-        "open-permissions"
       ]
     },
     {
