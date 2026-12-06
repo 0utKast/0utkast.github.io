@@ -1,0 +1,99 @@
+{
+  "brand": "0utKast 4K Shorts",
+  "portalUrl": "https://0utkast.github.io/shorts/",
+  "shorts": [
+    {
+      "slug": "netrunners-creed",
+      "issueNumber": "02",
+      "date": "2026-12-05",
+      "featured": true,
+      "universe": "Cyberpunk 2077",
+      "resolution": "4K UHD",
+      "image": "assets/img/netrunners-creed.webp",
+      "trailer": {
+        "youtubeId": "G9-wn7kWutw",
+        "duration": "2:40"
+      },
+      "links": {
+        "post": "../posts/the-netrunners-creed-v1.html",
+        "comicEs": "https://0utkast.github.io/comics/#read/netrunners-creed/es/1",
+        "comicEn": "https://0utkast.github.io/comics/#read/netrunners-creed/en/1",
+        "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40625",
+        "github": "https://github.com/0utKast/cyberpunk2077-netrunners-creed"
+      },
+      "es": {
+        "youtubeId": "UQSJNYkupv0",
+        "duration": "21:03",
+        "title": "El Credo de un Netrunner",
+        "subtitle": "Cortometraje Animado Completo · Actos I–IV",
+        "synopsis": "Cuando salta una baliza previa al DataKrash de 2022 bajo Night City, V y Dante «Rastro» Morales recorren las escuelas de netrunning —Maelstrom, Garra de Tigre, Hijos del Vudú, Arasaka y NetWatch— hasta descender a la bóveda Codex-0.",
+        "tags": [
+          "Audio Español",
+          "4K UHD",
+          "21:03",
+          "Cyberpunk 2077"
+        ]
+      },
+      "en": {
+        "youtubeId": "uqCXKpVtDrg",
+        "duration": "20:14",
+        "title": "The Netrunner's Creed",
+        "subtitle": "Full Animated Short Film · Acts I–IV",
+        "synopsis": "When a pre-DataKrash 2022 distress beacon fires beneath Night City, V and Dante \"Trace\" Morales navigate Maelstrom, Tyger Claws, the Voodoo Boys, Arasaka, and NetWatch all the way into the Codex-0 Cyberspace Vault.",
+        "tags": [
+          "English Audio",
+          "4K UHD",
+          "20:14",
+          "Cyberpunk 2077"
+        ]
+      }
+    },
+    {
+      "slug": "project-icarus",
+      "issueNumber": "01",
+      "date": "2026-12-02",
+      "featured": false,
+      "universe": "Cyberpunk 2077",
+      "resolution": "4K UHD",
+      "image": "assets/img/project-icarus.webp",
+      "trailer": {
+        "youtubeId": "ZGajwsbr6O8",
+        "duration": "4K"
+      },
+      "links": {
+        "post": "../posts/project-icarus-free-flight.html",
+        "comicEs": "https://0utkast.github.io/comics/#read/project-icarus/es/1",
+        "comicEn": "https://0utkast.github.io/comics/#read/project-icarus/en/1",
+        "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40116",
+        "github": "https://github.com/0utKast/cyberpunk2077-project-icarus"
+      },
+      "es": {
+        "youtubeId": "sNng2ZhQLH8",
+        "duration": "~21 min",
+        "title": "Proyecto Ícaro: El Fantasma de 2022",
+        "subtitle": "Cortometraje Animado Completo · 5 Actos",
+        "synopsis": "Cincuenta y cinco años después de desaparecer en la Cuarta Guerra Corporativa, el Dr. Tomás Salgado guía a V desde un búnker Faraday olvidado hasta el vuelo libre antigravedad sobre Night City, el encuentro con Alt Cunningham y el secreto orbital de North Oak.",
+        "tags": [
+          "Audio Español",
+          "4K UHD",
+          "~21 min",
+          "Cyberpunk 2077"
+        ]
+      },
+      "en": {
+        "youtubeId": "pNofPhQKQyY",
+        "duration": "~20 min",
+        "title": "Project Icarus: The Ghost of 2022",
+        "subtitle": "Full Animated Short Film · 5 Acts",
+        "synopsis": "Fifty-five years after vanishing in the Fourth Corporate War, Dr. Tomás Salgado leads V from a sealed Faraday vault to silent antigravity flight above Night City, a Blackwall encounter with Alt Cunningham, and the North Oak orbital secret.",
+        "tags": [
+          "English Audio",
+          "4K UHD",
+          "~20 min",
+          "Cyberpunk 2077"
+        ]
+      }
+    }
+  ],
+  "updatedAt": "2026-12-06T19:24:52Z"
+}

@@ -5,7 +5,7 @@
   "category": "cortos",
   "featured": false,
   "image": "assets/img/project-icarus.webp",
-  "youtube_es": "pNofPhQKQyY",
+  "youtube_es": "sNng2ZhQLH8",
   "youtube_en": "pNofPhQKQyY",
   "youtube_trailer": "ZGajwsbr6O8",
   "es": {
@@ -21,7 +21,7 @@
   "links": [
     { "label_es": "Mod en Nexus #40116", "label_en": "Nexus Mods #40116", "url": "https://www.nexusmods.com/cyberpunk2077/mods/40116", "primary": true },
     { "label_es": "Leer Cómic 38 pág.", "label_en": "Read 38p Comic", "url": "https://0utkast.github.io/comics/#read/project-icarus/es/1", "url_en": "https://0utkast.github.io/comics/#read/project-icarus/en/1" },
-    { "label_es": "Corto 4K (YouTube)", "label_en": "4K Short Film", "url": "https://youtu.be/pNofPhQKQyY" },
+    { "label_es": "Corto 4K (ES)", "label_en": "4K Short Film (EN)", "url": "https://youtu.be/sNng2ZhQLH8", "url_en": "https://youtu.be/pNofPhQKQyY" },
     { "label_es": "Tráiler 4K", "label_en": "4K Trailer", "url": "https://youtu.be/ZGajwsbr6O8" },
     { "label_es": "GitHub", "label_en": "GitHub", "url": "https://github.com/0utKast/cyberpunk2077-project-icarus" }
   ]

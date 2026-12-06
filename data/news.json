@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:05:59Z",
+  "updatedAt": "2026-12-06T19:24:52Z",
   "count": 8,
   "posts": [
     {
@@ -197,7 +197,7 @@
       "category": "cortos",
       "featured": false,
       "image": "assets/img/project-icarus.webp",
-      "youtube_es": "pNofPhQKQyY",
+      "youtube_es": "sNng2ZhQLH8",
       "youtube_en": "pNofPhQKQyY",
       "youtube_trailer": "ZGajwsbr6O8",
       "es": {
@@ -234,9 +234,10 @@
           "url_en": "https://0utkast.github.io/comics/#read/project-icarus/en/1"
         },
         {
-          "label_es": "Corto 4K (YouTube)",
-          "label_en": "4K Short Film",
-          "url": "https://youtu.be/pNofPhQKQyY"
+          "label_es": "Corto 4K (ES)",
+          "label_en": "4K Short Film (EN)",
+          "url": "https://youtu.be/sNng2ZhQLH8",
+          "url_en": "https://youtu.be/pNofPhQKQyY"
         },
         {
           "label_es": "Tráiler 4K",
