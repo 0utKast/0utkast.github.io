@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>[Destacada] Microsoft Freehand: el harness minimalista que mejora a los agentes frontera a mitad de coste (y por qué en local el efecto se invierte)</title>
+      <link>https://0utkast.github.io/highlights/microsoft-freehand-agent-harness.html</link>
+      <guid>https://0utkast.github.io/highlights/microsoft-freehand-agent-harness.html</guid>
+      <pubDate>Mon, 07 Dec 2026 22:05:00 +0000</pubDate>
+      <description>Microsoft Research libera bajo licencia MIT un harness con ~200 palabras de prompt, un único bash y memoria editable (transcript.json): sube +5,1 puntos y recorta un 49 % el gasto de API en modelos frontera, pero pierde en modelos pequeños y carece de sandbox.</description>
+    </item>
+    <item>
       <title>GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio</title>
       <link>https://0utkast.github.io/posts/graviqwen4-agente-local.html</link>
       <guid>https://0utkast.github.io/posts/graviqwen4-agente-local.html</guid>
