@@ -97,6 +97,20 @@
     return (I18N[state.lang] && I18N[state.lang][k]) || k;
   }
 
+  const EN_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  function formatDisplayDate(isoStr, lang = state.lang) {
+    const raw = String(isoStr || "").trim();
+    const m = raw.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return raw;
+    const yyyy = m[1];
+    const mm = Number(m[2]);
+    const dd = Number(m[3]);
+    if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return raw;
+    if (lang === "en") return `${EN_MONTHS[mm - 1]} ${dd}, ${yyyy}`;
+    return `${String(dd).padStart(2, "0")}/${String(mm).padStart(2, "0")}/${yyyy}`;
+  }
+
   function applyTheme(th) {
     state.theme = th === "light" ? "light" : "dark";
     document.documentElement.dataset.theme = state.theme;
@@ -137,7 +151,7 @@
     const latestItem = unified[0] || state.news[0];
     $("tickerLink").href = latestItem.url;
     $("tickerLink").textContent = latestItem[state.lang].title;
-    $("tickerDate").textContent = latestItem.date;
+    $("tickerDate").textContent = formatDisplayDate(latestItem.date);
 
     const lead = state.news.find((p) => p.featured) || state.news[0];
     const m = lead[state.lang];
@@ -158,7 +172,7 @@
         <div class="lead-body">
           <div class="post-meta-row">
             <span class="cat-badge cat-${escHtml(lead.category)}">${cat}</span>
-            <time datetime="${lead.date}">${lead.date}</time>
+            <time datetime="${lead.date}">${formatDisplayDate(lead.date)}</time>
           </div>
           <h1 class="lead-title"><a href="${lead.url}">${m.title}</a></h1>
           <p class="lead-summary">${m.summary}</p>
@@ -181,7 +195,7 @@
         <a class="wire-item" href="${escHtml(item.url)}">
           <div class="${metaCls}">
             <span>${metaLabel}</span>
-            <span class="wire-item-date">${escHtml(item.date)}</span>
+            <span class="wire-item-date">${escHtml(formatDisplayDate(item.date))}</span>
           </div>
           <span class="wire-item-title">${escHtml(item[state.lang].title)}</span>
         </a>
@@ -225,7 +239,7 @@
               <div>
                 <div class="post-meta-row">
                   <span class="source-badge">${escHtml(t("highlightBadgePrefix"))} · ${escHtml(item.source)}</span>
-                  <time datetime="${escHtml(item.date)}">${escHtml(item.date)}</time>
+                  <time datetime="${escHtml(item.date)}">${escHtml(formatDisplayDate(item.date))}</time>
                 </div>
                 <h3 class="news-card-title"><a href="${escHtml(item.url)}">${escHtml(m.title)}</a></h3>
                 <p class="news-card-sum">${escHtml(m.summary)}</p>
@@ -255,7 +269,7 @@
             <div>
               <div class="post-meta-row">
                 <span class="cat-badge cat-${escHtml(item.category)}">${escHtml(item.categoryLabel[state.lang])}</span>
-                <time datetime="${escHtml(item.date)}">${escHtml(item.date)}</time>
+                <time datetime="${escHtml(item.date)}">${escHtml(formatDisplayDate(item.date))}</time>
               </div>
               <h3 class="news-card-title"><a href="${escHtml(item.url)}">${escHtml(m.title)}</a></h3>
               <p class="news-card-sum">${escHtml(m.summary)}</p>
@@ -278,13 +292,13 @@
       return `${r.name} ${r.description} ${(r.topics || []).join(" ")}`.toLowerCase().includes(q);
     }).slice(0, 12);
 
-    $("radarUpdated").textContent = state.updatedAt ? `${t("updatedLbl")}: ${state.updatedAt.slice(0, 10)}` : "";
+    $("radarUpdated").textContent = state.updatedAt ? `${t("updatedLbl")}: ${formatDisplayDate(state.updatedAt)}` : "";
     $("radarGrid").innerHTML = list.map((r) => `
       <a class="repo-card" href="${r.url}" target="_blank" rel="noopener noreferrer">
         <div>
           <div class="repo-head">
             <span class="repo-name">${r.name}</span>
-            <span class="repo-date">${r.pushedAt}</span>
+            <span class="repo-date">${escHtml(formatDisplayDate(r.pushedAt))}</span>
           </div>
           <p class="repo-desc">${r.description || "GitHub Repository"}</p>
         </div>

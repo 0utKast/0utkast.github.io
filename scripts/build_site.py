@@ -56,6 +56,20 @@ TOPIC_LABELS = {
     "otros": {"es": "Otros", "en": "Other"},
 }
 
+EN_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def format_date_localized(iso_str: str) -> tuple[str, str]:
+    """Return (ES DD/MM/YYYY, EN Mon D, YYYY) from an ISO-8601 date prefix."""
+    raw = str(iso_str or "").strip()
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})", raw)
+    if not m:
+        return (raw, raw)
+    y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if not (1 <= mo <= 12 and 1 <= d <= 31):
+        return (raw, raw)
+    return (f"{d:02d}/{mo:02d}/{y:04d}", f"{EN_MONTHS[mo - 1]} {d}, {y:04d}")
+
 
 def md_to_html(md_text: str) -> str:
     """Lightweight Markdown-to-HTML converter supporting headings, lists, links, bold, italic, and code."""
@@ -239,6 +253,7 @@ def render_article_page(
     sum_en = html.escape(post["en"]["summary"])
     cat_es = html.escape(post["categoryLabel"]["es"])
     cat_en = html.escape(post["categoryLabel"]["en"])
+    date_es, date_en = format_date_localized(post["date"])
     img_rel = f"../{post['image']}"
     og_img = f"{SITE_URL}/{post['image']}"
 
@@ -346,7 +361,7 @@ def render_article_page(
       <div class="article-meta">
         <span class="cat-badge cat-{html.escape(post['category'])} lang-es">{cat_es}</span>
         <span class="cat-badge cat-{html.escape(post['category'])} lang-en" hidden>{cat_en}</span>
-        <time datetime="{post['date']}">{post['date']}</time>
+        <time datetime="{post['date']}" data-es="{date_es}" data-en="{date_en}">{date_es}</time>
       </div>
 
       <h1 class="article-headline lang-es">{title_es}</h1>
@@ -443,6 +458,7 @@ def render_highlight_page(
     topic_en = html.escape(item["topicLabel"]["en"])
     source_name = html.escape(item["source"])
     source_url = html.escape(item["source_url"])
+    date_es, date_en = format_date_localized(item["date"])
 
     if item["image"]:
         og_meta = f'<meta property="og:image" content="{SITE_URL}/{html.escape(item["image"])}" />'
@@ -551,7 +567,7 @@ def render_highlight_page(
         <span class="source-badge">{source_name}</span>
         <span class="cat-badge lang-es">{topic_es}</span>
         <span class="cat-badge lang-en" hidden>{topic_en}</span>
-        <time datetime="{item['date']}">{item['date']}</time>
+        <time datetime="{item['date']}" data-es="{date_es}" data-en="{date_en}">{date_es}</time>
       </div>
 
       <h1 class="article-headline lang-es">{title_es}</h1>
@@ -627,6 +643,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
         slug = html.escape(item["slug"])
         source_name = html.escape(item["source"])
         source_url = html.escape(item["source_url"])
+        date_es, date_en = format_date_localized(item["date"])
         topic_es = html.escape(item["topicLabel"]["es"])
         topic_en = html.escape(item["topicLabel"]["en"])
         title_es = html.escape(item["es"]["title"])
@@ -675,7 +692,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
                 <span class="cat-badge lang-es">{topic_es}</span>
                 <span class="cat-badge lang-en" hidden>{topic_en}</span>
               </div>
-              <time datetime="{item['date']}">{item['date']}</time>
+              <time datetime="{item['date']}" data-es="{date_es}" data-en="{date_en}">{date_es}</time>
             </div>
             <h2 class="news-card-title lang-es"><a href="{slug}.html">{title_es}</a></h2>
             <h2 class="news-card-title lang-en" hidden><a href="{slug}.html">{title_en}</a></h2>

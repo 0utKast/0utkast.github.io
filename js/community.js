@@ -137,8 +137,23 @@
     return esc(str).replace(/\n/g, "<br />");
   }
 
+  const EN_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
   function formatDate(iso) {
-    return String(iso || "").replace("T", " ").slice(0, 16);
+    const raw = String(iso || "").trim();
+    const m = raw.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T\s](\d{2}:\d{2}))?/);
+    if (!m) return raw.replace("T", " ").slice(0, 16);
+    const yyyy = m[1];
+    const mm = Number(m[2]);
+    const dd = Number(m[3]);
+    const hm = m[4] || "";
+    if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return raw.replace("T", " ").slice(0, 16);
+    if (state.lang === "en") {
+      const base = `${EN_MONTHS[mm - 1]} ${dd}, ${yyyy}`;
+      return hm ? `${base} · ${hm}` : base;
+    }
+    const base = `${String(dd).padStart(2, "0")}/${String(mm).padStart(2, "0")}/${yyyy}`;
+    return hm ? `${base} ${hm}` : base;
   }
 
   function getApiBase() {

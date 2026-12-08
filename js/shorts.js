@@ -80,6 +80,20 @@
       .replace(/"/g, "&quot;");
   }
 
+  const EN_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  function formatDisplayDate(isoStr, lang = state.lang) {
+    const raw = String(isoStr || "").trim();
+    const m = raw.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return raw;
+    const yyyy = m[1];
+    const mm = Number(m[2]);
+    const dd = Number(m[3]);
+    if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return raw;
+    if (lang === "en") return `${EN_MONTHS[mm - 1]} ${dd}, ${yyyy}`;
+    return `${String(dd).padStart(2, "0")}/${String(mm).padStart(2, "0")}/${yyyy}`;
+  }
+
   const playSvg =
     '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>';
   const bigPlaySvg =
@@ -176,7 +190,7 @@
                     <span class="${pillCls}">${esc(pillLbl)}</span>
                     <span class="cat-badge cat-cortos">${esc(shortItem.resolution)}</span>
                   </div>
-                  <time datetime="${esc(shortItem.date)}">${esc(shortItem.date)}</time>
+                  <time datetime="${esc(shortItem.date)}">${esc(formatDisplayDate(shortItem.date))}</time>
                 </div>
                 <h3 class="news-card-title">${esc(ed.title)}</h3>
                 <p class="short-sub">${esc(ed.subtitle)}</p>
