@@ -3,7 +3,7 @@
   "slug": "graviqwen4-agente-local",
   "date": "2026-12-06",
   "published_at": "2026-12-06T12:55:00Z",
-  "category": "herramientas",
+  "category": "ia-cursos",
   "featured": true,
   "image": "assets/img/graviqwen4-agente-local.webp",
   "youtube_es": "FlAcvQ-Yep0",

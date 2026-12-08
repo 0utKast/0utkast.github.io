@@ -2,7 +2,7 @@
 {
   "slug": "coleccion-mods-fallout4",
   "date": "2026-11-16",
-  "category": "herramientas",
+  "category": "mods",
   "featured": false,
   "image": "assets/img/fallout4-collection.webp",
   "youtube_es": null,
