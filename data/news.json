@@ -1,7 +1,72 @@
 {
-  "updatedAt": "2026-12-08T10:40:32Z",
-  "count": 8,
+  "updatedAt": "2026-12-08T14:00:33Z",
+  "count": 9,
   "posts": [
+    {
+      "slug": "la-central-outkast-dispatch-video",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08T14:00:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/la-central-outkast-dispatch-video.webp",
+      "youtube_es": "hRaq5XDRMOU",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "De PHP-Nuke a La Central con Agentes: Cómo Construimos Outkast Dispatch Sin Servidores",
+        "summary": "Nuevo vídeo en 4K: recorremos por dentro el origen, objetivos y arquitectura de Outkast Dispatch (La Central) — de la artesanía web con PHP-Nuke y Ortega y Gasset a un portal bilingüe soberano con Markdown en Git, Python puro, GitHub Actions y Cloudflare Workers/D1.",
+        "tags": [
+          "Outkast Dispatch",
+          "La Central",
+          "Agentes IA",
+          "Cloudflare Workers",
+          "GitHub Pages",
+          "4K UHD"
+        ]
+      },
+      "en": {
+        "title": "From PHP-Nuke to La Central with AI Agents: How We Built Outkast Dispatch Serverless",
+        "summary": "New 4K deep-dive video (Spanish audio): inside the philosophy, architecture, and daily workflow behind Outkast Dispatch (La Central)—from early web craftsmanship to a sovereign bilingual portal powered by Git Markdown, pure Python, GitHub Actions, and Cloudflare Workers/D1.",
+        "tags": [
+          "Outkast Dispatch",
+          "La Central",
+          "AI Agents",
+          "Cloudflare Workers",
+          "GitHub Pages",
+          "4K UHD"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Vídeo 4K en YouTube",
+          "label_en": "Watch 4K Video on YouTube",
+          "url": "https://www.youtube.com/watch?v=hRaq5XDRMOU",
+          "primary": true
+        },
+        {
+          "label_es": "Outkast Dispatch (La Central)",
+          "label_en": "Outkast Dispatch (Central Hub)",
+          "url": "https://0utkast.github.io/"
+        },
+        {
+          "label_es": "Código abierto en GitHub",
+          "label_en": "Open-Source Repo on GitHub",
+          "url": "https://github.com/0utKast/0utkast.github.io"
+        },
+        {
+          "label_es": "Foro de Comunidad",
+          "label_en": "Community Forum",
+          "url": "https://0utkast.github.io/community/"
+        }
+      ],
+      "url": "posts/la-central-outkast-dispatch-video.html",
+      "body_es_html": "<p>Ya está publicado en <strong>YouTube en 4K UHD</strong> el nuevo vídeo <strong><a href=\"https://www.youtube.com/watch?v=hRaq5XDRMOU\" target=\"_blank\" rel=\"noopener noreferrer\">De PHP-Nuke a La Central con Agentes: Cómo Construimos Outkast Dispatch Sin Servidores</a></strong>, un recorrido completo por la historia, los objetivos y la arquitectura técnica que dan vida a <strong><a href=\"https://0utkast.github.io/\">Outkast Dispatch (<code>0utkast.github.io</code>)</a></strong>.</p>\n<h3>Qué recorremos en el vídeo (12:41 · 4K UHD)</h3>\n<ul>\n<li><strong>De la artesanía web al regreso del oficio:</strong> recordamos aquellos tiempos de instalar <strong>PHP-Nuke</strong> y levantar bases de datos a mano en <em>illasaron</em>, <em>EliteFiles</em> y <em>EliteDivx</em>, analizamos la masificación digital que anticipó José Ortega y Gasset en <em>La rebelión de las masas</em> y explicamos por qué los agentes de código devuelven la riqueza esencial al creador: el tiempo.</li>\n<li><strong>Recorrido en vivo por La Central:</strong> exploramos la portada bilingüe <code>ES</code> / <code>EN</code>, los modos Oscuro y Papel, las noticias propias, las <strong>Destacadas</strong> comentadas, el lector de <strong>Cómics</strong> integrado, los <strong>Cortos 4K</strong>, el canal <strong>RSS 2.0</strong> y el radar diario de actividad en GitHub.</li>\n<li><strong>Arquitectura en 3 capas sin servidores que mantener:</strong> capa estática reproducible en Markdown + Python puro (<a href=\"https://github.com/0utKast/0utkast.github.io\" target=\"_blank\" rel=\"noopener noreferrer\"><code>build_site.py</code></a>), automatización diaria mediante <strong>GitHub Actions</strong> y sistema independiente de comentarios y foro sobre <strong>Cloudflare Workers y D1 SQLite</strong>.</li>\n<li><strong>Flujo diario humano + agente:</strong> cómo separar con claridad la autoría humana (la obra, el criterio editorial y la revisión) del trabajo de maquetación, portadas WebP, compilación y despliegue que automatizan los agentes.</li>\n</ul>\n<h3>Capítulos destacados</h3>\n<ul>\n<li><strong><code>00:00</code></strong> Intro musical</li>\n<li><strong><code>00:10</code></strong> Aquellos maravillosos años: PHP-Nuke, <em>illasaron</em> y <em>EliteFiles</em></li>\n<li><strong><code>01:53</code></strong> La rebelión de las masas digitales: del oficio al telefonillo</li>\n<li><strong><code>04:01</code></strong> La única riqueza es el tiempo: el regreso de una época dorada con agentes</li>\n<li><strong><code>05:49</code></strong> Recorrido por La Central (Outkast Dispatch) en vivo</li>\n<li><strong><code>07:40</code></strong> Bajo el capó: Git, Python puro, GitHub Actions y Cloudflare Workers/D1</li>\n<li><strong><code>09:37</code></strong> El flujo diario: tú creas la obra, el agente maqueta y despliega</li>\n<li><strong><code>11:19</code></strong> El ciclo inevitable: cuando la marea masiva vuelva a alcanzarnos</li>\n<li><strong><code>12:41</code></strong> Descubriendo nuevas orillas (Cierre)</li>\n</ul>",
+      "body_en_html": "<p>The new <strong>4K UHD</strong> walkthrough <strong><a href=\"https://www.youtube.com/watch?v=hRaq5XDRMOU\" target=\"_blank\" rel=\"noopener noreferrer\">From PHP-Nuke to La Central with AI Agents: How We Built Outkast Dispatch Serverless</a></strong> (<em>Spanish narration</em>) is now live on YouTube, walking through the origins, purpose, and engineering architecture behind <strong><a href=\"https://0utkast.github.io/\">Outkast Dispatch (<code>0utkast.github.io</code>)</a></strong>.</p>\n<h3>What We Cover in This Video (12:41 · 4K UHD)</h3>\n<ul>\n<li><strong>From early web craftsmanship to agent-assisted creation:</strong> looking back at deploying <strong>PHP-Nuke</strong> and maintaining databases by hand (<em>illasaron</em>, <em>EliteFiles</em>, <em>EliteDivx</em>), revisiting Ortega y Gasset&#x27;s <em>The Revolt of the Masses</em> in the context of today&#x27;s algorithmic noise, and showing how coding agents restore a creator&#x27;s scarcest asset—time.</li>\n<li><strong>Live tour of La Central:</strong> navigating the bilingual <code>ES</code> / <code>EN</code> front page, Dark and Paper reading themes, curated <strong>Highlights</strong>, integrated <strong>Comics</strong> reader, <strong>4K Shorts</strong> showcase, <strong>RSS 2.0</strong> feed, and daily GitHub repository radar.</li>\n<li><strong>Serverless 3-layer architecture:</strong> reproducible static generation from Git Markdown and pure Python (<a href=\"https://github.com/0utKast/0utkast.github.io\" target=\"_blank\" rel=\"noopener noreferrer\"><code>build_site.py</code></a>), automated daily updates via <strong>GitHub Actions</strong>, and independent comments and community threads running on <strong>Cloudflare Workers + D1 SQLite</strong>.</li>\n<li><strong>Human-first daily publishing workflow:</strong> drawing a clean boundary between human authorship (creative vision, editorial judgement, and review) and automated layout, WebP cover optimization, static builds, and deployment.</li>\n</ul>\n<h3>Video Chapters</h3>\n<ul>\n<li><strong><code>00:00</code></strong> Musical intro</li>\n<li><strong><code>00:10</code></strong> Early web days: PHP-Nuke, <em>illasaron</em>, and <em>EliteFiles</em></li>\n<li><strong><code>01:53</code></strong> The revolt of the digital masses</li>\n<li><strong><code>04:01</code></strong> Time as the only true wealth: a new golden age with coding agents</li>\n<li><strong><code>05:49</code></strong> Live tour of La Central (Outkast Dispatch)</li>\n<li><strong><code>07:40</code></strong> Under the hood: Git, pure Python, GitHub Actions, and Cloudflare Workers/D1</li>\n<li><strong><code>09:37</code></strong> Daily workflow: you create the work, agents format and deploy</li>\n<li><strong><code>11:19</code></strong> The inevitable cycle of technology waves</li>\n<li><strong><code>12:41</code></strong> Discovering new shores (Closing)</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "graviqwen4-agente-local",
       "date": "2026-12-06",

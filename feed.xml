@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>De PHP-Nuke a La Central con Agentes: Cómo Construimos Outkast Dispatch Sin Servidores</title>
+      <link>https://0utkast.github.io/posts/la-central-outkast-dispatch-video.html</link>
+      <guid>https://0utkast.github.io/posts/la-central-outkast-dispatch-video.html</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+      <description>Nuevo vídeo en 4K: recorremos por dentro el origen, objetivos y arquitectura de Outkast Dispatch (La Central) — de la artesanía web con PHP-Nuke y Ortega y Gasset a un portal bilingüe soberano con Markdown en Git, Python puro, GitHub Actions y Cloudflare Workers/D1.</description>
+    </item>
+    <item>
       <title>[Destacada] Strata lanza packs comprimidos de Qwen 4 para Mac (16 GB+) y GPUs desde 6 GB: qué gana, qué cuesta en disco y cómo encaja con GraviQwen 4</title>
       <link>https://0utkast.github.io/highlights/strata-qwen4-compressed-mac.html</link>
       <guid>https://0utkast.github.io/highlights/strata-qwen4-compressed-mac.html</guid>
