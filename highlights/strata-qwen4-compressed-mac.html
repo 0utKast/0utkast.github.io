@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strata lanza packs comprimidos de Qwen 4 para Mac (16 GB+) y GPUs desde 6 GB: qué gana, qué cuesta en disco y cómo encaja con GraviQwen 4 — 0utKast Dispatch</title>
+  <meta name="description" content="Strata publica tres builds QAT de Qwen4-35B-A3B bajo Apache 2.0 (Compact 11,49 GB, Balanced 22,64 GB y Ultra 28,08 GB) más su tabla PLE de 11,52 GB fuera de VRAM, con motor Metal nativo para Apple Silicon y API compatible con OpenAI." />
+  <meta property="og:title" content="Strata lanza packs comprimidos de Qwen 4 para Mac (16 GB+) y GPUs desde 6 GB: qué gana, qué cuesta en disco y cómo encaja con GraviQwen 4" />
+  <meta property="og:description" content="Strata publica tres builds QAT de Qwen4-35B-A3B bajo Apache 2.0 (Compact 11,49 GB, Balanced 22,64 GB y Ultra 28,08 GB) más su tabla PLE de 11,52 GB fuera de VRAM, con motor Metal nativo para Apple Silicon y API compatible con OpenAI." />
+  <meta property="og:image" content="https://0utkast.github.io/assets/img/highlights/strata-qwen4-compressed.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=a5035887" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="index.html" data-es="← Volver al subportal de Destacadas" data-en="← Back to Highlights Subportal">← Volver al subportal de Destacadas</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="source-badge">Superpower Daily / Strata</span>
+        <span class="cat-badge lang-es">IA</span>
+        <span class="cat-badge lang-en" hidden>AI</span>
+        <time datetime="2026-12-08" data-es="08/12/2026" data-en="Dec 8, 2026">08/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Strata lanza packs comprimidos de Qwen 4 para Mac (16 GB+) y GPUs desde 6 GB: qué gana, qué cuesta en disco y cómo encaja con GraviQwen 4</h1>
+      <h1 class="article-headline lang-en" hidden>Strata Releases Compressed Qwen 4 Packs for Mac (16 GB+) &amp; 6 GB+ GPUs: Real Disk Footprint, Quality Tradeoffs &amp; GraviQwen 4 Fit</h1>
+
+      <p class="article-deck lang-es">Strata publica tres builds QAT de Qwen4-35B-A3B bajo Apache 2.0 (Compact 11,49 GB, Balanced 22,64 GB y Ultra 28,08 GB) más su tabla PLE de 11,52 GB fuera de VRAM, con motor Metal nativo para Apple Silicon y API compatible con OpenAI.</p>
+      <p class="article-deck lang-en" hidden>Strata ships three QAT builds of Qwen4-35B-A3B under Apache 2.0 (Compact 11.49 GB, Balanced 22.64 GB, Ultra 28.08 GB) plus an 11.52 GB off-VRAM PLE lookup table, native Apple Silicon Metal engine, and OpenAI-compatible local API.</p>
+
+      <div class="article-cover"><img src="../assets/img/highlights/strata-qwen4-compressed.webp" alt="Strata lanza packs comprimidos de Qwen 4 para Mac (16 GB+) y GPUs desde 6 GB: qué gana, qué cuesta en disco y cómo encaja con GraviQwen 4" width="1280" height="720" /></div>
+      <aside class="curator-note lang-es"><span class="curator-note-label"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg> Nota de 0utKast</span><p>A raíz de la consulta que nos hicisteis ayer sobre cómo adaptar GraviQwen 4 a Mac y reducir los requisitos de memoria de Qwen 4, este lanzamiento de Strata encaja como anillo al dedo: gracias a su motor Metal nativo para Apple Silicon (desde 16 GB) y su API local compatible con OpenAI, abre una vía muy práctica para conectar y usar GraviQwen 4 tanto en Mac como en PCs con menos VRAM (6–12 GB) sin tener que reescribir el motor de inferencia.</p></aside>
+      <aside class="curator-note lang-en" hidden><span class="curator-note-label"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg> 0utKast's Note</span><p>Following yesterday&#x27;s community question about adapting GraviQwen 4 to Mac and shrinking Qwen 4&#x27;s memory footprint, Strata&#x27;s release fits right in: with its native Apple Silicon Metal engine (starting at 16 GB unified memory) and OpenAI-compatible local API, it offers a very practical path to run and connect GraviQwen 4 on Macs and lower-VRAM PCs (6–12 GB) without rewriting the inference engine.</p></aside>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://superpowerdaily.com/posts/strata-releases-compressed-qwen4-builds-for-smaller-memory-computers" target="_blank" rel="noopener noreferrer">Abrir fuente original (Superpower Daily / Strata) ↗</a><a class="btn btn-secondary" href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata" target="_blank" rel="noopener noreferrer">Packs Qwen4-35B-A3B-Strata (Hugging Face) ↗</a><a class="btn btn-secondary" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Motor Strata — Windows / Linux / Mac (GitHub) ↗</a><a class="btn btn-secondary" href="https://github.com/Niko1221/Strata/blob/main/docs/MAC.md" target="_blank" rel="noopener noreferrer">Guía oficial de Strata en Mac (Metal) ↗</a><a class="btn btn-secondary" href="https://0utkast.github.io/posts/graviqwen4-agente-local.html" target="_blank" rel="noopener noreferrer">Proyecto relacionado: GraviQwen 4 en La Central ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://superpowerdaily.com/posts/strata-releases-compressed-qwen4-builds-for-smaller-memory-computers" target="_blank" rel="noopener noreferrer">Open original source (Superpower Daily / Strata) ↗</a><a class="btn btn-secondary" href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata" target="_blank" rel="noopener noreferrer">Qwen4-35B-A3B-Strata Packs (Hugging Face) ↗</a><a class="btn btn-secondary" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Strata Engine — Windows / Linux / Mac (GitHub) ↗</a><a class="btn btn-secondary" href="https://github.com/Niko1221/Strata/blob/main/docs/MAC.md" target="_blank" rel="noopener noreferrer">Official Strata Mac (Metal) Guide ↗</a><a class="btn btn-secondary" href="https://0utkast.github.io/posts/graviqwen4-agente-local.html" target="_blank" rel="noopener noreferrer">Related Project: GraviQwen 4 on La Central ↗</a></div>
+
+      <div class="article-body lang-es"><p>El motor open source <strong><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Strata</a></strong> (licencia MIT, <code>v0.2.26+</code>) ha publicado en Hugging Face tres builds comprimidas de <strong><code>Qwen4-35B-A3B</code></strong> (<a href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata" target="_blank" rel="noopener noreferrer"><code>strata-engine/Qwen4-35B-A3B-Strata</code></a>, licencia Apache 2.0) optimizadas con <em>quantization-aware training</em> (QAT) para ejecutar Qwen 4 en equipos con memoria más reducida, tanto en PC (Windows/Linux) como en Mac Apple Silicon.</p>
+<h3>Tres packs comprimidos (QAT) para hardware doméstico</h3>
+<p>En lugar de cuantizar todos los pesos por igual, Strata asigna mayor precisión a los expertos más frecuentes y a las capas inicial y final, manteniendo una pequeña guía interna (<code>~0,16 GiB</code>) para precargar desde RAM o SSD los expertos necesarios:</p>
+<ul>
+<li><strong>Compact (<code>11,49 GB</code> · GPU recomendada <code>12 GB</code>):</strong> coincidencia del <code>89,3 %</code> en el primer token frente al modelo BF16 original y <code>3,69 %</code> de desvío en palabras seguras (media de <code>2,13</code> bits por experto, con un <code>64,1 %</code> comprimido a <code>1,81</code> bits).</li>
+<li><strong>Balanced (<code>22,64 GB</code> · GPU recomendada <code>24 GB</code>):</strong> coincidencia del <code>96,8 %</code> y solo <code>0,13 %</code> de desvío en palabras seguras (<code>4,85</code> bits de media).</li>
+<li><strong>Ultra (<code>28,08 GB</code> · GPU recomendada <code>32 GB</code>):</strong> coincidencia del <code>97,6 %</code> y apenas <code>0,04 %</code> de desvío en palabras seguras (<code>6,21</code> bits de media).</li>
+<li><strong>Umbral mínimo real:</strong> los tres packs pueden arrancar desde una <strong>GPU de <code>6 GB</code> de VRAM</strong> o un <strong>Mac Apple Silicon de <code>16 GB</code></strong>, con una caché KV muy contenida (<code>~0,32 GiB</code> para <code>32K</code> tokens).</li>
+</ul>
+<h3>La letra pequeña del tamaño en disco y la calidad</h3>
+<ul>
+<li><strong>La tabla PLE es obligatoria (<code>+11,52 GB</code> adicionales):</strong> todos los packs requieren <strong><code>Qwen4-35B-A3B-PLE-Q4.gguf</code> (<code>11,52 GB</code>)</strong> —o <strong><code>PLE-Q8_0.gguf</code> (<code>21,76 GB</code>)</strong> si sobra RAM—. Lo positivo es que <strong>no consume VRAM de la GPU</strong> (se lee fila a fila desde RAM o SSD), pero en disco <code>Compact</code> + <code>PLE-Q4</code> suman <strong><code>~23 GB</code></strong> reales (más los módulos opcionales <code>MTP.strata</code> de <code>0,38 GB</code> y <code>Vision.strata</code> de <code>0,89 GB</code>).</li>
+<li><strong>Compromiso de calidad en <code>Compact</code>:</strong> mientras <code>Balanced</code> y <code>Ultra</code> se mantienen muy cerca del modelo completo, en la batería oficial de 36 prompts (<code>5.760</code> tokens) <code>Compact</code> bajó al <code>75,62 %</code> en su prompt más difícil. Para un agente de programación como <strong>GraviQwen 4</strong> (que genera llamadas a herramientas y JSON estricto), <code>Compact</code> sirve para entrar en poca memoria, pero <code>Balanced</code> ofrece mucha mayor fiabilidad.</li>
+</ul>
+<h3>Requisitos reales en Mac (<code>Apple Silicon</code> + <code>Metal</code>)</h3>
+<ul>
+<li><strong>Solo Apple Silicon (<code>M1</code> o posterior):</strong> Strata incluye instalador <code>.dmg</code> nativo con motor <strong>Metal</strong> (<code>docs/MAC.md</code>), pero <strong>no funciona en Macs Intel</strong>. Requiere <strong>macOS 15 o superior</strong> y que los archivos estén en el <strong>SSD interno</strong>.</li>
+<li><strong>Diferencia entre macOS 15 y macOS 26:</strong> en macOS 15 el <em>prefill</em> (lectura inicial del prompt) es <strong>~10× más lento</strong> (<code>~60</code> frente a <code>635 tok/s</code>) porque las primitivas rápidas de Metal solo están disponibles desde macOS 26, aunque la velocidad de generación de respuesta sí se mantiene equivalente.</li>
+<li><strong>Streaming en Macs de <code>16–64 GB</code>:</strong> si el pack no cabe entero en memoria unificada, Strata lee los expertos desde el SSD por demanda y desactiva el <em>drafter</em> MTP por debajo de <code>96 GB</code>, ofreciendo respuestas coherentes a menor velocidad.</li>
+</ul>
+<h3>Encaje práctico con GraviQwen 4</h3>
+<p>Como <strong>Strata</strong> expone una <strong>API local compatible con OpenAI y Anthropic</strong> (<code>strata launch</code> / app de escritorio), puede conectarse directamente como motor de inferencia para <strong><a href="https://0utkast.github.io/posts/graviqwen4-agente-local.html">GraviQwen 4</a></strong>. Esto abre una ruta realista para llevar la experiencia de GraviQwen 4 a <strong>Mac Apple Silicon (<code>16 GB+</code>)</strong> y <strong>PCs con <code>6–12 GB</code> de VRAM</strong> adaptando únicamente la capa de lanzamiento y entorno del sistema en la app.</p></div>
+      <div class="article-body lang-en" hidden><p>The open-source engine <strong><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Strata</a></strong> (MIT license, <code>v0.2.26+</code>) has released three compressed builds of <strong><code>Qwen4-35B-A3B</code></strong> on Hugging Face (<a href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata" target="_blank" rel="noopener noreferrer"><code>strata-engine/Qwen4-35B-A3B-Strata</code></a>, Apache 2.0), built with quantization-aware training (QAT) to run Qwen 4 on lower-memory Windows/Linux PCs and Apple Silicon Macs.</p>
+<h3>Three QAT Compressed Packs for Consumer Hardware</h3>
+<p>Instead of quantizing every weight uniformly, Strata preserves higher precision on frequently routed experts and edge layers, pairing each pack with a lightweight <code>~0.16 GiB</code> routing guide to prefetch upcoming experts from RAM or SSD:</p>
+<ul>
+<li><strong>Compact (<code>11.49 GB</code> · <code>12 GB</code> recommended GPU):</strong> matches the BF16 original&#x27;s next-token pick <code>89.3%</code> of the time with a <code>3.69%</code> change rate on high-confidence tokens (<code>2.13</code> average bits per expert, with <code>64.1%</code> quantized to <code>1.81</code> bits).</li>
+<li><strong>Balanced (<code>22.64 GB</code> · <code>24 GB</code> recommended GPU):</strong> <code>96.8%</code> exact next-token match and just <code>0.13%</code> drift on high-confidence words (<code>4.85</code> average bits).</li>
+<li><strong>Ultra (<code>28.08 GB</code> · <code>32 GB</code> recommended GPU):</strong> <code>97.6%</code> exact next-token match and <code>0.04%</code> drift on high-confidence words (<code>6.21</code> average bits).</li>
+<li><strong>Minimum floor:</strong> every pack boots from a <strong><code>6 GB</code> VRAM GPU</strong> or a <strong><code>16 GB</code> Apple Silicon Mac</strong>, with modest KV cache overhead (<code>~0.32 GiB</code> at <code>32K</code> context).</li>
+</ul>
+<h3>The Fine Print on Real Disk Footprint &amp; Quality</h3>
+<ul>
+<li><strong>Mandatory PLE lookup table (<code>+11.52 GB</code> extra):</strong> every pack also requires <strong><code>Qwen4-35B-A3B-PLE-Q4.gguf</code> (<code>11.52 GB</code>)</strong>—or <strong><code>PLE-Q8_0.gguf</code> (<code>21.76 GB</code>)</strong> on high-RAM machines. It uses <strong>zero GPU VRAM</strong> (streaming row-by-row from RAM or SSD), but real disk space starts around <strong><code>~23 GB</code></strong> for <code>Compact</code> plus <code>PLE-Q4</code> (excluding optional <code>MTP.strata</code> <code>0.38 GB</code> and <code>Vision.strata</code> <code>0.89 GB</code>).</li>
+<li><strong>Quality tradeoff on <code>Compact</code>:</strong> while <code>Balanced</code> and <code>Ultra</code> track the full-precision model closely across the 36-prompt evaluation (<code>5,760</code> tokens), <code>Compact</code> drops to <code>75.62%</code> on its hardest prompt. For tool-calling coding agents like <strong>GraviQwen 4</strong> that rely on strict JSON and exact code patches, <code>Compact</code> trades precision to fit tight memory, whereas <code>Balanced</code> remains the sweet spot when memory allows.</li>
+</ul>
+<h3>Real Requirements on Mac (<code>Apple Silicon</code> + <code>Metal</code>)</h3>
+<ul>
+<li><strong>Apple Silicon only (<code>M1</code> or newer):</strong> Strata ships a native <code>.dmg</code> installer backed by its custom <strong>Metal</strong> engine (<code>docs/MAC.md</code>); <strong>Intel Macs are unsupported</strong>. Requires <strong>macOS 15 or newer</strong> and model files placed on the <strong>internal SSD</strong>.</li>
+<li><strong>macOS 15 vs. macOS 26 prefill gap:</strong> on macOS 15, prompt processing runs <strong>~10× slower</strong> (<code>~60</code> vs. <code>635 tok/s</code>) because fast Metal prompt primitives require macOS 26, though token generation throughput stays comparable.</li>
+<li><strong>SSD streaming on <code>16–64 GB</code> Macs:</strong> when weights exceed unified memory capacity, Strata streams experts directly from SSD and disables the MTP drafter below <code>96 GB</code>, preserving answer quality at lower speeds.</li>
+</ul>
+<h3>How It Connects with GraviQwen 4</h3>
+<p>Because <strong>Strata</strong> exposes <strong>OpenAI- and Anthropic-compatible local APIs</strong> (<code>strata launch</code> or desktop app), it can serve directly as a local inference backend for <strong><a href="https://0utkast.github.io/posts/graviqwen4-agente-local.html">GraviQwen 4</a></strong>. This opens a clean, practical route to bring GraviQwen 4 to <strong>Apple Silicon Macs (<code>16 GB+</code>)</strong> and <strong><code>6–12 GB</code> VRAM PCs</strong> by adapting only the app&#x27;s OS launcher and system utilities rather than rebuilding an inference engine from scratch.</p></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent highlights">
+      <span></span>
+      <a class="post-nav-card align-right" href="microsoft-freehand-agent-harness.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Microsoft Freehand: el harness minimalista que mejora a los agentes frontera a mitad de coste (y por qué en local el efecto se invierte)</strong><strong class="lang-en" hidden>Microsoft Freehand: The Minimalist Harness That Outperforms Frontier Agents at Half the Cost (and Why Local Models Reverse the Result)</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="highlight:strata-qwen4-compressed-mac" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+</body>
+</html>
