@@ -45,7 +45,7 @@ CATEGORY_LABELS = {
     "comics": {"es": "Cómics", "en": "Comics"},
     "cortos": {"es": "Cortos 4K", "en": "4K Shorts"},
     "ia-cursos": {"es": "IA & Cursos", "en": "AI & Courses"},
-    "herramientas": {"es": "Otros Juegos", "en": "Other Games"},
+    "herramientas": {"es": "Herramientas", "en": "Tools"},
 }
 
 TOPIC_LABELS = {
