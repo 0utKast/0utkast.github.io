@@ -1,7 +1,45 @@
 {
-  "updatedAt": "2026-12-09T20:44:22Z",
+  "updatedAt": "2026-12-09T21:59:25Z",
   "count": 29,
   "repos": [
+    {
+      "name": "minecraft-ai-lab-sparky",
+      "url": "https://github.com/0utKast/minecraft-ai-lab-sparky",
+      "homepage": "",
+      "description": "Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": []
+    },
+    {
+      "name": "fallout4-piper-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
+      "homepage": "",
+      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": []
+    },
+    {
+      "name": "comics",
+      "url": "https://github.com/0utKast/comics",
+      "homepage": "",
+      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "bilingual",
+        "comic-reader",
+        "comics",
+        "cyberpunk2077",
+        "github-pages",
+        "graphic-novel",
+        "open-permissions"
+      ]
+    },
     {
       "name": "starfield-vascos-secret",
       "url": "https://github.com/0utKast/starfield-vascos-secret",
@@ -20,16 +58,6 @@
         "starfield-mod",
         "vasco"
       ]
-    },
-    {
-      "name": "minecraft-ai-lab-sparky",
-      "url": "https://github.com/0utKast/minecraft-ai-lab-sparky",
-      "homepage": "",
-      "description": "Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-09",
-      "topics": []
     },
     {
       "name": "fallout-modding-course",
@@ -126,16 +154,6 @@
       ]
     },
     {
-      "name": "fallout4-piper-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
-      "homepage": "",
-      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-09",
-      "topics": []
-    },
-    {
       "name": "fallout4-lucy-ai-companion",
       "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
       "homepage": "",
@@ -152,24 +170,6 @@
         "local-ai",
         "ollama",
         "rag"
-      ]
-    },
-    {
-      "name": "comics",
-      "url": "https://github.com/0utKast/comics",
-      "homepage": "",
-      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-09",
-      "topics": [
-        "bilingual",
-        "comic-reader",
-        "comics",
-        "cyberpunk2077",
-        "github-pages",
-        "graphic-novel",
-        "open-permissions"
       ]
     },
     {
