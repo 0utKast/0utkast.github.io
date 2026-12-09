@@ -1,6 +1,6 @@
 # 0utKast Community Backend (Cloudflare Workers + D1)
 
-API gratuita y ligera que da soporte a los dos módulos independientes de `https://0utkast.github.io/`:
+API gratuita y ligera que da soporte a los dos módulos independientes de `https://videotutoriales.com/`:
 1. **Comentarios por noticia** (`/api/comments`) en `posts/*.html` y `highlights/*.html`.
 2. **Subportal Foro de Comunidad** (`/api/forum/threads`) en `community/index.html` (sección inicial `general`).
 

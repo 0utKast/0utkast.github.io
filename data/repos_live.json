@@ -1,7 +1,130 @@
 {
-  "updatedAt": "2026-12-09T05:30:02Z",
+  "updatedAt": "2026-12-09T05:44:21Z",
   "count": 29,
   "repos": [
+    {
+      "name": "fallout-modding-course",
+      "url": "https://github.com/0utKast/fallout-modding-course",
+      "homepage": "https://videotutoriales.com/fallout-modding-course/",
+      "description": "Fallout Modding Engineering from Scratch (ES & EN, Chapters 00-06): Binary ESP/BA2 Architecture, 3D PBR/Havok Pipelines, Papyrus, AI Agent Orchestration, 14 Interactive HTML Labs & PDFs",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "ai-agents",
+        "blender-python",
+        "creation-engine",
+        "fallout-modding",
+        "fallout4",
+        "game-engineering",
+        "modding",
+        "papyrus"
+      ]
+    },
+    {
+      "name": "antigravity-persistent-memory",
+      "url": "https://github.com/0utKast/antigravity-persistent-memory",
+      "homepage": "https://videotutoriales.com/antigravity-persistent-memory/",
+      "description": "Local-First 4-Layer Persistent Memory Plugin (L0-L3) for Antigravity AI Agents (Markdown Git Diaries, SQLite FTS5/BM25 MCP, Anti-Poisoning Gate, 24KB/20k-Token Guards) + Practical Modding Case Study, 16:9 Interactive Lab & PDF",
+      "language": "Python",
+      "stars": 1,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "ai-agents",
+        "context-engineering",
+        "local-first",
+        "mcp-server",
+        "persistent-memory",
+        "sqlite-fts5"
+      ]
+    },
+    {
+      "name": "antigravity-ai-comics-from-mods",
+      "url": "https://github.com/0utKast/antigravity-ai-comics-from-mods",
+      "homepage": "",
+      "description": "De Mod de Videojuego a Comic 4K con IA Local (Antigravity + Gemini 4 Neon High + SDXL ControlNet LoRA): Portal Web, 6 Novelas Graficas HTML Bilingues (ES/EN), Codigo del Pipeline, Visualizador Code Spotlight y Guia PDF",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": []
+    },
+    {
+      "name": "graviqwen4-local",
+      "url": "https://github.com/0utKast/graviqwen4-local",
+      "homepage": "https://videotutoriales.com/",
+      "description": "GraviQwen 4: Agente local 100% offline con Qwen 4 MoE (35B/3B), diffs reversibles, aprobacion PowerShell, multimodalidad y telemetria en vivo",
+      "language": "Python",
+      "stars": 3,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "ai-agents",
+        "fastapi",
+        "llama-cpp",
+        "local-llm",
+        "qwen4",
+        "react",
+        "windows"
+      ]
+    },
+    {
+      "name": "fallout4-project-astro-cosmos",
+      "url": "https://github.com/0utKast/fallout4-project-astro-cosmos",
+      "homepage": "",
+      "description": "Project Astro-Cosmos / Proyecto Astro-Cosmos — True 3D Superhero Free Flight (8 Regimes, 714 Havok HKX), 4 Custom 3D PBR Suits & Aerial Weapons, and Voiced Underground Studio Orbit-7 Campaign for Fallout 4 (1.10.163 & Next-Gen, 0 CC, EN & ES)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": []
+    },
+    {
+      "name": "fallout4-vault13-chronicles",
+      "url": "https://github.com/0utKast/fallout4-vault13-chronicles",
+      "homepage": "",
+      "description": "Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)",
+      "language": "Papyrus",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "creation-engine",
+        "fallout-1",
+        "fallout-4",
+        "fallout-mods",
+        "open-source-modding",
+        "papyrus",
+        "python",
+        "rpg",
+        "worldspace"
+      ]
+    },
+    {
+      "name": "fallout4-piper-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
+      "homepage": "",
+      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": []
+    },
+    {
+      "name": "fallout4-lucy-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
+      "homepage": "",
+      "description": "Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "ai-companion",
+        "fallout-4-mod",
+        "fallout4",
+        "generative-ai",
+        "kokoro-tts",
+        "local-ai",
+        "ollama",
+        "rag"
+      ]
+    },
     {
       "name": "comics",
       "url": "https://github.com/0utKast/comics",
@@ -18,83 +141,6 @@
         "github-pages",
         "graphic-novel",
         "open-permissions"
-      ]
-    },
-    {
-      "name": "fallout4-lucy-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
-      "homepage": "",
-      "description": "Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-07",
-      "topics": [
-        "ai-companion",
-        "fallout-4-mod",
-        "fallout4",
-        "generative-ai",
-        "kokoro-tts",
-        "local-ai",
-        "ollama",
-        "rag"
-      ]
-    },
-    {
-      "name": "fallout4-piper-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
-      "homepage": "",
-      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-07",
-      "topics": []
-    },
-    {
-      "name": "fallout4-vault13-chronicles",
-      "url": "https://github.com/0utKast/fallout4-vault13-chronicles",
-      "homepage": "",
-      "description": "Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)",
-      "language": "Papyrus",
-      "stars": 0,
-      "pushedAt": "2026-12-07",
-      "topics": [
-        "creation-engine",
-        "fallout-1",
-        "fallout-4",
-        "fallout-mods",
-        "open-source-modding",
-        "papyrus",
-        "python",
-        "rpg",
-        "worldspace"
-      ]
-    },
-    {
-      "name": "fallout4-project-astro-cosmos",
-      "url": "https://github.com/0utKast/fallout4-project-astro-cosmos",
-      "homepage": "",
-      "description": "Project Astro-Cosmos / Proyecto Astro-Cosmos — True 3D Superhero Free Flight (8 Regimes, 714 Havok HKX), 4 Custom 3D PBR Suits & Aerial Weapons, and Voiced Underground Studio Orbit-7 Campaign for Fallout 4 (1.10.163 & Next-Gen, 0 CC, EN & ES)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-07",
-      "topics": []
-    },
-    {
-      "name": "graviqwen4-local",
-      "url": "https://github.com/0utKast/graviqwen4-local",
-      "homepage": "https://0utkast.github.io/",
-      "description": "GraviQwen 4: Agente local 100% offline con Qwen 4 MoE (35B/3B), diffs reversibles, aprobacion PowerShell, multimodalidad y telemetria en vivo",
-      "language": "Python",
-      "stars": 3,
-      "pushedAt": "2026-12-06",
-      "topics": [
-        "ai-agents",
-        "fastapi",
-        "llama-cpp",
-        "local-llm",
-        "qwen4",
-        "react",
-        "windows"
       ]
     },
     {
@@ -117,16 +163,6 @@
         "redscript",
         "tweakxl"
       ]
-    },
-    {
-      "name": "antigravity-ai-comics-from-mods",
-      "url": "https://github.com/0utKast/antigravity-ai-comics-from-mods",
-      "homepage": "",
-      "description": "De Mod de Videojuego a Comic 4K con IA Local (Antigravity + Gemini 4 Neon High + SDXL ControlNet LoRA): Portal Web, 6 Novelas Graficas HTML Bilingues (ES/EN), Codigo del Pipeline, Visualizador Code Spotlight y Guia PDF",
-      "language": "HTML",
-      "stars": 0,
-      "pushedAt": "2026-11-30",
-      "topics": []
     },
     {
       "name": "cyberpunk2077-project-icarus",
@@ -199,42 +235,6 @@
         "open-source",
         "redscript",
         "tweakxl"
-      ]
-    },
-    {
-      "name": "antigravity-persistent-memory",
-      "url": "https://github.com/0utKast/antigravity-persistent-memory",
-      "homepage": "https://0utkast.github.io/antigravity-persistent-memory/",
-      "description": "Local-First 4-Layer Persistent Memory Plugin (L0-L3) for Antigravity AI Agents (Markdown Git Diaries, SQLite FTS5/BM25 MCP, Anti-Poisoning Gate, 24KB/20k-Token Guards) + Practical Modding Case Study, 16:9 Interactive Lab & PDF",
-      "language": "Python",
-      "stars": 1,
-      "pushedAt": "2026-11-18",
-      "topics": [
-        "ai-agents",
-        "context-engineering",
-        "local-first",
-        "mcp-server",
-        "persistent-memory",
-        "sqlite-fts5"
-      ]
-    },
-    {
-      "name": "fallout-modding-course",
-      "url": "https://github.com/0utKast/fallout-modding-course",
-      "homepage": "https://0utkast.github.io/fallout-modding-course/",
-      "description": "Fallout Modding Engineering from Scratch (ES & EN, Chapters 00-06): Binary ESP/BA2 Architecture, 3D PBR/Havok Pipelines, Papyrus, AI Agent Orchestration, 14 Interactive HTML Labs & PDFs",
-      "language": "HTML",
-      "stars": 0,
-      "pushedAt": "2026-11-16",
-      "topics": [
-        "ai-agents",
-        "blender-python",
-        "creation-engine",
-        "fallout-modding",
-        "fallout4",
-        "game-engineering",
-        "modding",
-        "papyrus"
       ]
     },
     {

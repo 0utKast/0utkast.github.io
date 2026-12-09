@@ -1,8 +1,8 @@
 # 0utKast Dispatch — Centro Dinámico de Noticias y Creaciones
 
-🌐 **Web en vivo:** [https://0utkast.github.io/](https://0utkast.github.io/)  
-📡 **Feed RSS:** [https://0utkast.github.io/feed.xml](https://0utkast.github.io/feed.xml)  
-📚 **Portal de Cómics:** [https://0utkast.github.io/comics/](https://0utkast.github.io/comics/)  
+🌐 **Web en vivo:** [https://videotutoriales.com/](https://videotutoriales.com/)  
+📡 **Feed RSS:** [https://videotutoriales.com/feed.xml](https://videotutoriales.com/feed.xml)  
+📚 **Portal de Cómics:** [https://videotutoriales.com/comics/](https://videotutoriales.com/comics/)  
 🕰️ **Respaldo de la web anterior:** rama [`archive-old-site`](https://github.com/0utKast/0utkast.github.io/tree/archive-old-site)
 
 ---
