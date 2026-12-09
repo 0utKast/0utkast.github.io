@@ -1,0 +1,236 @@
+{
+  "brand": "0utKast Books",
+  "portalUrl": "https://videotutoriales.com/books/",
+  "author": "Jesús Conde",
+  "authorFullName": "Jesús Eduardo Conde Núñez",
+  "authorUrl": "https://www.amazon.es/stores/Jes%C3%BAs-Eduardo-Conde-N%C3%BA%C3%B1ez/author/B0H3LVLP55",
+  "series": {
+    "es": {
+      "name": "Guía de París escrita por alguien que nunca ha estado en París",
+      "asin": "B0H3CQ1HQJ",
+      "url": "https://www.amazon.es/dp/B0H3CQ1HQJ?binding=kindle_edition"
+    },
+    "fr": {
+      "name": "Guide de Paris Écrit par quelqu'un qui n'a jamais mis les pieds à Paris.",
+      "asin": "B0H3D44PFM",
+      "url": "https://www.amazon.fr/dp/B0H3D44PFM?binding=kindle_edition"
+    },
+    "en": {
+      "name": "GUIDE TO PARIS. WRITTEN BY SOMEONE WHO HAS NEVER BEEN TO PARIS",
+      "asin": "B0H3D3Y53H",
+      "url": "https://www.amazon.com/dp/B0H3D3Y53H?binding=kindle_edition"
+    }
+  },
+  "books": [
+    {
+      "slug": "vol1-saint-germain",
+      "volumeNumber": "01",
+      "date": "2026-05-29",
+      "featured": true,
+      "arrondissement": "1er Arrondissement",
+      "kdpSelect": true,
+      "es": {
+        "title": "Barrio 1: Saint-Germain-l'Auxerrois",
+        "subtitle": "Guía de París escrita por alguien que nunca ha estado en París",
+        "synopsis": "El primer volumen de la serie recorre el corazón fundacional de París: el Palacio de la Cité, Saint-Germain-l'Auxerrois, el Arco del Carrusel, los bouquinistes del Sena, Châtelet, La Samaritaine y la punta del Vert-Galant.",
+        "image": "assets/img/books/barrio1_es.webp",
+        "asin": "B0H3CMY3VV",
+        "amazonUrl": "https://www.amazon.es/dp/B0H3CMY3VV",
+        "tags": ["Español", "Vol. 01", "1er Arr.", "Kindle"]
+      },
+      "fr": {
+        "title": "Quartier N° 1 : Saint-Germain-l'Auxerrois",
+        "subtitle": "Guide de Paris écrit par quelqu'un qui n'est jamais allé à Paris",
+        "synopsis": "Premier tome de la collection consacré au cœur historique du 1er arrondissement : Palais de la Cité, Saint-Germain-l'Auxerrois, Arc du Carrousel, bouquinistes de la Seine, La Samaritaine et le Square du Vert-Galant.",
+        "image": "assets/img/books/barrio1_fr.webp",
+        "asin": "B0H3CWS8SX",
+        "amazonUrl": "https://www.amazon.fr/dp/B0H3CWS8SX",
+        "tags": ["Français", "Tome 01", "1er Arr.", "Kindle"]
+      },
+      "en": {
+        "title": "District No. 1: Saint-Germain-l'Auxerrois",
+        "subtitle": "Paris Guide Written by Someone Who Has Never Been to Paris",
+        "synopsis": "Opening volume exploring the historic core of the 1st arrondissement—from the Palais de la Cité, Saint-Germain-l'Auxerrois, and Arc du Carrousel to the Seine bouquinistes, La Samaritaine, and Vert-Galant.",
+        "image": "assets/img/books/barrio1_en.webp",
+        "asin": "B0H3CG3MTS",
+        "amazonUrl": "https://www.amazon.com/dp/B0H3CG3MTS",
+        "tags": ["English", "Vol. 01", "1st Arr.", "Kindle"]
+      }
+    },
+    {
+      "slug": "vol2-les-halles",
+      "volumeNumber": "02",
+      "date": "2026-06-02",
+      "featured": false,
+      "arrondissement": "1er Arrondissement",
+      "kdpSelect": true,
+      "es": {
+        "title": "Barrio Nº 2: Les Halles",
+        "subtitle": "Guía de París escrita por alguien que nunca ha estado en París",
+        "synopsis": "Un viaje ilustrado al «vientre de París» desde los mercados medievales de Felipe Augusto y los pabellones de hierro de Victor Baltard hasta el Foro contemporáneo, Saint-Eustache y la Bolsa de Comercio.",
+        "image": "assets/img/books/barrio2_es.webp",
+        "asin": "B0GYHWMD4S",
+        "amazonUrl": "https://www.amazon.es/dp/B0GYHWMD4S",
+        "tags": ["Español", "Vol. 02", "Les Halles", "Kindle"]
+      },
+      "fr": {
+        "title": "Quartier N° 2 : Les Halles",
+        "subtitle": "Guide de Paris écrit par quelqu'un qui n'est jamais allé à Paris",
+        "synopsis": "Plongée illustrée dans le « Ventre de Paris », des halles médiévales aux pavillons Baltard, entre l'église Saint-Eustache, la Bourse de Commerce et les métamorphoses urbaines du Forum des Halles.",
+        "image": "assets/img/books/barrio2_fr.webp",
+        "asin": "B0H3QRX9BV",
+        "amazonUrl": "https://www.amazon.fr/dp/B0H3QRX9BV",
+        "tags": ["Français", "Tome 02", "Les Halles", "Kindle"]
+      },
+      "en": {
+        "title": "District No. 2: Les Halles",
+        "subtitle": "Paris Travel Guide Written by Someone Who Has Never Set Foot in Paris",
+        "synopsis": "An illustrated journey through the historic 'Belly of Paris'—tracing medieval markets, Victor Baltard's iron pavilions, Saint-Eustache, the Bourse de Commerce, and today's Forum des Halles.",
+        "image": "assets/img/books/barrio2_en.webp",
+        "asin": "B0H3QQMB7G",
+        "amazonUrl": "https://www.amazon.com/dp/B0H3QQMB7G",
+        "tags": ["English", "Vol. 02", "Les Halles", "Kindle"]
+      }
+    },
+    {
+      "slug": "vol3-palais-royal",
+      "volumeNumber": "03",
+      "date": "2026-06-08",
+      "featured": false,
+      "arrondissement": "1er Arrondissement",
+      "kdpSelect": true,
+      "es": {
+        "title": "Barrio Nº 3: Palais-Royal",
+        "subtitle": "Guía de París escrita por alguien que nunca ha estado en París",
+        "synopsis": "Del Palacio Cardenalicio de Richelieu a las galerías revolucionarias de Felipe Igualdad, la Comédie-Française, los cafés de la Ilustración y las columnas contemporáneas de Daniel Buren.",
+        "image": "assets/img/books/barrio3_es.webp",
+        "asin": "B0H4FL6LFF",
+        "amazonUrl": "https://www.amazon.es/dp/B0H4FL6LFF",
+        "tags": ["Español", "Vol. 03", "Palais-Royal", "Kindle"]
+      },
+      "fr": {
+        "title": "Quartier N° 3 : Palais-Royal",
+        "subtitle": "Guide de Paris par quelqu'un qui n'est jamais allé à Paris",
+        "synopsis": "Du Palais-Cardinal de Richelieu aux galeries révolutionnaires de Philippe Égalité, de la Comédie-Française et des cafés des Lumières jusqu'aux célèbres colonnes de Daniel Buren.",
+        "image": "assets/img/books/barrio3_fr.webp",
+        "asin": "B0GZ8ZB5LK",
+        "amazonUrl": "https://www.amazon.fr/dp/B0GZ8ZB5LK",
+        "tags": ["Français", "Tome 03", "Palais-Royal", "Kindle"]
+      },
+      "en": {
+        "title": "Neighborhood No. 3: Palais-Royal",
+        "subtitle": "Paris Guide Written by Someone Who Has Never Been to Paris",
+        "synopsis": "From Cardinal Richelieu's palace to Philippe Égalité's arcades, the Comédie-Française, Enlightenment cafés, and the courtyard columns of Daniel Buren.",
+        "image": "assets/img/books/barrio3_en.webp",
+        "asin": "B0GX36S8ZK",
+        "amazonUrl": "https://www.amazon.com/dp/B0GX36S8ZK",
+        "tags": ["English", "Vol. 03", "Palais-Royal", "Kindle"]
+      }
+    },
+    {
+      "slug": "vol4-place-vendome",
+      "volumeNumber": "04",
+      "date": "2026-06-17",
+      "featured": false,
+      "arrondissement": "1er Arrondissement",
+      "kdpSelect": true,
+      "es": {
+        "title": "Barrio Nº 4: Place Vendôme",
+        "subtitle": "Guía de París escrita por alguien que nunca ha estado en París",
+        "synopsis": "Crónica arquitectónica e histórica de la Place Vendôme, el trazo monumental de Jules Hardouin-Mansart, la Rue de Rivoli, el Jeu de Paume y la herencia neoclásica de la orilla derecha.",
+        "image": "assets/img/books/barrio4_es.webp",
+        "asin": "B0H5QFSBYS",
+        "amazonUrl": "https://www.amazon.es/dp/B0H5QFSBYS",
+        "tags": ["Español", "Vol. 04", "Place Vendôme", "Kindle"]
+      },
+      "fr": {
+        "title": "Quartier N° 4 : Place Vendôme",
+        "subtitle": "Guide de Paris écrit par quelqu'un qui n'est jamais allé à Paris",
+        "synopsis": "Chronique historique et architecturale de la Place Vendôme, du grand dessin de Jules Hardouin-Mansart à la rue de Rivoli, en passant par l'Assomption et le patrimoine du 1er arrondissement.",
+        "image": "assets/img/books/barrio4_fr.webp",
+        "asin": "B0H5Q59RPQ",
+        "amazonUrl": "https://www.amazon.fr/dp/B0H5Q59RPQ",
+        "tags": ["Français", "Tome 04", "Place Vendôme", "Kindle"]
+      },
+      "en": {
+        "title": "Neighborhood No. 4: Place Vendôme",
+        "subtitle": "A Paris Guide Written by Someone Who Has Never Been to Paris",
+        "synopsis": "Architectural and historical chronicle of Place Vendôme, Jules Hardouin-Mansart's royal square, Rue de Rivoli arcades, and the grand monuments of the western 1st arrondissement.",
+        "image": "assets/img/books/barrio4_en.webp",
+        "asin": "B0H5Q47WJW",
+        "amazonUrl": "https://www.amazon.com/dp/B0H5Q47WJW",
+        "tags": ["English", "Vol. 04", "Place Vendôme", "Kindle"]
+      }
+    },
+    {
+      "slug": "vol5-gaillon",
+      "volumeNumber": "05",
+      "date": "2026-07-14",
+      "featured": false,
+      "arrondissement": "2e Arrondissement",
+      "kdpSelect": true,
+      "es": {
+        "title": "Barrio Nº 5: Gaillon",
+        "subtitle": "Guía de París escrita por alguien que nunca ha estado en París",
+        "synopsis": "Estreno en el II distrito de París: la Avenue de l'Opéra de Haussmann, la fuente Gaillon, los grandes hoteles financieros del siglo XIX y la transformación silenciosa de un barrio entre teatros y pasajes.",
+        "image": "assets/img/books/barrio5_es.webp",
+        "asin": "B0H8RWSZBW",
+        "amazonUrl": "https://www.amazon.es/dp/B0H8RWSZBW",
+        "tags": ["Español", "Vol. 05", "Gaillon", "Kindle"]
+      },
+      "fr": {
+        "title": "Quartier N° 5 : Gaillon",
+        "subtitle": "Un guide de Paris écrit par quelqu'un qui n'est jamais allé à Paris",
+        "synopsis": "Entrée dans le 2e arrondissement : l'avenue de l'Opéra d'Haussmann, la fontaine Gaillon, les hôtels financiers du XIXe siècle et la vie secrète d'un quartier entre boulevards et théâtres.",
+        "image": "assets/img/books/barrio5_fr.webp",
+        "asin": "B0H8S3HT94",
+        "amazonUrl": "https://www.amazon.fr/dp/B0H8S3HT94",
+        "tags": ["Français", "Tome 05", "Gaillon", "Kindle"]
+      },
+      "en": {
+        "title": "Neighborhood No. 5: Gaillon",
+        "subtitle": "A Guide to Paris Written by Someone Who Has Never Been to Paris",
+        "synopsis": "Stepping into the 2nd arrondissement along Haussmann's Avenue de l'Opéra, exploring the Fontaine Gaillon, historic financial townhouses, and the theaters bordering the Opéra district.",
+        "image": "assets/img/books/barrio5_en.webp",
+        "asin": "B0H8S9Z859",
+        "amazonUrl": "https://www.amazon.com/dp/B0H8S9Z859",
+        "tags": ["English", "Vol. 05", "Gaillon", "Kindle"]
+      }
+    },
+    {
+      "slug": "vol6-vivienne",
+      "volumeNumber": "06",
+      "date": "2026-10-23",
+      "featured": false,
+      "arrondissement": "2e Arrondissement",
+      "kdpSelect": true,
+      "es": {
+        "title": "Barrio Nº 6: Vivienne",
+        "subtitle": "Guía de París escrita por alguien que nunca ha estado en París",
+        "synopsis": "Del Passage des Panoramas (1799) y la enigmática Rue des Colonnes al Cuadrilátero Richelieu de la BnF, los incendios de la Salle Favart, el duelo entre las galerías Vivienne y Colbert, el Palacio Brongniart y #cloud.paris.",
+        "image": "assets/img/books/barrio6_es.webp",
+        "asin": "B0HP22KJLN",
+        "amazonUrl": "https://www.amazon.es/dp/B0HP22KJLN",
+        "tags": ["Español", "Vol. 06", "Vivienne", "Kindle"]
+      },
+      "fr": {
+        "title": "Quartier N° 6 : Vivienne",
+        "subtitle": "Un guide de Paris écrit par quelqu'un qui n'est jamais allé à Paris",
+        "synopsis": "Du Passage des Panoramas et la rue des Colonnes au Quadrilatère Richelieu de la BnF, des incendies de la Salle Favart à la rivalité des galeries Vivienne et Colbert, jusqu'au Palais Brongniart et à l'hôtel Colbert de Torcy.",
+        "image": "assets/img/books/barrio6_fr.webp",
+        "asin": "B0HP1YQ8XJ",
+        "amazonUrl": "https://www.amazon.fr/dp/B0HP1YQ8XJ",
+        "tags": ["Français", "Tome 06", "Vivienne", "Kindle"]
+      },
+      "en": {
+        "title": "Neighborhood No. 6: Vivienne",
+        "subtitle": "A Paris Guide Written by Someone Who Has Never Been to Paris",
+        "synopsis": "From the 1799 Passage des Panoramas and Nicolas Vestier's Rue des Colonnes to Labrouste's BnF Richelieu domes, the Salle Favart fires, Galerie Vivienne vs. Colbert, Palais Brongniart, and the Hôtel Colbert de Torcy.",
+        "image": "assets/img/books/barrio6_en.webp",
+        "asin": null,
+        "amazonUrl": null,
+        "tags": ["English", "Vol. 06", "Vivienne", "Coming Soon"]
+      }
+    }
+  ]
+}
