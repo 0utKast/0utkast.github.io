@@ -3,7 +3,7 @@ main = "src/index.js"
 compatibility_date = "2026-01-01"
 
 [vars]
-ALLOWED_ORIGINS = "https://0utkast.github.io,http://localhost:8000,http://127.0.0.1:8000,http://localhost:5500,http://127.0.0.1:5500"
+ALLOWED_ORIGINS = "https://videotutoriales.com,https://www.videotutoriales.com,https://0utkast.github.io,http://localhost:8000,http://127.0.0.1:8000,http://localhost:5500,http://127.0.0.1:5500"
 
 [[d1_databases]]
 binding = "DB"
