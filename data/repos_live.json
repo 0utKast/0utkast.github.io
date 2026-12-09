@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-09T19:43:07Z",
+  "updatedAt": "2026-12-09T20:44:10Z",
   "count": 29,
   "repos": [
+    {
+      "name": "starfield-vascos-secret",
+      "url": "https://github.com/0utKast/starfield-vascos-secret",
+      "homepage": "",
+      "description": "Vasco's Secret / El Secreto de Vasco (v1.0.0) - 3-Act Starfield Base-Game Campaign & Outpost Engineering Academy Mod (260 EN/ES Voices, Galileo III Corvette, Zero SFSE, 36p Graphic Novel & 4K Animated Short)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "graphic-novel",
+        "open-permissions",
+        "outpost",
+        "papyrus",
+        "spriggit",
+        "starfield",
+        "starfield-mod",
+        "vasco"
+      ]
+    },
     {
       "name": "minecraft-ai-lab-sparky",
       "url": "https://github.com/0utKast/minecraft-ai-lab-sparky",
@@ -375,16 +394,6 @@
       "language": "JavaScript",
       "stars": 3,
       "pushedAt": "2026-08-24",
-      "topics": []
-    },
-    {
-      "name": "got-mapa-interactivo-es",
-      "url": "https://github.com/0utKast/got-mapa-interactivo-es",
-      "homepage": "",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-08-10",
       "topics": []
     }
   ]
