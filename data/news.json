@@ -1,7 +1,74 @@
 {
-  "updatedAt": "2026-12-09T05:44:21Z",
-  "count": 10,
+  "updatedAt": "2026-12-09T19:42:56Z",
+  "count": 11,
   "posts": [
+    {
+      "slug": "minecraft-laboratorio-ia-villa-costera",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T19:42:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/minecraft-laboratorio-ia-villa-costera.webp",
+      "youtube_es": "BHITWy0SF4w",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Mirar por el Telescopio: Minecraft como Laboratorio de IA con MCP, Blender y Sociedad Viva",
+        "summary": "Lanzamiento abierto del laboratorio Minecraft + IA (`S.P.A.R.K.Y. v0.11.0`): repositorio en GitHub con el mod Fabric 26.3, servidor MCP de 17 herramientas, pipeline en Blender 5.3 + BFS 3D para Villa Costera, Sociedad Viva de 7 ciudadanos con puente Qwen 4 / Ollama y mapa de los 5 frentes de investigación 2024-2026.",
+        "tags": [
+          "Minecraft IA",
+          "MCP",
+          "Blender 5.3",
+          "Multi-Agente",
+          "Dream-Cubed",
+          "Open Modding",
+          "4K UHD"
+        ]
+      },
+      "en": {
+        "title": "Looking Through the Telescope: Minecraft as an AI Lab with MCP, Blender & Living Society",
+        "summary": "Open release of the Minecraft + AI Lab (`S.P.A.R.K.Y. v0.11.0`): full GitHub repository with the Fabric 26.3 mod, 17-tool MCP server, Blender 5.3 + 3D BFS pipeline for Villa Costera, 7-citizen Living Society bridged to Qwen 4 / Ollama, and roadmap across 5 active AI + Minecraft research fronts.",
+        "tags": [
+          "Minecraft AI",
+          "MCP",
+          "Blender 5.3",
+          "Multi-Agent",
+          "Dream-Cubed",
+          "Open Modding",
+          "4K UHD"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Videotutorial 4K en YouTube",
+          "label_en": "Watch 4K Walkthrough on YouTube (ES)",
+          "url": "https://www.youtube.com/watch?v=BHITWy0SF4w",
+          "primary": true
+        },
+        {
+          "label_es": "Repositorio Oficial en GitHub",
+          "label_en": "Official GitHub Repository",
+          "url": "https://github.com/0utKast/minecraft-ai-lab-sparky"
+        },
+        {
+          "label_es": "Descargar Mod S.P.A.R.K.Y. v0.11.0 (.jar)",
+          "label_en": "Download S.P.A.R.K.Y. v0.11.0 (.jar)",
+          "url": "https://github.com/0utKast/minecraft-ai-lab-sparky/releases/tag/v0.11.0"
+        },
+        {
+          "label_es": "Portal Central (La Central)",
+          "label_en": "Central Hub (La Central)",
+          "url": "https://videotutoriales.com/"
+        }
+      ],
+      "url": "posts/minecraft-laboratorio-ia-villa-costera.html",
+      "body_es_html": "<p>Ya está disponible en abierto el repositorio completo <strong><a href=\"https://github.com/0utKast/minecraft-ai-lab-sparky\" target=\"_blank\" rel=\"noopener noreferrer\">Minecraft AI Lab (<code>0utKast/minecraft-ai-lab-sparky</code>)</a></strong> y la compilación oficial <strong>S.P.A.R.K.Y. <code>v0.11.0</code></strong> para Minecraft Java 26.3 (Fabric), junto al nuevo videotutorial 4K ya disponible. Partiendo de una reflexión directa sobre el miedo histórico a mirar por el nuevo telescopio —de Galileo y los aristotélicos a Unreal Engine y las redes actuales—, demostramos con hechos cómo dirigir Minecraft desde fuera como un <strong>laboratorio real de inteligencia artificial y diseño 3D</strong>.</p>\n<h3>Qué incluye este lanzamiento (Licencia MIT · Open Modding)</h3>\n<ul>\n<li><strong>Arquitectura «Orquestador del Orquestador»:</strong> integración de Antigravity con un servidor <strong>Model Context Protocol (<code>MCP</code>)</strong> de <strong>17 herramientas</strong> conectado al puente HTTP local (<code>:8766</code>) de <strong>SparkyMod <code>v0.11.0</code></strong>, memoria persistente en 4 capas y servidor local <strong>Qwen 4 / Ollama + Kokoro TTS</strong>.</li>\n<li><strong>Pipeline Blender 5.3 -&gt; Voxelización Exacta -&gt; BFS 3D:</strong> generación de terreno costero (<code>112x112</code>), Puerto, Faro, Baliza, Grúa y 7 embarcaciones multi-escala en <strong>Villa Costera</strong>, junto al rediseño iterativo de la Gran Plaza Mayor en U (<code>57x29</code>) y los Barrios-Jardín sobre plano 2D con <strong>81 % de espacio abierto</strong> y <code>15/15</code> destinos verificados a pie.</li>\n<li><strong>Sociedad Viva (<code>v0.11.0</code>):</strong> <strong>7 ciudadanos autónomos</strong> (<code>Capitán Mateo</code>, <code>Elena</code>, <code>Don Aurelio</code>, <code>Marta</code>, <code>Lucas</code>, <code>Sofía</code> y <code>Padre Tomás</code>) con comportamiento estándar desactivado, grafo peatonal de 25 waypoints, bocadillos 3D (<code>Display.TextDisplay</code>), memoria episódica, obsequios artesanales con <code>LT</code>, <code>/villa mercado</code>, asamblea <code>/villa reunion</code> y puente neuronal abierto <code>POST /npc/chat</code>.</li>\n<li><strong>Hoja de ruta de los 5 frentes IA + Minecraft (2024-2026):</strong> guías prácticas para probar en local <strong>Dream-Cubed</strong> (<code>32^3</code> vóxeles), comparar <em>World Models</em> como <strong>Oasis</strong>, conectar arquitectos <strong>Voyager / MC-Bench</strong> a topografía real, unir <strong>GDMC</strong> con <strong>TRELLIS.2 / Blender</strong> y escalar sociedades estilo <strong>Project Sid</strong>.</li>\n</ul>\n<h3>Estructura del videotutorial 4K (21:22)</h3>\n<ul>\n<li><strong><code>00:00</code></strong> Intro musical</li>\n<li><strong><code>00:10</code></strong> Galileo, Unreal Engine y los gorriones digitales: por qué hay que mirar por el telescopio</li>\n<li><strong><code>06:00</code></strong> De los drones reactivos al laboratorio vivo de Inteligencia Artificial</li>\n<li><strong><code>07:01</code></strong> 5 proyectos punteros de IA + Minecraft (<code>Dream-Cubed</code>, <code>Oasis</code>, <code>Voyager</code>, <code>GDMC</code>, <code>Project Sid</code>) y cómo probarlos</li>\n<li><strong><code>10:56</code></strong> Arquitectura «Orquestador del Orquestador»: MCP (<code>17</code> herramientas), SparkyMod <code>v0.11.0</code> y Blender <code>5.3</code></li>\n<li><strong><code>13:00</code></strong> Fases 1 y 2 en vivo: relieve costero 3D, Faro, Puerto y flota de 7 barcos</li>\n<li><strong><code>14:36</code></strong> Fase 3 en vivo: de una Plaza apelotonada al rediseño abierto en U verificado por BFS</li>\n<li><strong><code>15:46</code></strong> Fase 4 en vivo: plano urbano 2D y Barrios-Jardín con <code>81 %</code> de espacio abierto</li>\n<li><strong><code>17:04</code></strong> Fase 5 en vivo: Sociedad Viva con 7 ciudadanos, bocadillos 3D y Asamblea en la Plaza</li>\n<li><strong><code>19:20</code></strong> Puente generativo con Qwen 4 / Ollama y próximos experimentos</li>\n<li><strong><code>20:35</code></strong> Creación abierta y portal central (<code>videotutoriales.com</code>)</li>\n</ul>",
+      "body_en_html": "<p>The complete open-source repository <strong><a href=\"https://github.com/0utKast/minecraft-ai-lab-sparky\" target=\"_blank\" rel=\"noopener noreferrer\">Minecraft AI Lab (<code>0utKast/minecraft-ai-lab-sparky</code>)</a></strong> and <strong>S.P.A.R.K.Y. <code>v0.11.0</code></strong> for Minecraft Java 26.3 (Fabric) are now live alongside the 4K walkthrough now available (<em>Spanish narration</em>). Starting from a candid essay on why history repeats itself whenever critics refuse to look through a new telescope—from Galileo and the Aristotelians to Unreal Engine and today&#x27;s digital noise—this release demonstrates how to orchestrate Minecraft externally as a full <strong>AI and 3D design laboratory</strong>.</p>\n<h3>What Is Included in This Open Release (MIT License)</h3>\n<ul>\n<li><strong>&quot;Orchestrator of the Orchestrator&quot; Architecture:</strong> connects external agent tooling via a <strong>17-tool Model Context Protocol (<code>MCP</code>) server</strong> to the <code>:8766</code> HTTP bridge inside <strong>SparkyMod <code>v0.11.0</code></strong>, backed by 4-layer persistent technical memory and a local <strong>Qwen 4 / Ollama + Kokoro TTS</strong> server.</li>\n<li><strong>Blender 5.3 -&gt; Exact Voxelization -&gt; 3D BFS Pipeline:</strong> sculpted <code>112x112</code> coastal amphitheater, harbor, lighthouse, 7 multi-scale ships, an open U-shaped Grand Plaza (<code>57x29</code>), and Garden Neighborhoods engineered from a 2D land-use budget (<code>81%</code> open space, <code>15/15</code> walkable destinations verified before live injection).</li>\n<li><strong>Living Society (<code>v0.11.0</code>):</strong> <strong>7 persistent citizens</strong> (<code>Capitan Mateo</code>, <code>Elena</code>, <code>Don Aurelio</code>, <code>Marta</code>, <code>Lucas</code>, <code>Sofia</code>, and <code>Padre Tomas</code>) with vanilla Brain disabled, 25-waypoint graph navigation, floating 3D <code>Display.TextDisplay</code> speech bubbles, episodic memory, controller <code>LT</code> interactions, <code>/villa mercado</code>, <code>/villa reunion</code> plaza assemblies, and open generative routing via <code>POST /npc/chat</code>.</li>\n<li><strong>5 AI + Minecraft Research Tracks Ready to Test Locally:</strong> practical workflows covering <strong>Dream-Cubed</strong> (<code>32^3</code> voxel diffusion), <strong>Oasis</strong> pixel world models vs. persistent geometry, <strong>Voyager / MC-Bench</strong> parametric builders, <strong>GDMC / TRELLIS.2</strong> terrain-aware 3D sculpting, and <strong>Project Sid</strong> multi-agent societies.</li>\n</ul>\n<h3>Video Chapters (21:22 · 4K UHD, Spanish Audio)</h3>\n<ul>\n<li><strong><code>00:00</code></strong> Musical intro</li>\n<li><strong><code>00:10</code></strong> Galileo, Unreal Engine, and digital witch-hunts: looking through the new telescope</li>\n<li><strong><code>06:00</code></strong> From reactive in-game drones to an open AI laboratory</li>\n<li><strong><code>07:01</code></strong> 5 active AI + Minecraft research fronts (<code>Dream-Cubed</code>, <code>Oasis</code>, <code>Voyager</code>, <code>GDMC</code>, <code>Project Sid</code>) and how to test them</li>\n<li><strong><code>10:56</code></strong> &quot;Orchestrator of the Orchestrator&quot; architecture: 17-tool MCP, SparkyMod <code>v0.11.0</code>, and Blender <code>5.3</code></li>\n<li><strong><code>13:00</code></strong> Live Phases 1 &amp; 2: coastal terrain, lighthouse, harbor, and 7-ship fleet</li>\n<li><strong><code>14:36</code></strong> Live Phase 3: fixing an overcrowded square into a BFS-verified open U-plaza</li>\n<li><strong><code>15:46</code></strong> Live Phase 4: 2D urban blueprint and Garden Neighborhoods (<code>81%</code> open space)</li>\n<li><strong><code>17:04</code></strong> Live Phase 5: Living Society with 7 citizens, 3D dialogue bubbles, and Plaza assembly</li>\n<li><strong><code>19:20</code></strong> Generative Qwen 4 / Ollama bridge and upcoming experiments</li>\n<li><strong><code>20:35</code></strong> Open creation and central hub (<code>videotutoriales.com</code>)</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "el-secreto-de-vasco-corto-y-comic",
       "date": "2026-12-09",

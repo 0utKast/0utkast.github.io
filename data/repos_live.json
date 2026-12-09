@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-09T05:44:21Z",
+  "updatedAt": "2026-12-09T19:42:56Z",
   "count": 29,
   "repos": [
+    {
+      "name": "minecraft-ai-lab-sparky",
+      "url": "https://github.com/0utKast/minecraft-ai-lab-sparky",
+      "homepage": "",
+      "description": "Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": []
+    },
     {
       "name": "fallout-modding-course",
       "url": "https://github.com/0utKast/fallout-modding-course",
@@ -375,16 +385,6 @@
       "language": "JavaScript",
       "stars": 0,
       "pushedAt": "2026-08-10",
-      "topics": []
-    },
-    {
-      "name": "proyecto_libro_paris",
-      "url": "https://github.com/0utKast/proyecto_libro_paris",
-      "homepage": "",
-      "description": "",
-      "language": "Typst",
-      "stars": 0,
-      "pushedAt": "2026-05-26",
       "topics": []
     }
   ]

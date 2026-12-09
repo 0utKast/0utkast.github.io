@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirar por el Telescopio: Minecraft como Laboratorio de IA con MCP, Blender y Sociedad Viva — 0utKast Dispatch</title>
+  <meta name="description" content="Lanzamiento abierto del laboratorio Minecraft + IA (`S.P.A.R.K.Y. v0.11.0`): repositorio en GitHub con el mod Fabric 26.3, servidor MCP de 17 herramientas, pipeline en Blender 5.3 + BFS 3D para Villa Costera, Sociedad Viva de 7 ciudadanos con puente Qwen 4 / Ollama y mapa de los 5 frentes de investigación 2024-2026." />
+  <meta property="og:title" content="Mirar por el Telescopio: Minecraft como Laboratorio de IA con MCP, Blender y Sociedad Viva" />
+  <meta property="og:description" content="Lanzamiento abierto del laboratorio Minecraft + IA (`S.P.A.R.K.Y. v0.11.0`): repositorio en GitHub con el mod Fabric 26.3, servidor MCP de 17 herramientas, pipeline en Blender 5.3 + BFS 3D para Villa Costera, Sociedad Viva de 7 ciudadanos con puente Qwen 4 / Ollama y mapa de los 5 frentes de investigación 2024-2026." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/minecraft-laboratorio-ia-villa-costera.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=a5035887" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-09" data-es="09/12/2026" data-en="Dec 9, 2026">09/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Mirar por el Telescopio: Minecraft como Laboratorio de IA con MCP, Blender y Sociedad Viva</h1>
+      <h1 class="article-headline lang-en" hidden>Looking Through the Telescope: Minecraft as an AI Lab with MCP, Blender &amp; Living Society</h1>
+
+      <p class="article-deck lang-es">Lanzamiento abierto del laboratorio Minecraft + IA (`S.P.A.R.K.Y. v0.11.0`): repositorio en GitHub con el mod Fabric 26.3, servidor MCP de 17 herramientas, pipeline en Blender 5.3 + BFS 3D para Villa Costera, Sociedad Viva de 7 ciudadanos con puente Qwen 4 / Ollama y mapa de los 5 frentes de investigación 2024-2026.</p>
+      <p class="article-deck lang-en" hidden>Open release of the Minecraft + AI Lab (`S.P.A.R.K.Y. v0.11.0`): full GitHub repository with the Fabric 26.3 mod, 17-tool MCP server, Blender 5.3 + 3D BFS pipeline for Villa Costera, 7-citizen Living Society bridged to Qwen 4 / Ollama, and roadmap across 5 active AI + Minecraft research fronts.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/minecraft-laboratorio-ia-villa-costera.webp" alt="Mirar por el Telescopio: Minecraft como Laboratorio de IA con MCP, Blender y Sociedad Viva" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://www.youtube.com/watch?v=BHITWy0SF4w" target="_blank" rel="noopener noreferrer">Ver Videotutorial 4K en YouTube ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/minecraft-ai-lab-sparky" target="_blank" rel="noopener noreferrer">Repositorio Oficial en GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/minecraft-ai-lab-sparky/releases/tag/v0.11.0" target="_blank" rel="noopener noreferrer">Descargar Mod S.P.A.R.K.Y. v0.11.0 (.jar) ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/">Portal Central (La Central) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://www.youtube.com/watch?v=BHITWy0SF4w" target="_blank" rel="noopener noreferrer">Watch 4K Walkthrough on YouTube (ES) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/minecraft-ai-lab-sparky" target="_blank" rel="noopener noreferrer">Official GitHub Repository ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/minecraft-ai-lab-sparky/releases/tag/v0.11.0" target="_blank" rel="noopener noreferrer">Download S.P.A.R.K.Y. v0.11.0 (.jar) ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/">Central Hub (La Central) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está disponible en abierto el repositorio completo <strong><a href="https://github.com/0utKast/minecraft-ai-lab-sparky" target="_blank" rel="noopener noreferrer">Minecraft AI Lab (<code>0utKast/minecraft-ai-lab-sparky</code>)</a></strong> y la compilación oficial <strong>S.P.A.R.K.Y. <code>v0.11.0</code></strong> para Minecraft Java 26.3 (Fabric), junto al nuevo videotutorial 4K ya disponible. Partiendo de una reflexión directa sobre el miedo histórico a mirar por el nuevo telescopio —de Galileo y los aristotélicos a Unreal Engine y las redes actuales—, demostramos con hechos cómo dirigir Minecraft desde fuera como un <strong>laboratorio real de inteligencia artificial y diseño 3D</strong>.</p>
+<h3>Qué incluye este lanzamiento (Licencia MIT · Open Modding)</h3>
+<ul>
+<li><strong>Arquitectura «Orquestador del Orquestador»:</strong> integración de Antigravity con un servidor <strong>Model Context Protocol (<code>MCP</code>)</strong> de <strong>17 herramientas</strong> conectado al puente HTTP local (<code>:8766</code>) de <strong>SparkyMod <code>v0.11.0</code></strong>, memoria persistente en 4 capas y servidor local <strong>Qwen 4 / Ollama + Kokoro TTS</strong>.</li>
+<li><strong>Pipeline Blender 5.3 -&gt; Voxelización Exacta -&gt; BFS 3D:</strong> generación de terreno costero (<code>112x112</code>), Puerto, Faro, Baliza, Grúa y 7 embarcaciones multi-escala en <strong>Villa Costera</strong>, junto al rediseño iterativo de la Gran Plaza Mayor en U (<code>57x29</code>) y los Barrios-Jardín sobre plano 2D con <strong>81 % de espacio abierto</strong> y <code>15/15</code> destinos verificados a pie.</li>
+<li><strong>Sociedad Viva (<code>v0.11.0</code>):</strong> <strong>7 ciudadanos autónomos</strong> (<code>Capitán Mateo</code>, <code>Elena</code>, <code>Don Aurelio</code>, <code>Marta</code>, <code>Lucas</code>, <code>Sofía</code> y <code>Padre Tomás</code>) con comportamiento estándar desactivado, grafo peatonal de 25 waypoints, bocadillos 3D (<code>Display.TextDisplay</code>), memoria episódica, obsequios artesanales con <code>LT</code>, <code>/villa mercado</code>, asamblea <code>/villa reunion</code> y puente neuronal abierto <code>POST /npc/chat</code>.</li>
+<li><strong>Hoja de ruta de los 5 frentes IA + Minecraft (2024-2026):</strong> guías prácticas para probar en local <strong>Dream-Cubed</strong> (<code>32^3</code> vóxeles), comparar <em>World Models</em> como <strong>Oasis</strong>, conectar arquitectos <strong>Voyager / MC-Bench</strong> a topografía real, unir <strong>GDMC</strong> con <strong>TRELLIS.2 / Blender</strong> y escalar sociedades estilo <strong>Project Sid</strong>.</li>
+</ul>
+<h3>Estructura del videotutorial 4K (21:22)</h3>
+<ul>
+<li><strong><code>00:00</code></strong> Intro musical</li>
+<li><strong><code>00:10</code></strong> Galileo, Unreal Engine y los gorriones digitales: por qué hay que mirar por el telescopio</li>
+<li><strong><code>06:00</code></strong> De los drones reactivos al laboratorio vivo de Inteligencia Artificial</li>
+<li><strong><code>07:01</code></strong> 5 proyectos punteros de IA + Minecraft (<code>Dream-Cubed</code>, <code>Oasis</code>, <code>Voyager</code>, <code>GDMC</code>, <code>Project Sid</code>) y cómo probarlos</li>
+<li><strong><code>10:56</code></strong> Arquitectura «Orquestador del Orquestador»: MCP (<code>17</code> herramientas), SparkyMod <code>v0.11.0</code> y Blender <code>5.3</code></li>
+<li><strong><code>13:00</code></strong> Fases 1 y 2 en vivo: relieve costero 3D, Faro, Puerto y flota de 7 barcos</li>
+<li><strong><code>14:36</code></strong> Fase 3 en vivo: de una Plaza apelotonada al rediseño abierto en U verificado por BFS</li>
+<li><strong><code>15:46</code></strong> Fase 4 en vivo: plano urbano 2D y Barrios-Jardín con <code>81 %</code> de espacio abierto</li>
+<li><strong><code>17:04</code></strong> Fase 5 en vivo: Sociedad Viva con 7 ciudadanos, bocadillos 3D y Asamblea en la Plaza</li>
+<li><strong><code>19:20</code></strong> Puente generativo con Qwen 4 / Ollama y próximos experimentos</li>
+<li><strong><code>20:35</code></strong> Creación abierta y portal central (<code>videotutoriales.com</code>)</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/BHITWy0SF4w" title="Mirar por el Telescopio: Minecraft como Laboratorio de IA con MCP, Blender y Sociedad Viva" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>The complete open-source repository <strong><a href="https://github.com/0utKast/minecraft-ai-lab-sparky" target="_blank" rel="noopener noreferrer">Minecraft AI Lab (<code>0utKast/minecraft-ai-lab-sparky</code>)</a></strong> and <strong>S.P.A.R.K.Y. <code>v0.11.0</code></strong> for Minecraft Java 26.3 (Fabric) are now live alongside the 4K walkthrough now available (<em>Spanish narration</em>). Starting from a candid essay on why history repeats itself whenever critics refuse to look through a new telescope—from Galileo and the Aristotelians to Unreal Engine and today&#x27;s digital noise—this release demonstrates how to orchestrate Minecraft externally as a full <strong>AI and 3D design laboratory</strong>.</p>
+<h3>What Is Included in This Open Release (MIT License)</h3>
+<ul>
+<li><strong>&quot;Orchestrator of the Orchestrator&quot; Architecture:</strong> connects external agent tooling via a <strong>17-tool Model Context Protocol (<code>MCP</code>) server</strong> to the <code>:8766</code> HTTP bridge inside <strong>SparkyMod <code>v0.11.0</code></strong>, backed by 4-layer persistent technical memory and a local <strong>Qwen 4 / Ollama + Kokoro TTS</strong> server.</li>
+<li><strong>Blender 5.3 -&gt; Exact Voxelization -&gt; 3D BFS Pipeline:</strong> sculpted <code>112x112</code> coastal amphitheater, harbor, lighthouse, 7 multi-scale ships, an open U-shaped Grand Plaza (<code>57x29</code>), and Garden Neighborhoods engineered from a 2D land-use budget (<code>81%</code> open space, <code>15/15</code> walkable destinations verified before live injection).</li>
+<li><strong>Living Society (<code>v0.11.0</code>):</strong> <strong>7 persistent citizens</strong> (<code>Capitan Mateo</code>, <code>Elena</code>, <code>Don Aurelio</code>, <code>Marta</code>, <code>Lucas</code>, <code>Sofia</code>, and <code>Padre Tomas</code>) with vanilla Brain disabled, 25-waypoint graph navigation, floating 3D <code>Display.TextDisplay</code> speech bubbles, episodic memory, controller <code>LT</code> interactions, <code>/villa mercado</code>, <code>/villa reunion</code> plaza assemblies, and open generative routing via <code>POST /npc/chat</code>.</li>
+<li><strong>5 AI + Minecraft Research Tracks Ready to Test Locally:</strong> practical workflows covering <strong>Dream-Cubed</strong> (<code>32^3</code> voxel diffusion), <strong>Oasis</strong> pixel world models vs. persistent geometry, <strong>Voyager / MC-Bench</strong> parametric builders, <strong>GDMC / TRELLIS.2</strong> terrain-aware 3D sculpting, and <strong>Project Sid</strong> multi-agent societies.</li>
+</ul>
+<h3>Video Chapters (21:22 · 4K UHD, Spanish Audio)</h3>
+<ul>
+<li><strong><code>00:00</code></strong> Musical intro</li>
+<li><strong><code>00:10</code></strong> Galileo, Unreal Engine, and digital witch-hunts: looking through the new telescope</li>
+<li><strong><code>06:00</code></strong> From reactive in-game drones to an open AI laboratory</li>
+<li><strong><code>07:01</code></strong> 5 active AI + Minecraft research fronts (<code>Dream-Cubed</code>, <code>Oasis</code>, <code>Voyager</code>, <code>GDMC</code>, <code>Project Sid</code>) and how to test them</li>
+<li><strong><code>10:56</code></strong> &quot;Orchestrator of the Orchestrator&quot; architecture: 17-tool MCP, SparkyMod <code>v0.11.0</code>, and Blender <code>5.3</code></li>
+<li><strong><code>13:00</code></strong> Live Phases 1 &amp; 2: coastal terrain, lighthouse, harbor, and 7-ship fleet</li>
+<li><strong><code>14:36</code></strong> Live Phase 3: fixing an overcrowded square into a BFS-verified open U-plaza</li>
+<li><strong><code>15:46</code></strong> Live Phase 4: 2D urban blueprint and Garden Neighborhoods (<code>81%</code> open space)</li>
+<li><strong><code>17:04</code></strong> Live Phase 5: Living Society with 7 citizens, 3D dialogue bubbles, and Plaza assembly</li>
+<li><strong><code>19:20</code></strong> Generative Qwen 4 / Ollama bridge and upcoming experiments</li>
+<li><strong><code>20:35</code></strong> Open creation and central hub (<code>videotutoriales.com</code>)</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="el-secreto-de-vasco-corto-y-comic.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Estreno de «El Secreto de Vasco»: Corto Animado 4K (12:01) y Cómic de 36 Páginas en ES &amp; EN</strong><strong class="lang-en" hidden>Premiere: «Vasco&#x27;s Secret» — Full 12-Minute 4K Animated Film &amp; 36-Page Bilingual Graphic Novel</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:minecraft-laboratorio-ia-villa-costera" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+</body>
+</html>
