@@ -33,7 +33,7 @@
     {
       "label_es": "Proyecto relacionado: GraviQwen 4 en La Central",
       "label_en": "Related Project: GraviQwen 4 on La Central",
-      "url": "https://0utkast.github.io/posts/graviqwen4-agente-local.html"
+      "url": "https://videotutoriales.com/posts/graviqwen4-agente-local.html"
     }
   ]
 }
@@ -60,7 +60,7 @@ Frente a los *harnesses* oficiales (**Codex**, **Claude Code** y **Gemini CLI**)
 - **Vista previa temprana y sin soporte nativo en Windows:** requiere Python `>= 3.10` y soporta macOS, Linux y uso vía **WSL2**; el soporte nativo en Windows sigue pendiente. Además, la build `v0.1.3` activa recordatorios de progreso por defecto que ya se apartan ligeramente del núcleo de ~200 palabras del estudio, y los tiempos por suite varían (en *Terminal-Bench Science* con Astra tardó `58,9` min frente a `35,3` min de Codex).
 
 ### Utilidad práctica y pruebas previstas para GraviQwen 4
-Aunque Freehand no reemplaza hoy a un agente local seguro en Windows, sí funciona como una cantera muy valiosa de patrones de diseño. En nuestras próximas pruebas experimentales con **[GraviQwen 4](https://0utkast.github.io/posts/graviqwen4-agente-local.html)** estudiaremos en entorno aislado cómo incorporar un **medidor de presupuesto/contexto visible para el modelo**, **poda selectiva de salidas largas de terminal** y **carga diferida de herramientas** —manteniendo intactas las guardas (`Plan`/`Ejecutar`, `Revisar`/`Auto`, `Revertir`) que los modelos locales como **Qwen 4 MoE** siguen necesitando para rendir al máximo.
+Aunque Freehand no reemplaza hoy a un agente local seguro en Windows, sí funciona como una cantera muy valiosa de patrones de diseño. En nuestras próximas pruebas experimentales con **[GraviQwen 4](https://videotutoriales.com/posts/graviqwen4-agente-local.html)** estudiaremos en entorno aislado cómo incorporar un **medidor de presupuesto/contexto visible para el modelo**, **poda selectiva de salidas largas de terminal** y **carga diferida de herramientas** —manteniendo intactas las guardas (`Plan`/`Ejecutar`, `Revisar`/`Auto`, `Revertir`) que los modelos locales como **Qwen 4 MoE** siguen necesitando para rendir al máximo.
 
 <!-- EN -->
 Microsoft Research has released **Freehand** ([`arXiv:2612.02442`](https://arxiv.org/abs/2612.02442) and MIT-licensed repo [`microsoft/FreeHand`](https://github.com/microsoft/FreeHand)), a minimalist agent harness applying *The Bitter Lesson* to coding agents: as base models reach frontier capability, heavy wrappers packed with rigid workflows, dozens of preloaded tool schemas, and forced compaction get in the way and inflate API bills.
@@ -84,4 +84,4 @@ Across five benchmark suites (*Terminal-Bench 4*, *Terminal-Bench Science*, *Age
 - **Early preview & no native Windows support yet:** MIT-licensed (`Python >= 3.10`), supporting macOS, Linux, and CLI/browser execution under **WSL2** while native Windows support remains pending. The `v0.1.3` release also enables interactive progress reminders by default—diverging slightly from the paper's ~200-word core—and per-suite runtimes still vary (`58.9` min vs. `35.3` min for Codex on Astra *Terminal-Bench Science*).
 
 ### Practical Takeaways & Experimental Plans for GraviQwen 4
-While Freehand is not a drop-in replacement for a safe local Windows coding agent, its architecture is a rich source of concrete ideas. In upcoming isolated experiments with **[GraviQwen 4](https://0utkast.github.io/posts/graviqwen4-agente-local.html)** we plan to evaluate how to bring over a **model-visible per-turn context/budget meter**, **selective terminal-output pruning**, and **deferred tool loading**—without sacrificing the structured workflows (`Plan`/`Execute`, `Review`/`Auto`, `Revert`) and safety guardrails that local models like **Qwen 4 MoE** rely on.
+While Freehand is not a drop-in replacement for a safe local Windows coding agent, its architecture is a rich source of concrete ideas. In upcoming isolated experiments with **[GraviQwen 4](https://videotutoriales.com/posts/graviqwen4-agente-local.html)** we plan to evaluate how to bring over a **model-visible per-turn context/budget meter**, **selective terminal-output pruning**, and **deferred tool loading**—without sacrificing the structured workflows (`Plan`/`Execute`, `Review`/`Auto`, `Revert`) and safety guardrails that local models like **Qwen 4 MoE** rely on.

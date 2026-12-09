@@ -2,105 +2,105 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>0utKast Dispatch — Noticias y Creaciones</title>
-    <link>https://0utkast.github.io/</link>
-    <atom:link href="https://0utkast.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://videotutoriales.com/</link>
+    <atom:link href="https://videotutoriales.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
       <title>Estreno de «El Secreto de Vasco»: Corto Animado 4K (12:01) y Cómic de 36 Páginas en ES &amp; EN</title>
-      <link>https://0utkast.github.io/posts/el-secreto-de-vasco-corto-y-comic.html</link>
-      <guid>https://0utkast.github.io/posts/el-secreto-de-vasco-corto-y-comic.html</guid>
+      <link>https://videotutoriales.com/posts/el-secreto-de-vasco-corto-y-comic.html</link>
+      <guid>https://videotutoriales.com/posts/el-secreto-de-vasco-corto-y-comic.html</guid>
       <pubDate>Wed, 09 Dec 2026 04:00:00 +0000</pubDate>
       <description>Publicados en La Central el cortometraje animado completo 4K UHD en español e inglés (Actos I–IV narrados por Vasco), el tráiler oficial del mod para Starfield y la novela gráfica bilingüe de 36 páginas en 0utKast Comics con descarga PDF y CBZ.</description>
     </item>
     <item>
       <title>De PHP-Nuke a La Central con Agentes: Cómo Construimos Outkast Dispatch Sin Servidores</title>
-      <link>https://0utkast.github.io/posts/la-central-outkast-dispatch-video.html</link>
-      <guid>https://0utkast.github.io/posts/la-central-outkast-dispatch-video.html</guid>
+      <link>https://videotutoriales.com/posts/la-central-outkast-dispatch-video.html</link>
+      <guid>https://videotutoriales.com/posts/la-central-outkast-dispatch-video.html</guid>
       <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
       <description>Nuevo vídeo en 4K: recorremos por dentro el origen, objetivos y arquitectura de Outkast Dispatch (La Central) — de la artesanía web con PHP-Nuke y Ortega y Gasset a un portal bilingüe soberano con Markdown en Git, Python puro, GitHub Actions y Cloudflare Workers/D1.</description>
     </item>
     <item>
       <title>[Destacada] Strata lanza packs comprimidos de Qwen 4 para Mac (16 GB+) y GPUs desde 6 GB: qué gana, qué cuesta en disco y cómo encaja con GraviQwen 4</title>
-      <link>https://0utkast.github.io/highlights/strata-qwen4-compressed-mac.html</link>
-      <guid>https://0utkast.github.io/highlights/strata-qwen4-compressed-mac.html</guid>
+      <link>https://videotutoriales.com/highlights/strata-qwen4-compressed-mac.html</link>
+      <guid>https://videotutoriales.com/highlights/strata-qwen4-compressed-mac.html</guid>
       <pubDate>Tue, 08 Dec 2026 10:35:00 +0000</pubDate>
       <description>Strata publica tres builds QAT de Qwen4-35B-A3B bajo Apache 2.0 (Compact 11,49 GB, Balanced 22,64 GB y Ultra 28,08 GB) más su tabla PLE de 11,52 GB fuera de VRAM, con motor Metal nativo para Apple Silicon y API compatible con OpenAI.</description>
     </item>
     <item>
       <title>[Destacada] Microsoft Freehand: el harness minimalista que mejora a los agentes frontera a mitad de coste (y por qué en local el efecto se invierte)</title>
-      <link>https://0utkast.github.io/highlights/microsoft-freehand-agent-harness.html</link>
-      <guid>https://0utkast.github.io/highlights/microsoft-freehand-agent-harness.html</guid>
+      <link>https://videotutoriales.com/highlights/microsoft-freehand-agent-harness.html</link>
+      <guid>https://videotutoriales.com/highlights/microsoft-freehand-agent-harness.html</guid>
       <pubDate>Mon, 07 Dec 2026 22:05:00 +0000</pubDate>
       <description>Microsoft Research libera bajo licencia MIT un harness con ~200 palabras de prompt, un único bash y memoria editable (transcript.json): sube +5,1 puntos y recorta un 49 % el gasto de API en modelos frontera, pero pierde en modelos pequeños y carece de sandbox.</description>
     </item>
     <item>
       <title>GraviQwen 4: Agente Local — Cómo Programar y Desplegar Apps con Qwen 4 MoE Sin Excusas de Precio</title>
-      <link>https://0utkast.github.io/posts/graviqwen4-agente-local.html</link>
-      <guid>https://0utkast.github.io/posts/graviqwen4-agente-local.html</guid>
+      <link>https://videotutoriales.com/posts/graviqwen4-agente-local.html</link>
+      <guid>https://videotutoriales.com/posts/graviqwen4-agente-local.html</guid>
       <pubDate>Sun, 06 Dec 2026 12:55:00 +0000</pubDate>
       <description>Nuevo análisis y demostración en 4K: recorremos la cabina visual de GraviQwen 4 ejecutándose 100 % en local sobre Qwen 4 MoE (35B / 3B activos), auditamos un lector de feeds creado desde cero en una pasada (32 tests en 0,52 s) y clonamos y arrancamos O&#x27;Reilly Pulse desde GitHub en Windows.</description>
     </item>
     <item>
       <title>[Destacada] BitCraft Online abre su código casi al completo: qué podemos aprender para NPCs generativos con Qwen 4 y qué prohíbe su licencia</title>
-      <link>https://0utkast.github.io/highlights/bitcraft-online-open-source.html</link>
-      <guid>https://0utkast.github.io/highlights/bitcraft-online-open-source.html</guid>
+      <link>https://videotutoriales.com/highlights/bitcraft-online-open-source.html</link>
+      <guid>https://videotutoriales.com/highlights/bitcraft-online-open-source.html</guid>
       <pubDate>Sat, 05 Dec 2026 20:16:00 +0000</pubDate>
       <description>Clockwork Labs publica en GitHub el cliente Unity, el servidor MMORPG en Rust/SpacetimeDB y sus servicios de bots y NPCs bajo Apache 2.0, pero mantiene sus assets artísticos y marca bajo una licencia comunitaria restrictiva.</description>
     </item>
     <item>
       <title>Lanzamiento de «El Credo de un Netrunner v1.0.0»: Campaña de 7 Episodios, Cortos 4K y Cómic de 45 Páginas</title>
-      <link>https://0utkast.github.io/posts/the-netrunners-creed-v1.html</link>
-      <guid>https://0utkast.github.io/posts/the-netrunners-creed-v1.html</guid>
+      <link>https://videotutoriales.com/posts/the-netrunners-creed-v1.html</link>
+      <guid>https://videotutoriales.com/posts/the-netrunners-creed-v1.html</guid>
       <pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate>
       <description>Publicada en Nexus Mods (#40625) y GitHub la expansión bilingüe para Cyberpunk 2077 2.x (0 ep1): 526 líneas dobladas, 4 finales, secuestro de cámaras, película animada 4K de 21 min y novela gráfica gratuita.</description>
     </item>
     <item>
       <title>Inaugurado «0utKast Comics»: Nuevo Portal Gratuito con 4 Novelas Gráficas Bilingües (318 Páginas a Color)</title>
-      <link>https://0utkast.github.io/posts/portal-0utkast-comics.html</link>
-      <guid>https://0utkast.github.io/posts/portal-0utkast-comics.html</guid>
+      <link>https://videotutoriales.com/posts/portal-0utkast-comics.html</link>
+      <guid>https://videotutoriales.com/posts/portal-0utkast-comics.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <description>Lector web en GitHub Pages en modo página única, libro a doble página o scroll vertical en español e inglés, con descarga directa PDF y CBZ de El Credo de un Netrunner, Proyecto Ícaro, Velo Carmesí y Canal Muerto.</description>
     </item>
     <item>
       <title>[Destacada] Lanzamiento de Qwen 4 (Qwen4-35B-A3B): Inteligencia multimodal nativa con 1M de contexto en local</title>
-      <link>https://0utkast.github.io/highlights/qwen-4-hugging-face.html</link>
-      <guid>https://0utkast.github.io/highlights/qwen-4-hugging-face.html</guid>
+      <link>https://videotutoriales.com/highlights/qwen-4-hugging-face.html</link>
+      <guid>https://videotutoriales.com/highlights/qwen-4-hugging-face.html</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Alibaba Qwen Team publica en Hugging Face el primer modelo de la generación Qwen 4 bajo licencia Apache 2.0: MoE híbrido con ~3.8B de parámetros activos por token, entrada de texto/imagen/vídeo y soporte desde el día 0 para ejecución local.</description>
     </item>
     <item>
       <title>«Proyecto Ícaro: El Fantasma de 2022» — Vuelo Libre Antigravedad, Campaña de 5 Actos y Corto Animado 4K</title>
-      <link>https://0utkast.github.io/posts/project-icarus-free-flight.html</link>
-      <guid>https://0utkast.github.io/posts/project-icarus-free-flight.html</guid>
+      <link>https://videotutoriales.com/posts/project-icarus-free-flight.html</link>
+      <guid>https://videotutoriales.com/posts/project-icarus-free-flight.html</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Vuelo 3D silencioso en 1.ª y 3.ª persona (152 huesos y cabeza completa de V), carabina Valquiria-9 con mira Águila-4, Cañón PEM Tifón-5, 282 voces de estudio EN/ES, cómic de 38 págs. y película animada 4K.</description>
     </item>
     <item>
       <title>De Mod de Videojuego a Cómic 4K con IA Local: Portal, Código del Pipeline y Guía PDF Completa</title>
-      <link>https://0utkast.github.io/posts/mod-a-comic-4k-ia-local.html</link>
-      <guid>https://0utkast.github.io/posts/mod-a-comic-4k-ia-local.html</guid>
+      <link>https://videotutoriales.com/posts/mod-a-comic-4k-ia-local.html</link>
+      <guid>https://videotutoriales.com/posts/mod-a-comic-4k-ia-local.html</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Cómo producimos novelas gráficas completas en local (SDXL 1.0 + ControlNet Canny + LoRA + Playwright + PyMuPDF) a partir de tus propias capturas, con código abierto, visualizador interactivo y tutorial PDF.</description>
     </item>
     <item>
       <title>«Velo Carmesí» y «Canal Muerto»: Dos Expansiones Completas para Cyberpunk 2077 Ya con Cómics Web</title>
-      <link>https://0utkast.github.io/posts/crimson-veil-dead-channel.html</link>
-      <guid>https://0utkast.github.io/posts/crimson-veil-dead-channel.html</guid>
+      <link>https://videotutoriales.com/posts/crimson-veil-dead-channel.html</link>
+      <guid>https://videotutoriales.com/posts/crimson-veil-dead-channel.html</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <description>Misty Olszewski contra El Coro Pálido (410 voces EN/ES, Tarot Codeware, emisores UV 365 nm) y la saga analógica de Canal Muerto v2.1.1 (500 voces, 22 archivos CRT 4K, SimStim HUD), ambas legibles online.</description>
     </item>
     <item>
       <title>Ecosistema Open Source de IA Local y Cursos Técnicos: Memoria L0–L3, Agent Harnesses, WebGPU y Kokoro</title>
-      <link>https://0utkast.github.io/posts/antigravity-memoria-y-cursos-ia.html</link>
-      <guid>https://0utkast.github.io/posts/antigravity-memoria-y-cursos-ia.html</guid>
+      <link>https://videotutoriales.com/posts/antigravity-memoria-y-cursos-ia.html</link>
+      <guid>https://videotutoriales.com/posts/antigravity-memoria-y-cursos-ia.html</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <description>Recopilación de repositorios abiertos para ingeniería con agentes IA y GPU local: plugin de Memoria Persistente L0–L3, curso de Arneses para Agentes, WebGPU/WGSL y lector de PDFs acelerado con Kokoro-82M.</description>
     </item>
     <item>
       <title>Serie Fallout 4 y Curso de Ingeniería de Modding: Project Astro-Cosmos, Vault 13 y Lucy MacLean IA</title>
-      <link>https://0utkast.github.io/posts/coleccion-mods-fallout4.html</link>
-      <guid>https://0utkast.github.io/posts/coleccion-mods-fallout4.html</guid>
+      <link>https://videotutoriales.com/posts/coleccion-mods-fallout4.html</link>
+      <guid>https://videotutoriales.com/posts/coleccion-mods-fallout4.html</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <description>Vuelo 3D real con 714 animaciones Havok HKX, recreación del Fallout 1 de 1997 dentro de Fallout 4, acompañante neuronal 100 % local y curso de ingeniería binaria ESP/BA2 de cero a producción.</description>
     </item>

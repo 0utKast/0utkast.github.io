@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-build_site.py — Static Newsroom Builder for 0utKast Dispatch (0utkast.github.io)
+build_site.py — Static Newsroom Builder for 0utKast Dispatch (videotutoriales.com)
 ==============================================================================
 Reads all Markdown posts in content/posts/*.md and curated external highlights in
 content/highlights/*.md, fetches live public GitHub repos for user '0utKast'
@@ -37,7 +37,7 @@ SHORTS_SRC = ROOT / "content" / "shorts.json"
 OUT_SHORTS_DIR = ROOT / "shorts"
 DATA_DIR = ROOT / "data"
 
-SITE_URL = "https://0utkast.github.io"
+SITE_URL = "https://videotutoriales.com"
 GITHUB_USER = "0utKast"
 
 CATEGORY_LABELS = {
@@ -89,10 +89,10 @@ def md_to_html(md_text: str) -> str:
 
     def inline_fmt(s: str) -> str:
         s = html.escape(s)
-        # Links [text](url) — keep internal 0utkast.github.io links in same tab
+        # Links [text](url) — keep internal videotutoriales.com / 0utkast.github.io links in same tab
         def _repl_link(m: re.Match[str]) -> str:
             label, href = m.group(1), m.group(2)
-            if href.startswith(f"{SITE_URL}/") or href == SITE_URL:
+            if href.startswith(f"{SITE_URL}/") or href == SITE_URL or href.startswith("https://0utkast.github.io/"):
                 return f'<a href="{href}">{label}</a>'
             return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{label}</a>'
 
@@ -267,8 +267,8 @@ def render_article_page(
         u_en = html.escape(raw_en)
         l_es = html.escape(lk["label_es"])
         l_en = html.escape(lk["label_en"])
-        attr_es = "" if raw_es.startswith(f"{SITE_URL}/") else ' target="_blank" rel="noopener noreferrer"'
-        attr_en = "" if raw_en.startswith(f"{SITE_URL}/") else ' target="_blank" rel="noopener noreferrer"'
+        attr_es = "" if (raw_es.startswith(f"{SITE_URL}/") or raw_es == SITE_URL or raw_es.startswith("https://0utkast.github.io/")) else ' target="_blank" rel="noopener noreferrer"'
+        attr_en = "" if (raw_en.startswith(f"{SITE_URL}/") or raw_en == SITE_URL or raw_en.startswith("https://0utkast.github.io/")) else ' target="_blank" rel="noopener noreferrer"'
         links_es_html.append(f'<a class="{cls}" href="{u_es}"{attr_es}>{l_es} ↗</a>')
         links_en_html.append(f'<a class="{cls}" href="{u_en}"{attr_en}>{l_en} ↗</a>')
 
@@ -338,7 +338,7 @@ def render_article_page(
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
-        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -391,7 +391,7 @@ def render_article_page(
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -543,7 +543,7 @@ def render_highlight_page(
         <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
-        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -597,7 +597,7 @@ def render_highlight_page(
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -744,7 +744,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
         <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
-        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -798,7 +798,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -907,7 +907,7 @@ def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="index.html" class="nav-link is-current" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
-        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -937,7 +937,7 @@ def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -1006,7 +1006,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="index.html" class="nav-link is-current" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
-        <a href="https://0utkast.github.io/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
       </nav>
 
@@ -1068,7 +1068,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
         <iframe id="modalIframe" src="about:blank" title="4K Short Film Player" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
       </div>
       <div class="cinema-modal-foot">
-        <a class="btn btn-secondary" id="modalComicLink" href="https://0utkast.github.io/comics/">Leer Cómic →</a>
+        <a class="btn btn-secondary" id="modalComicLink" href="https://videotutoriales.com/comics/">Leer Cómic →</a>
         <a class="btn btn-primary" id="modalYtLink" href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
       </div>
     </div>
@@ -1076,7 +1076,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">0utkast.github.io</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://0utkast.github.io/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 

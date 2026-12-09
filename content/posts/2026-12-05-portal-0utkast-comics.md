@@ -20,14 +20,14 @@
     "tags": ["0utKast Comics", "GitHub Pages", "Graphic Novel", "Bilingual"]
   },
   "links": [
-    { "label_es": "Abrir 0utKast Comics", "label_en": "Open 0utKast Comics", "url": "https://0utkast.github.io/comics/", "primary": true },
+    { "label_es": "Abrir 0utKast Comics", "label_en": "Open 0utKast Comics", "url": "https://videotutoriales.com/comics/", "primary": true },
     { "label_es": "Releases PDF & CBZ", "label_en": "PDF & CBZ Releases", "url": "https://github.com/0utKast/comics/releases/tag/comics-v1.0.0" },
     { "label_es": "Repositorio GitHub", "label_en": "GitHub Repo", "url": "https://github.com/0utKast/comics" }
   ]
 }
 ---
 <!-- ES -->
-Estrenamos **0utKast Comics** en [`https://0utkast.github.io/comics/`](https://0utkast.github.io/comics/), una biblioteca digital gratuita en español e inglés pensada para leer nuestras novelas gráficas desde el navegador sin descargar archivos pesados.
+Estrenamos **0utKast Comics** en [`https://videotutoriales.com/comics/`](https://videotutoriales.com/comics/), una biblioteca digital gratuita en español e inglés pensada para leer nuestras novelas gráficas desde el navegador sin descargar archivos pesados.
 
 ### Números disponibles en el estreno (`318` páginas en WebP optimizado)
 1. **#04 — El Credo de un Netrunner** (`45` páginas ES y EN)
@@ -38,7 +38,7 @@ Estrenamos **0utKast Comics** en [`https://0utkast.github.io/comics/`](https://0
 El lector incluye **tres modos de lectura** (*1 Página*, *Libro a Doble Página* y *Scroll Vertical*), cambio instantáneo entre **Español e Inglés** conservando la página actual, índice visual por miniaturas y enlace directo a las ediciones completas en **PDF** y **CBZ**.
 
 <!-- EN -->
-We just launched **0utKast Comics** at [`https://0utkast.github.io/comics/`](https://0utkast.github.io/comics/), a free bilingual digital library built to let anyone read our full-color graphic novels directly in their browser on desktop or mobile.
+We just launched **0utKast Comics** at [`https://videotutoriales.com/comics/`](https://videotutoriales.com/comics/), a free bilingual digital library built to let anyone read our full-color graphic novels directly in their browser on desktop or mobile.
 
 ### Launch Lineup (`318` Optimized WebP Pages Total)
 1. **#04 — The Netrunner's Creed** (`45` pages EN & ES)

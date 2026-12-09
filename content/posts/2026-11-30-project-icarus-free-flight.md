@@ -20,7 +20,7 @@
   },
   "links": [
     { "label_es": "Mod en Nexus #40116", "label_en": "Nexus Mods #40116", "url": "https://www.nexusmods.com/cyberpunk2077/mods/40116", "primary": true },
-    { "label_es": "Leer Cómic 38 pág.", "label_en": "Read 38p Comic", "url": "https://0utkast.github.io/comics/#read/project-icarus/es/1", "url_en": "https://0utkast.github.io/comics/#read/project-icarus/en/1" },
+    { "label_es": "Leer Cómic 38 pág.", "label_en": "Read 38p Comic", "url": "https://videotutoriales.com/comics/#read/project-icarus/es/1", "url_en": "https://videotutoriales.com/comics/#read/project-icarus/en/1" },
     { "label_es": "Corto 4K (ES)", "label_en": "4K Short Film (EN)", "url": "https://youtu.be/sNng2ZhQLH8", "url_en": "https://youtu.be/pNofPhQKQyY" },
     { "label_es": "Tráiler 4K", "label_en": "4K Trailer", "url": "https://youtu.be/ZGajwsbr6O8" },
     { "label_es": "GitHub", "label_en": "GitHub", "url": "https://github.com/0utKast/cyberpunk2077-project-icarus" }
@@ -31,10 +31,10 @@
 **Proyecto Ícaro (`v1.0.3`)** añade un sistema completo de **vuelo libre antigravedad silencioso** en primera y tercera persona junto a una campaña bilingüe de **5 Actos** centrada en la desaparición del ingeniero aeroespacial Dr. Tomás Salgado en junio de 2022.
 
 - **Ingeniería sin sobrescribir archivos vanilla:** animaciones propias de 152 huesos, silenciado limpio de pisadas en vuelo (`IcarusFlightSilent`), transición automática `3P → 1P` al apuntar y armamento aéreo dedicado (**Valquiria-9 + óptica Águila-4** y **Cañón PEM Tifón-5**).
-- **Novela Gráfica y Corto Animado 4K:** Disfruta tanto del [cortometraje animado de 20 min en 4K](https://youtu.be/pNofPhQKQyY) como de la [novela gráfica completa de 38 páginas](https://0utkast.github.io/comics/#read/project-icarus/es/1).
+- **Novela Gráfica y Corto Animado 4K:** Disfruta tanto del [cortometraje animado de 20 min en 4K](https://youtu.be/pNofPhQKQyY) como de la [novela gráfica completa de 38 páginas](https://videotutoriales.com/comics/#read/project-icarus/es/1).
 
 <!-- EN -->
 **Project Icarus (`v1.0.3`)** brings **true silent 3D antigravity free flight** (FPP + 3 TPP distances) alongside a complete voiced **5-Act narrative campaign** uncovered from Dr. Tomás Salgado's June 2022 pre-DataKrash distress signal.
 
 - **Clean Modular REDengine 4 Engineering:** Custom 152-bone animations, silenced airborne footsteps (`IcarusFlightSilent`), smooth `3P → 1P` ADS aiming, and aerial arsenal (**Valkyrie-9 with Eagle-4 zoom** & **Typhoon-5 EMP Arm Cannon**).
-- **4K Short Film & 38-Page Comic:** Watch the [20-minute 4K animated short film](https://youtu.be/pNofPhQKQyY) or read the [38-page graphic novel online](https://0utkast.github.io/comics/#read/project-icarus/en/1).
+- **4K Short Film & 38-Page Comic:** Watch the [20-minute 4K animated short film](https://youtu.be/pNofPhQKQyY) or read the [38-page graphic novel online](https://videotutoriales.com/comics/#read/project-icarus/en/1).

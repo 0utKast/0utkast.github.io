@@ -1,6 +1,6 @@
-# Normas de Trabajo — Web Dinámica en GitHub (`0utKast Dispatch` / `0utkast.github.io`)
+# Normas de Trabajo — Web Dinámica en GitHub (`0utKast Dispatch` / `videotutoriales.com`)
 
-Este repositorio (`C:\Users\educa\Documents\web_dinamica_github`) actúa como **portal central de noticias, lanzamientos y creaciones de 0utKast** en **https://0utkast.github.io/**.
+Este repositorio (`C:\Users\educa\Documents\web_dinamica_github`) actúa como **portal central de noticias, lanzamientos y creaciones de 0utKast** en **https://videotutoriales.com/** (`0utkast.github.io` redirige automáticamente).
 
 ## 1. Arquitectura Obligatoria del Sitio
 - **Fuente única de noticias:** todos los artículos propios viven en `content/posts/YYYY-MM-DD-<slug>.md` con cabecera JSON entre líneas `---` y cuerpo bilingüe separado por `<!-- ES -->` y `<!-- EN -->`.

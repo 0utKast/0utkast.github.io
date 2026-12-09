@@ -1,6 +1,6 @@
 {
   "brand": "0utKast 4K Shorts",
-  "portalUrl": "https://0utkast.github.io/shorts/",
+  "portalUrl": "https://videotutoriales.com/shorts/",
   "shorts": [
     {
       "slug": "vascos-secret",
@@ -16,8 +16,8 @@
       },
       "links": {
         "post": "../posts/el-secreto-de-vasco-corto-y-comic.html",
-        "comicEs": "https://0utkast.github.io/comics/#read/vascos-secret/es/1",
-        "comicEn": "https://0utkast.github.io/comics/#read/vascos-secret/en/1",
+        "comicEs": "https://videotutoriales.com/comics/#read/vascos-secret/es/1",
+        "comicEn": "https://videotutoriales.com/comics/#read/vascos-secret/en/1",
         "nexus": null,
         "github": null
       },
@@ -52,8 +52,8 @@
       },
       "links": {
         "post": "../posts/the-netrunners-creed-v1.html",
-        "comicEs": "https://0utkast.github.io/comics/#read/netrunners-creed/es/1",
-        "comicEn": "https://0utkast.github.io/comics/#read/netrunners-creed/en/1",
+        "comicEs": "https://videotutoriales.com/comics/#read/netrunners-creed/es/1",
+        "comicEn": "https://videotutoriales.com/comics/#read/netrunners-creed/en/1",
         "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40625",
         "github": "https://github.com/0utKast/cyberpunk2077-netrunners-creed"
       },
@@ -88,8 +88,8 @@
       },
       "links": {
         "post": "../posts/project-icarus-free-flight.html",
-        "comicEs": "https://0utkast.github.io/comics/#read/project-icarus/es/1",
-        "comicEn": "https://0utkast.github.io/comics/#read/project-icarus/en/1",
+        "comicEs": "https://videotutoriales.com/comics/#read/project-icarus/es/1",
+        "comicEn": "https://videotutoriales.com/comics/#read/project-icarus/en/1",
         "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40116",
         "github": "https://github.com/0utKast/cyberpunk2077-project-icarus"
       },

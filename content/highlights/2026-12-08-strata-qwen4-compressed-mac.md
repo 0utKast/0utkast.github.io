@@ -38,7 +38,7 @@
     {
       "label_es": "Proyecto relacionado: GraviQwen 4 en La Central",
       "label_en": "Related Project: GraviQwen 4 on La Central",
-      "url": "https://0utkast.github.io/posts/graviqwen4-agente-local.html"
+      "url": "https://videotutoriales.com/posts/graviqwen4-agente-local.html"
     }
   ]
 }
@@ -63,7 +63,7 @@ En lugar de cuantizar todos los pesos por igual, Strata asigna mayor precisión 
 - **Streaming en Macs de `16–64 GB`:** si el pack no cabe entero en memoria unificada, Strata lee los expertos desde el SSD por demanda y desactiva el *drafter* MTP por debajo de `96 GB`, ofreciendo respuestas coherentes a menor velocidad.
 
 ### Encaje práctico con GraviQwen 4
-Como **Strata** expone una **API local compatible con OpenAI y Anthropic** (`strata launch` / app de escritorio), puede conectarse directamente como motor de inferencia para **[GraviQwen 4](https://0utkast.github.io/posts/graviqwen4-agente-local.html)**. Esto abre una ruta realista para llevar la experiencia de GraviQwen 4 a **Mac Apple Silicon (`16 GB+`)** y **PCs con `6–12 GB` de VRAM** adaptando únicamente la capa de lanzamiento y entorno del sistema en la app.
+Como **Strata** expone una **API local compatible con OpenAI y Anthropic** (`strata launch` / app de escritorio), puede conectarse directamente como motor de inferencia para **[GraviQwen 4](https://videotutoriales.com/posts/graviqwen4-agente-local.html)**. Esto abre una ruta realista para llevar la experiencia de GraviQwen 4 a **Mac Apple Silicon (`16 GB+`)** y **PCs con `6–12 GB` de VRAM** adaptando únicamente la capa de lanzamiento y entorno del sistema en la app.
 
 <!-- EN -->
 The open-source engine **[Strata](https://github.com/Niko1221/Strata)** (MIT license, `v0.2.26+`) has released three compressed builds of **`Qwen4-35B-A3B`** on Hugging Face ([`strata-engine/Qwen4-35B-A3B-Strata`](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata), Apache 2.0), built with quantization-aware training (QAT) to run Qwen 4 on lower-memory Windows/Linux PCs and Apple Silicon Macs.
@@ -85,4 +85,4 @@ Instead of quantizing every weight uniformly, Strata preserves higher precision 
 - **SSD streaming on `16–64 GB` Macs:** when weights exceed unified memory capacity, Strata streams experts directly from SSD and disables the MTP drafter below `96 GB`, preserving answer quality at lower speeds.
 
 ### How It Connects with GraviQwen 4
-Because **Strata** exposes **OpenAI- and Anthropic-compatible local APIs** (`strata launch` or desktop app), it can serve directly as a local inference backend for **[GraviQwen 4](https://0utkast.github.io/posts/graviqwen4-agente-local.html)**. This opens a clean, practical route to bring GraviQwen 4 to **Apple Silicon Macs (`16 GB+`)** and **`6–12 GB` VRAM PCs** by adapting only the app's OS launcher and system utilities rather than rebuilding an inference engine from scratch.
+Because **Strata** exposes **OpenAI- and Anthropic-compatible local APIs** (`strata launch` or desktop app), it can serve directly as a local inference backend for **[GraviQwen 4](https://videotutoriales.com/posts/graviqwen4-agente-local.html)**. This opens a clean, practical route to bring GraviQwen 4 to **Apple Silicon Macs (`16 GB+`)** and **`6–12 GB` VRAM PCs** by adapting only the app's OS launcher and system utilities rather than rebuilding an inference engine from scratch.

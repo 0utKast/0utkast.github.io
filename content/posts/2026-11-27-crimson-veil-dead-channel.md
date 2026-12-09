@@ -21,8 +21,8 @@
   "links": [
     { "label_es": "Velo Carmesí (Nexus #39814)", "label_en": "Crimson Veil (#39814)", "url": "https://www.nexusmods.com/cyberpunk2077/mods/39814", "primary": true },
     { "label_es": "Canal Muerto (Nexus #39478)", "label_en": "Dead Channel (#39478)", "url": "https://www.nexusmods.com/cyberpunk2077/mods/39478" },
-    { "label_es": "Cómic Velo Carmesí", "label_en": "Crimson Veil Comic", "url": "https://0utkast.github.io/comics/#read/crimson-veil/es/1", "url_en": "https://0utkast.github.io/comics/#read/crimson-veil/en/1" },
-    { "label_es": "Cómic Canal Muerto", "label_en": "Dead Channel Comic", "url": "https://0utkast.github.io/comics/#read/dead-channel/es/1", "url_en": "https://0utkast.github.io/comics/#read/dead-channel/en/1" }
+    { "label_es": "Cómic Velo Carmesí", "label_en": "Crimson Veil Comic", "url": "https://videotutoriales.com/comics/#read/crimson-veil/es/1", "url_en": "https://videotutoriales.com/comics/#read/crimson-veil/en/1" },
+    { "label_es": "Cómic Canal Muerto", "label_en": "Dead Channel Comic", "url": "https://videotutoriales.com/comics/#read/dead-channel/es/1", "url_en": "https://videotutoriales.com/comics/#read/dead-channel/en/1" }
   ]
 }
 ---

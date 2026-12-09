@@ -21,14 +21,14 @@
   },
   "links": [
     { "label_es": "Ver Vídeo 4K en YouTube", "label_en": "Watch 4K Video on YouTube", "url": "https://www.youtube.com/watch?v=hRaq5XDRMOU", "primary": true },
-    { "label_es": "Outkast Dispatch (La Central)", "label_en": "Outkast Dispatch (Central Hub)", "url": "https://0utkast.github.io/" },
+    { "label_es": "Outkast Dispatch (La Central)", "label_en": "Outkast Dispatch (Central Hub)", "url": "https://videotutoriales.com/" },
     { "label_es": "Código abierto en GitHub", "label_en": "Open-Source Repo on GitHub", "url": "https://github.com/0utKast/0utkast.github.io" },
-    { "label_es": "Foro de Comunidad", "label_en": "Community Forum", "url": "https://0utkast.github.io/community/" }
+    { "label_es": "Foro de Comunidad", "label_en": "Community Forum", "url": "https://videotutoriales.com/community/" }
   ]
 }
 ---
 <!-- ES -->
-Ya está publicado en **YouTube en 4K UHD** el nuevo vídeo **[De PHP-Nuke a La Central con Agentes: Cómo Construimos Outkast Dispatch Sin Servidores](https://www.youtube.com/watch?v=hRaq5XDRMOU)**, un recorrido completo por la historia, los objetivos y la arquitectura técnica que dan vida a **[Outkast Dispatch (`0utkast.github.io`)](https://0utkast.github.io/)**.
+Ya está publicado en **YouTube en 4K UHD** el nuevo vídeo **[De PHP-Nuke a La Central con Agentes: Cómo Construimos Outkast Dispatch Sin Servidores](https://www.youtube.com/watch?v=hRaq5XDRMOU)**, un recorrido completo por la historia, los objetivos y la arquitectura técnica que dan vida a **[Outkast Dispatch (`videotutoriales.com`)](https://videotutoriales.com/)**.
 
 ### Qué recorremos en el vídeo (12:41 · 4K UHD)
 - **De la artesanía web al regreso del oficio:** recordamos aquellos tiempos de instalar **PHP-Nuke** y levantar bases de datos a mano en *illasaron*, *EliteFiles* y *EliteDivx*, analizamos la masificación digital que anticipó José Ortega y Gasset en *La rebelión de las masas* y explicamos por qué los agentes de código devuelven la riqueza esencial al creador: el tiempo.
@@ -48,7 +48,7 @@ Ya está publicado en **YouTube en 4K UHD** el nuevo vídeo **[De PHP-Nuke a La 
 - **`12:41`** Descubriendo nuevas orillas (Cierre)
 
 <!-- EN -->
-The new **4K UHD** walkthrough **[From PHP-Nuke to La Central with AI Agents: How We Built Outkast Dispatch Serverless](https://www.youtube.com/watch?v=hRaq5XDRMOU)** (*Spanish narration*) is now live on YouTube, walking through the origins, purpose, and engineering architecture behind **[Outkast Dispatch (`0utkast.github.io`)](https://0utkast.github.io/)**.
+The new **4K UHD** walkthrough **[From PHP-Nuke to La Central with AI Agents: How We Built Outkast Dispatch Serverless](https://www.youtube.com/watch?v=hRaq5XDRMOU)** (*Spanish narration*) is now live on YouTube, walking through the origins, purpose, and engineering architecture behind **[Outkast Dispatch (`videotutoriales.com`)](https://videotutoriales.com/)**.
 
 ### What We Cover in This Video (12:41 · 4K UHD)
 - **From early web craftsmanship to agent-assisted creation:** looking back at deploying **PHP-Nuke** and maintaining databases by hand (*illasaron*, *EliteFiles*, *EliteDivx*), revisiting Ortega y Gasset's *The Revolt of the Masses* in the context of today's algorithmic noise, and showing how coding agents restore a creator's scarcest asset—time.

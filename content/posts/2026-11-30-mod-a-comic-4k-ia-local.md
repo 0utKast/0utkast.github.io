@@ -19,7 +19,7 @@
     "tags": ["Local AI", "SDXL ControlNet", "Guide & Pipeline", "Open Source"]
   },
   "links": [
-    { "label_es": "Portal Tutorial Interactivo", "label_en": "Interactive Tutorial Site", "url": "https://0utkast.github.io/antigravity-ai-comics-from-mods/", "primary": true },
+    { "label_es": "Portal Tutorial Interactivo", "label_en": "Interactive Tutorial Site", "url": "https://videotutoriales.com/antigravity-ai-comics-from-mods/", "primary": true },
     { "label_es": "Código en GitHub", "label_en": "GitHub Repo", "url": "https://github.com/0utKast/antigravity-ai-comics-from-mods" }
   ]
 }
@@ -28,10 +28,10 @@
 El repositorio **`antigravity-ai-comics-from-mods`** documenta paso a paso todo el flujo técnico que utilizamos para convertir escenas de nuestros mods en novelas gráficas completas a todo color en **100 % ejecución local** sin cuotas por viñeta.
 
 - **Estilizado Nivel B sin perder composición:** Extracción automática de *frames* clave, estilizado con `SDXL + ControlNet Canny` respetando rostros y encuadres, bocadillos vectoriales y maquetado HTML multipatrón en **Playwright** exportado a **PDF** y **CBZ**.
-- Incluye portal web didáctico en [`0utkast.github.io/antigravity-ai-comics-from-mods/`](https://0utkast.github.io/antigravity-ai-comics-from-mods/), visualizador paso a paso y guía descargable en PDF.
+- Incluye portal web didáctico en [`videotutoriales.com/antigravity-ai-comics-from-mods/`](https://videotutoriales.com/antigravity-ai-comics-from-mods/), visualizador paso a paso y guía descargable en PDF.
 
 <!-- EN -->
 The **`antigravity-ai-comics-from-mods`** repository documents our end-to-end local production pipeline for turning real in-game mod scenes into full-color bilingual graphic novels at **zero per-panel cloud cost**.
 
 - **Consistent Level-B Ink & Cel Pipeline:** Timestamped frame extraction, `SDXL + ControlNet Canny` stylization, crisp vector speech balloons, responsive multi-layout HTML rendering via **Playwright**, and automated **`PDF` / `CBZ`** export.
-- Includes the interactive web portal at [`0utkast.github.io/antigravity-ai-comics-from-mods/`](https://0utkast.github.io/antigravity-ai-comics-from-mods/), code spotlight viewer, and downloadable PDF tutorial.
+- Includes the interactive web portal at [`videotutoriales.com/antigravity-ai-comics-from-mods/`](https://videotutoriales.com/antigravity-ai-comics-from-mods/), code spotlight viewer, and downloadable PDF tutorial.
