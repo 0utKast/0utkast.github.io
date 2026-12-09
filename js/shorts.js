@@ -203,9 +203,9 @@
                 </button>
                 <div class="card-links">
                   <a href="${esc(ytUrl)}" target="_blank" rel="noopener noreferrer">${esc(t("openYoutube"))} ↗</a>
-                  <a href="${esc(comicUrl)}">${esc(t("readComic"))} →</a>
-                  <a href="${esc(shortItem.links.post)}">${esc(t("readDispatch"))} →</a>
-                  <a href="${esc(shortItem.links.nexus)}" target="_blank" rel="noopener noreferrer">${esc(t("nexusMod"))} ↗</a>
+                  ${comicUrl ? `<a href="${esc(comicUrl)}">${esc(t("readComic"))} →</a>` : ""}
+                  ${shortItem.links.post ? `<a href="${esc(shortItem.links.post)}">${esc(t("readDispatch"))} →</a>` : ""}
+                  ${shortItem.links.nexus ? `<a href="${esc(shortItem.links.nexus)}" target="_blank" rel="noopener noreferrer">${esc(t("nexusMod"))} ↗</a>` : ""}
                 </div>
               </div>
             </div>

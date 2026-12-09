@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-08T19:15:58Z",
+  "updatedAt": "2026-12-09T03:11:09Z",
   "count": 29,
   "repos": [
+    {
+      "name": "comics",
+      "url": "https://github.com/0utKast/comics",
+      "homepage": "",
+      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "bilingual",
+        "comic-reader",
+        "comics",
+        "cyberpunk2077",
+        "github-pages",
+        "graphic-novel",
+        "open-permissions"
+      ]
+    },
     {
       "name": "fallout4-lucy-ai-companion",
       "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
@@ -60,24 +78,6 @@
       "stars": 0,
       "pushedAt": "2026-12-07",
       "topics": []
-    },
-    {
-      "name": "comics",
-      "url": "https://github.com/0utKast/comics",
-      "homepage": "",
-      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-06",
-      "topics": [
-        "bilingual",
-        "comic-reader",
-        "comics",
-        "cyberpunk2077",
-        "github-pages",
-        "graphic-novel",
-        "open-permissions"
-      ]
     },
     {
       "name": "graviqwen4-local",

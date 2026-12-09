@@ -1,7 +1,78 @@
 {
-  "updatedAt": "2026-12-08T19:15:58Z",
-  "count": 9,
+  "updatedAt": "2026-12-09T03:11:09Z",
+  "count": 10,
   "posts": [
+    {
+      "slug": "el-secreto-de-vasco-corto-y-comic",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T04:00:00Z",
+      "category": "cortos",
+      "featured": true,
+      "image": "assets/img/vascos-secret.webp",
+      "youtube_es": "xG0sz-8B3Vg",
+      "youtube_en": "ILAREshz_t0",
+      "youtube_trailer": "xjc0WCQw45U",
+      "es": {
+        "title": "Estreno de «El Secreto de Vasco»: Corto Animado 4K (12:01) y Cómic de 36 Páginas en ES & EN",
+        "summary": "Publicados en La Central el cortometraje animado completo 4K UHD en español e inglés (Actos I–IV narrados por Vasco), el tráiler oficial del mod para Starfield y la novela gráfica bilingüe de 36 páginas en 0utKast Comics con descarga PDF y CBZ.",
+        "tags": [
+          "Starfield",
+          "Corto 4K",
+          "Cómic 36 pág.",
+          "Bilingüe ES/EN",
+          "Vasco"
+        ]
+      },
+      "en": {
+        "title": "Premiere: «Vasco's Secret» — Full 12-Minute 4K Animated Film & 36-Page Bilingual Graphic Novel",
+        "summary": "Now live across La Central: the complete 4K UHD animated short film in English and Spanish (Acts I–IV narrated by Vasco), the official 4K Starfield mod trailer, and the 36-page companion graphic novel on 0utKast Comics with free PDF & CBZ downloads.",
+        "tags": [
+          "Starfield",
+          "4K Short Film",
+          "36p Graphic Novel",
+          "Bilingual EN/ES",
+          "Vasco"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Corto en Sala 4K",
+          "label_en": "Watch in 4K Cinema",
+          "url": "https://0utkast.github.io/shorts/#watch/vascos-secret/es",
+          "url_en": "https://0utkast.github.io/shorts/#watch/vascos-secret/en",
+          "primary": true
+        },
+        {
+          "label_es": "Leer Cómic Online (36 p.)",
+          "label_en": "Read Comic Online (36p)",
+          "url": "https://0utkast.github.io/comics/#read/vascos-secret/es/1",
+          "url_en": "https://0utkast.github.io/comics/#read/vascos-secret/en/1"
+        },
+        {
+          "label_es": "Descargar PDF / CBZ",
+          "label_en": "PDF & CBZ Downloads",
+          "url": "https://github.com/0utKast/comics/releases/tag/comics-v1.1.0"
+        },
+        {
+          "label_es": "Corto 4K YouTube (ES)",
+          "label_en": "4K Film YouTube (EN)",
+          "url": "https://youtu.be/xG0sz-8B3Vg",
+          "url_en": "https://youtu.be/ILAREshz_t0"
+        },
+        {
+          "label_es": "Tráiler Oficial 4K",
+          "label_en": "Official 4K Trailer",
+          "url": "https://youtu.be/xjc0WCQw45U"
+        }
+      ],
+      "url": "posts/el-secreto-de-vasco-corto-y-comic.html",
+      "body_es_html": "<p>Ya puedes disfrutar al completo tanto del <strong>cortometraje animado en 4K UHD (<code>12:01</code>)</strong> como de la <strong>novela gráfica bilingüe de 36 páginas</strong> de <strong>El Secreto de Vasco</strong>, el nuevo proyecto narrativo y de ingeniería de puestos para el juego base de <strong>Starfield</strong> (cero dependencias de pago y 100 % <em>Open Permissions</em>).</p>\n<h3>Qué incluye este estreno transmedia</h3>\n<ul>\n<li><strong>Cortometraje Animado Completo en 4K UHD (<code>Actos I–IV</code>, <code>12:01</code>):</strong> Narrado en primera persona por la voz oficial de Vasco (<code>ElevenLabs eleven_v4</code>) combinando animación cel-shading estilo años 90 (<em>Planetes</em> × <em>NASA-punk</em>) con escenas reales de gameplay 4K: <a href=\"https://youtu.be/xG0sz-8B3Vg\" target=\"_blank\" rel=\"noopener noreferrer\">Ver en Español</a> · <a href=\"https://youtu.be/ILAREshz_t0\" target=\"_blank\" rel=\"noopener noreferrer\">Ver en Inglés</a> · <a href=\"https://0utkast.github.io/shorts/#watch/vascos-secret/es\">Sala de Cine 4K</a>.</li>\n<li><strong>Tráiler Oficial 4K del Mod:</strong> Resumen de <code>2:30</code> en inglés con todas las mecánicas jugables del mod (<a href=\"https://youtu.be/xjc0WCQw45U\" target=\"_blank\" rel=\"noopener noreferrer\">Ver Tráiler en YouTube</a>).</li>\n<li><strong>Novela Gráfica Bilingüe de 36 Páginas (<code>ES / EN</code>):</strong> Sigue la historia completa desde La Logia en Nueva Atlántida hasta Jemison, Kurtz, Zamka, Gagarin y la defensa nocturna frente a la Flota Carmesí en Andraphon directamente en <a href=\"https://0utkast.github.io/comics/#read/vascos-secret/es/1\">0utKast Comics</a> o descarga las ediciones en alta resolución (<code>PDF</code> y <code>CBZ</code>) desde <a href=\"https://github.com/0utKast/comics/releases/tag/comics-v1.1.0\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Releases (<code>comics-v1.1.0</code>)</a>.</li>\n<li><strong>Próximo paso — Mod jugable:</strong> El paquete completo para Starfield con <code>260</code> líneas dobladas y <em>lip-sync</em> 30 FPS ES/EN llegará próximamente a Nexus Mods y GitHub.</li>\n</ul>",
+      "body_en_html": "<p>Both the <strong>full 12-minute 4K UHD animated short film</strong> and the <strong>36-page bilingual companion graphic novel</strong> for <strong>Vasco&#x27;s Secret</strong>—our upcoming Base-Game <strong>Starfield</strong> story and outpost engineering expansion (100% Free &amp; Open Permissions, zero SFSE)—are now live across La Central.</p>\n<h3>Included in This Transmedia Premiere</h3>\n<ul>\n<li><strong>Complete 4K UHD Animated Short Film (<code>Acts I–IV</code>, <code>12:01</code>):</strong> Narrated in first person by Vasco (<code>ElevenLabs eleven_v4</code>), blending theatrical 1990s hard-sci-fi cel animation (<em>Planetes</em> × <em>NASA-punk</em> aesthetic) with real 4K Starfield gameplay: <a href=\"https://youtu.be/ILAREshz_t0\" target=\"_blank\" rel=\"noopener noreferrer\">Watch in English</a> · <a href=\"https://youtu.be/xG0sz-8B3Vg\" target=\"_blank\" rel=\"noopener noreferrer\">Watch in Spanish</a> · <a href=\"https://0utkast.github.io/shorts/#watch/vascos-secret/en\">4K Cinema Room</a>.</li>\n<li><strong>Official 4K Mod Trailer:</strong> Fast-paced <code>2:30</code> showcase of the playable campaign and automated outpost mechanics (<a href=\"https://youtu.be/xjc0WCQw45U\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Trailer on YouTube</a>).</li>\n<li><strong>36-Page Bilingual Graphic Novel (<code>EN / ES</code>):</strong> Read the full chronicle from The Lodge across Jemison, Kurtz, Zamka, Gagarin, and the nocturnal Crimson Fleet siege on Andraphon online at <a href=\"https://0utkast.github.io/comics/#read/vascos-secret/en/1\">0utKast Comics</a>, or grab the high-resolution <code>PDF</code> and <code>CBZ</code> editions from <a href=\"https://github.com/0utKast/comics/releases/tag/comics-v1.1.0\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Releases (<code>comics-v1.1.0</code>)</a>.</li>\n<li><strong>Playable Mod Coming Next:</strong> The full Base-Game Starfield mod featuring <code>260</code> studio-voiced EN &amp; ES lines with 30 FPS lip-sync will follow shortly on Nexus Mods and GitHub.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "Cortos 4K",
+        "en": "4K Shorts"
+      }
+    },
     {
       "slug": "la-central-outkast-dispatch-video",
       "date": "2026-12-08",

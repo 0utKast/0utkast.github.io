@@ -3,10 +3,56 @@
   "portalUrl": "https://0utkast.github.io/shorts/",
   "shorts": [
     {
+      "slug": "vascos-secret",
+      "issueNumber": "03",
+      "date": "2026-12-09",
+      "featured": true,
+      "universe": "Starfield",
+      "resolution": "4K UHD",
+      "image": "assets/img/vascos-secret.webp",
+      "trailer": {
+        "youtubeId": "xjc0WCQw45U",
+        "duration": "2:30"
+      },
+      "links": {
+        "post": "../posts/el-secreto-de-vasco-corto-y-comic.html",
+        "comicEs": "https://0utkast.github.io/comics/#read/vascos-secret/es/1",
+        "comicEn": "https://0utkast.github.io/comics/#read/vascos-secret/en/1",
+        "nexus": null,
+        "github": null
+      },
+      "es": {
+        "youtubeId": "xG0sz-8B3Vg",
+        "duration": "12:01",
+        "title": "El Secreto de Vasco",
+        "subtitle": "Cortometraje Animado Completo · Actos I–IV",
+        "synopsis": "Meses antes de desaparecer rumbo a Vectera, Barrett y Walter Stroud ocultaron el Protocolo Pionero en la memoria de Vasco. Desde La Logia en Nueva Atlántida hasta Jemison, Kurtz, Zamka, la corbeta Galileo III y el asedio nocturno de la Flota Carmesí en Andraphon.",
+        "tags": [
+          "Audio Español",
+          "4K UHD",
+          "12:01",
+          "Starfield"
+        ]
+      },
+      "en": {
+        "youtubeId": "ILAREshz_t0",
+        "duration": "12:01",
+        "title": "Vasco's Secret",
+        "subtitle": "Full Animated Short Film · Acts I–IV",
+        "synopsis": "Months before vanishing toward Vectera, Barrett and Walter Stroud sealed the Pioneer Protocol inside Vasco's core. Follow Constellation's new Captain from The Lodge across Jemison, Kurtz, Zamka, the hidden Galileo III corvette, and the Crimson Fleet night raid on Andraphon.",
+        "tags": [
+          "English Audio",
+          "4K UHD",
+          "12:01",
+          "Starfield"
+        ]
+      }
+    },
+    {
       "slug": "netrunners-creed",
       "issueNumber": "02",
       "date": "2026-12-05",
-      "featured": true,
+      "featured": false,
       "universe": "Cyberpunk 2077",
       "resolution": "4K UHD",
       "image": "assets/img/netrunners-creed.webp",
@@ -95,5 +141,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T19:15:58Z"
+  "updatedAt": "2026-12-09T03:11:09Z"
 }
