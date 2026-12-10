@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:11:26Z",
+  "updatedAt": "2026-12-10T23:43:09Z",
   "count": 29,
   "repos": [
     {
@@ -9,8 +9,27 @@
       "description": "Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge",
       "language": "Python",
       "stars": 0,
-      "pushedAt": "2026-12-09",
+      "pushedAt": "2026-12-10",
       "topics": []
+    },
+    {
+      "name": "starfield-vascos-secret",
+      "url": "https://github.com/0utKast/starfield-vascos-secret",
+      "homepage": "",
+      "description": "Vasco's Secret / El Secreto de Vasco (v1.0.0) - 3-Act Starfield Base-Game Campaign & Outpost Engineering Academy Mod (260 EN/ES Voices, Galileo III Corvette, Zero SFSE, 36p Graphic Novel & 4K Animated Short)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-10",
+      "topics": [
+        "graphic-novel",
+        "open-permissions",
+        "outpost",
+        "papyrus",
+        "spriggit",
+        "starfield",
+        "starfield-mod",
+        "vasco"
+      ]
     },
     {
       "name": "fallout4-piper-ai-companion",
@@ -19,8 +38,48 @@
       "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
       "language": "Python",
       "stars": 0,
-      "pushedAt": "2026-12-09",
+      "pushedAt": "2026-12-10",
       "topics": []
+    },
+    {
+      "name": "cyberpunk2077-netrunners-creed",
+      "url": "https://github.com/0utKast/cyberpunk2077-netrunners-creed",
+      "homepage": "",
+      "description": "The Netrunner's Creed / El Credo de un Netrunner (v1.0.0) - 7-Episode Bilingual Campaign (526 EN/ES Voices, 30 FPS Lip-Sync), Camera Takeovers, 4 Endings, 4K Cyberspace, Codex-0 Tier 5++ Decks, 45-Page Graphic Novel & 4K Animated Short Film for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-10",
+      "topics": [
+        "archivexl",
+        "audioware",
+        "cyber-engine-tweaks",
+        "cyberpunk-2077-mod",
+        "cyberpunk2077",
+        "graphic-novel",
+        "netrunner",
+        "open-permissions",
+        "redscript",
+        "tweakxl"
+      ]
+    },
+    {
+      "name": "fallout4-lucy-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
+      "homepage": "",
+      "description": "Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-09",
+      "topics": [
+        "ai-companion",
+        "fallout-4-mod",
+        "fallout4",
+        "generative-ai",
+        "kokoro-tts",
+        "local-ai",
+        "ollama",
+        "rag"
+      ]
     },
     {
       "name": "comics",
@@ -38,25 +97,6 @@
         "github-pages",
         "graphic-novel",
         "open-permissions"
-      ]
-    },
-    {
-      "name": "starfield-vascos-secret",
-      "url": "https://github.com/0utKast/starfield-vascos-secret",
-      "homepage": "",
-      "description": "Vasco's Secret / El Secreto de Vasco (v1.0.0) - 3-Act Starfield Base-Game Campaign & Outpost Engineering Academy Mod (260 EN/ES Voices, Galileo III Corvette, Zero SFSE, 36p Graphic Novel & 4K Animated Short)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-09",
-      "topics": [
-        "graphic-novel",
-        "open-permissions",
-        "outpost",
-        "papyrus",
-        "spriggit",
-        "starfield",
-        "starfield-mod",
-        "vasco"
       ]
     },
     {
@@ -151,46 +191,6 @@
         "python",
         "rpg",
         "worldspace"
-      ]
-    },
-    {
-      "name": "fallout4-lucy-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
-      "homepage": "",
-      "description": "Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-09",
-      "topics": [
-        "ai-companion",
-        "fallout-4-mod",
-        "fallout4",
-        "generative-ai",
-        "kokoro-tts",
-        "local-ai",
-        "ollama",
-        "rag"
-      ]
-    },
-    {
-      "name": "cyberpunk2077-netrunners-creed",
-      "url": "https://github.com/0utKast/cyberpunk2077-netrunners-creed",
-      "homepage": "",
-      "description": "The Netrunner's Creed / El Credo de un Netrunner (v1.0.0) - 7-Episode Bilingual Campaign (526 EN/ES Voices, 30 FPS Lip-Sync), Camera Takeovers, 4 Endings, 4K Cyberspace, Codex-0 Tier 5++ Decks, 45-Page Graphic Novel & 4K Animated Short Film for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-05",
-      "topics": [
-        "archivexl",
-        "audioware",
-        "cyber-engine-tweaks",
-        "cyberpunk-2077-mod",
-        "cyberpunk2077",
-        "graphic-novel",
-        "netrunner",
-        "open-permissions",
-        "redscript",
-        "tweakxl"
       ]
     },
     {
