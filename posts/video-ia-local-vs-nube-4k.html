@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Del Mod al Cómic y al Vídeo 4K con IA: 3 Pasos de Consistencia, Tiempos Reales y Local vs. Nube — 0utKast Dispatch</title>
+  <meta name="description" content="Análisis completo en 4K UHD: cómo logramos cortos largos coherentes con nuestro flujo en triple paso (Mod legal → Cómic Nivel B → Vídeo 4K) y comparativa ciega de 30 s entre Google Flow y motores locales (MiniMax H3, Wan 2.2 HQ y HunyuanVideo 1.5) en una RTX 5070 Ti." />
+  <meta property="og:title" content="Del Mod al Cómic y al Vídeo 4K con IA: 3 Pasos de Consistencia, Tiempos Reales y Local vs. Nube" />
+  <meta property="og:description" content="Análisis completo en 4K UHD: cómo logramos cortos largos coherentes con nuestro flujo en triple paso (Mod legal → Cómic Nivel B → Vídeo 4K) y comparativa ciega de 30 s entre Google Flow y motores locales (MiniMax H3, Wan 2.2 HQ y HunyuanVideo 1.5) en una RTX 5070 Ti." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/video-ia-local-vs-nube-4k.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=877c07e0" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-11" data-es="11/12/2026" data-en="Dec 11, 2026">11/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Del Mod al Cómic y al Vídeo 4K con IA: 3 Pasos de Consistencia, Tiempos Reales y Local vs. Nube</h1>
+      <h1 class="article-headline lang-en" hidden>From Mod to Comic to 4K AI Video: 3-Step Consistency, Real Render Times &amp; Local vs. Cloud</h1>
+
+      <p class="article-deck lang-es">Análisis completo en 4K UHD: cómo logramos cortos largos coherentes con nuestro flujo en triple paso (Mod legal → Cómic Nivel B → Vídeo 4K) y comparativa ciega de 30 s entre Google Flow y motores locales (MiniMax H3, Wan 2.2 HQ y HunyuanVideo 1.5) en una RTX 5070 Ti.</p>
+      <p class="article-deck lang-en" hidden>Full 4K UHD benchmark and architectural breakdown: solving long-form character and world consistency via our 3-step pipeline (Legal Game Mod → Level-B Comic → 4K Video) and running an honest 30-second blind comparison between Google Flow and local engines (MiniMax H3, Wan 2.2 HQ, HunyuanVideo 1.5) on an RTX 5070 Ti.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/video-ia-local-vs-nube-4k.webp" alt="Del Mod al Cómic y al Vídeo 4K con IA: 3 Pasos de Consistencia, Tiempos Reales y Local vs. Nube" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/hbNVHjQBq0M" target="_blank" rel="noopener noreferrer">Ver Vídeo 4K en YouTube ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/">Outkast Dispatch (La Central) ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/posts/mod-a-comic-4k-ia-local.html">Curso: De Mod a Cómic 4K (Nivel B) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/hbNVHjQBq0M" target="_blank" rel="noopener noreferrer">Watch 4K Video on YouTube ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/">Outkast Dispatch (Central Hub) ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/posts/mod-a-comic-4k-ia-local.html">Course: Mod to 4K Comic (Level B) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya puedes seguir en <strong><a href="https://youtu.be/hbNVHjQBq0M" target="_blank" rel="noopener noreferrer">YouTube en 4K UHD</a></strong> nuestro nuevo análisis técnico y comparativa sin trampa sobre el estado real de la generación de vídeo con inteligencia artificial en local frente a la nube comercial, centralizado junto al resto de herramientas, cómics y cursos en <strong><a href="https://videotutoriales.com/">Outkast Dispatch (<code>videotutoriales.com</code>)</a></strong>.</p>
+<p>Durante años hemos visto clips sueltos de 3 a 5 segundos generados por IA, pero prácticamente nadie consigue producir cortos de <strong>20 o 30 minutos</strong> manteniendo intactos a los mismos protagonistas, prendas, vehículos y escenarios urbanos. En este lanzamiento explicamos cómo rompimos esa barrera con un <strong>flujo de triple paso</strong> validado en producción real —y medimos cronómetro en mano hasta dónde llega hoy un estudio local doméstico.</p>
+<h3>Qué encontrarás en este vídeo y análisis empírico</h3>
+<ul>
+<li><strong>Triple paso para coherencia narrativa:</strong> (1) creación de mods y captura en bruto dentro del videojuego, (2) conversión en novelas gráficas <strong>Nivel B</strong> en local (<code>SDXL</code> + <code>ControlNet Canny</code> + <code>LoRA</code>) fijando una biblia visual inmutable, y (3) animación directa de las viñetas hacia vídeo <strong><code>4K UHD</code> (<code>3840×2160</code>)</strong>.</li>
+<li><strong>Marco legal limpio y escenarios gratuitos:</strong> trabajar sobre juegos con políticas permisivas hacia el <em>modding</em> y la grabación comunitaria —siempre <strong>sin fines comerciales</strong> y con atribución transparente— es totalmente legal y aporta platós 3D con iluminación nocturna, lluvia y arquitectura AAA listos para rodar.</li>
+<li><strong>Estudio local medido sin maquillaje (<code>ComfyUI 0.47.0</code> + <code>RTX 5070 Ti</code> <code>16 GB</code> + <code>32 GB RAM</code>):</strong> probamos <strong><code>133,4 GB</code></strong> de modelos cuantizados (<code>FP8</code>, <code>int8_convrot</code>, <code>nvfp4</code>), desmontando con fotogramas reales la <strong>trampa de las LoRAs de 4 pasos</strong> (<code>CFG 1.0</code> anula el prompt negativo, deforma manos en inglés y desliza personajes hacia atrás en <code>FLF2V</code>).</li>
+<li>*<em>Experimento ciego de <code>29,75 s</code> en <code>6</code> planos de </em>Proyecto Ícaro<em>:<strong> enfrentamos sobre exactamente las mismas láminas <code>16:9</code> y voces reales a </strong>Google Flow<strong>, </strong>MiniMax H3<strong> (<code>10,3 min</code>/clip <code>24 fps</code> + audio estéreo nativo), </strong>Wan 2.2 S2V HQ</em><em> (<code>~21 min</code>/clip con el mejor </em>lip-sync<em> ES/EN), <strong>Wan 2.2 I2V HQ</strong> (<code>41 min</code>/clip) y <strong>HunyuanVideo 1.5 (<code>1080p SR</code>)</strong>, documentando su colapso de </em>swap* en <code>32 GB RAM</code> (<code>1 h 05 min → 3 h 45 min → &gt; 5 h 30 min</code> con GPU al <code>100 %</code> pero fría a <code>44,6 °C</code> esperando al disco).</li>
+<li><strong>Receta ganadora hoy (<code>Híbrido Local Óptimo</code> + nube quirúrgica):</strong> ejecutar colas nocturnas automatizadas por API (<code>POST /free</code> entre motores + escalado <code>spandrel</code> por teselas <code>512 px</code> a <code>4K NVENC</code>) para producir <strong><code>60–75 %</code></strong> del metraje a cero créditos (<code>~7 horas</code> de noche = <code>2 minutos</code> terminados) y reservar <strong>Google Flow</strong> exclusivamente para el <strong><code>25–40 %</code></strong> de planos héroe 3D más complejos.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/hbNVHjQBq0M" title="Del Mod al Cómic y al Vídeo 4K con IA: 3 Pasos de Consistencia, Tiempos Reales y Local vs. Nube" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now available on <strong><a href="https://youtu.be/hbNVHjQBq0M" target="_blank" rel="noopener noreferrer">YouTube in 4K UHD</a></strong> is our new unvarnished technical breakdown and side-by-side benchmark on the real state of local AI video generation versus cloud tools, centralized alongside our comics, mods, and courses at <strong><a href="https://videotutoriales.com/">Outkast Dispatch (<code>videotutoriales.com</code>)</a></strong>.</p>
+<p>For years, text-to-video demos have delivered flashy 3–5 second clips while failing completely at <strong>20- to 30-minute narratives</strong> with consistent characters, outfits, vehicles, and architecture. In this release we show how our production-verified <strong>3-step pipeline</strong> breaks that barrier — and put a domestic local workstation through a timed, transparent stress test.</p>
+<h3>Key Highlights Covered in This 4K Release</h3>
+<ul>
+<li><strong>The 3-Step Consistency Pipeline:</strong> (1) build custom game mods and capture master scenes inside the engine, (2) ink those clean frames into <strong>Level-B local graphic novels</strong> (<code>SDXL</code> + <code>ControlNet Canny</code> + <code>LoRA</code>) as a locked visual bible, and (3) animate those inked comic panels into <strong><code>4K UHD</code> (<code>3840×2160</code>)</strong> video.</li>
+<li><strong>Permissive Modding Legality &amp; Free 3D Sets:</strong> choosing games with open, permissive modding and fan-recording policies — strictly <strong>non-commercial</strong> with clear attribution — is completely legal and unlocks monumental rain-slicked cityscapes, lighting, and vehicles at zero studio cost.</li>
+<li><strong>Real Hardware Setup (<code>ComfyUI 0.47.0</code> + <code>RTX 5070 Ti 16 GB</code> + <code>32 GB RAM</code>):</strong> benchmarked across <strong><code>133.4 GB</code></strong> of quantized weights (<code>FP8</code>, <code>int8_convrot</code>, <code>nvfp4</code>), showing with uncropped frames why <strong>4-step fast LoRAs</strong> (<code>CFG 1.0</code>) disable negative prompts and break hands and <code>FLF2V</code> physics.</li>
+<li>*<em>Blind <code>29.75s</code> 6-Shot Benchmark (</em>Project Icarus<em>):<strong> side-by-side evaluation from identical <code>16:9</code> plates and real voice tracks comparing </strong>Google Flow<strong>, </strong>MiniMax H3<strong> (<code>10.3 min</code>/clip at <code>24 fps</code> + native stereo audio), </strong>Wan 2.2 S2V HQ<strong> (<code>~21 min</code>/clip, best ES/EN lip-sync), </strong>Wan 2.2 I2V HQ<strong> (<code>41 min</code>/clip), and </strong>HunyuanVideo 1.5 (<code>1080p SR</code>)</em>*, including the <code>32 GB RAM</code> swap collapse (<code>1h 05m → 3h 45m → &gt; 5h 30m</code> with GPU at <code>100%</code> stalled at <code>44.6 °C</code> waiting on disk paging).</li>
+<li><strong>The Practical Winning Recipe Today (<code>Optimal Local Hybrid</code>):</strong> automated overnight API queues (<code>POST /free</code> cleanup + <code>512px</code> tiled <code>spandrel</code> 4K GPU upscaling + <code>FFmpeg NVENC</code>) handling <strong><code>60–75%</code></strong> of shots at zero cloud credit cost (<code>~7 hours</code> overnight = <code>2 minutes</code> of finished film), reserving <strong>Google Flow</strong> purely for the hardest <strong><code>25–40%</code></strong> 3D hero camera shots.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="coleccion-libros-paris-amazon.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Nueva Sección Libros: Colección Ilustrada «Guía de París Escrita por Alguien Que Nunca Ha Estado en París» (Vols. 1–6 · ES / FR / EN)</strong><strong class="lang-en" hidden>New Books Section: Illustrated Series &quot;Paris Guide Written by Someone Who Has Never Been to Paris&quot; (Vols. 1–6 · ES / FR / EN)</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:video-ia-local-vs-nube-4k" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+</body>
+</html>

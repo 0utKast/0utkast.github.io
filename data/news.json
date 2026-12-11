@@ -1,7 +1,69 @@
 {
-  "updatedAt": "2026-12-10T23:43:09Z",
-  "count": 13,
+  "updatedAt": "2026-12-11T17:24:03Z",
+  "count": 14,
   "posts": [
+    {
+      "slug": "video-ia-local-vs-nube-4k",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T17:25:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/video-ia-local-vs-nube-4k.webp",
+      "youtube_es": "hbNVHjQBq0M",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Del Mod al Cómic y al Vídeo 4K con IA: 3 Pasos de Consistencia, Tiempos Reales y Local vs. Nube",
+        "summary": "Análisis completo en 4K UHD: cómo logramos cortos largos coherentes con nuestro flujo en triple paso (Mod legal → Cómic Nivel B → Vídeo 4K) y comparativa ciega de 30 s entre Google Flow y motores locales (MiniMax H3, Wan 2.2 HQ y HunyuanVideo 1.5) en una RTX 5070 Ti.",
+        "tags": [
+          "Vídeo IA Local",
+          "ComfyUI",
+          "RTX 5070 Ti",
+          "MiniMax H3",
+          "Wan 2.2",
+          "Google Flow",
+          "4K UHD"
+        ]
+      },
+      "en": {
+        "title": "From Mod to Comic to 4K AI Video: 3-Step Consistency, Real Render Times & Local vs. Cloud",
+        "summary": "Full 4K UHD benchmark and architectural breakdown: solving long-form character and world consistency via our 3-step pipeline (Legal Game Mod → Level-B Comic → 4K Video) and running an honest 30-second blind comparison between Google Flow and local engines (MiniMax H3, Wan 2.2 HQ, HunyuanVideo 1.5) on an RTX 5070 Ti.",
+        "tags": [
+          "Local AI Video",
+          "ComfyUI",
+          "RTX 5070 Ti",
+          "MiniMax H3",
+          "Wan 2.2",
+          "Google Flow",
+          "4K UHD"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Vídeo 4K en YouTube",
+          "label_en": "Watch 4K Video on YouTube",
+          "url": "https://youtu.be/hbNVHjQBq0M",
+          "primary": true
+        },
+        {
+          "label_es": "Outkast Dispatch (La Central)",
+          "label_en": "Outkast Dispatch (Central Hub)",
+          "url": "https://videotutoriales.com/"
+        },
+        {
+          "label_es": "Curso: De Mod a Cómic 4K (Nivel B)",
+          "label_en": "Course: Mod to 4K Comic (Level B)",
+          "url": "https://videotutoriales.com/posts/mod-a-comic-4k-ia-local.html"
+        }
+      ],
+      "url": "posts/video-ia-local-vs-nube-4k.html",
+      "body_es_html": "<p>Ya puedes seguir en <strong><a href=\"https://youtu.be/hbNVHjQBq0M\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K UHD</a></strong> nuestro nuevo análisis técnico y comparativa sin trampa sobre el estado real de la generación de vídeo con inteligencia artificial en local frente a la nube comercial, centralizado junto al resto de herramientas, cómics y cursos en <strong><a href=\"https://videotutoriales.com/\">Outkast Dispatch (<code>videotutoriales.com</code>)</a></strong>.</p>\n<p>Durante años hemos visto clips sueltos de 3 a 5 segundos generados por IA, pero prácticamente nadie consigue producir cortos de <strong>20 o 30 minutos</strong> manteniendo intactos a los mismos protagonistas, prendas, vehículos y escenarios urbanos. En este lanzamiento explicamos cómo rompimos esa barrera con un <strong>flujo de triple paso</strong> validado en producción real —y medimos cronómetro en mano hasta dónde llega hoy un estudio local doméstico.</p>\n<h3>Qué encontrarás en este vídeo y análisis empírico</h3>\n<ul>\n<li><strong>Triple paso para coherencia narrativa:</strong> (1) creación de mods y captura en bruto dentro del videojuego, (2) conversión en novelas gráficas <strong>Nivel B</strong> en local (<code>SDXL</code> + <code>ControlNet Canny</code> + <code>LoRA</code>) fijando una biblia visual inmutable, y (3) animación directa de las viñetas hacia vídeo <strong><code>4K UHD</code> (<code>3840×2160</code>)</strong>.</li>\n<li><strong>Marco legal limpio y escenarios gratuitos:</strong> trabajar sobre juegos con políticas permisivas hacia el <em>modding</em> y la grabación comunitaria —siempre <strong>sin fines comerciales</strong> y con atribución transparente— es totalmente legal y aporta platós 3D con iluminación nocturna, lluvia y arquitectura AAA listos para rodar.</li>\n<li><strong>Estudio local medido sin maquillaje (<code>ComfyUI 0.47.0</code> + <code>RTX 5070 Ti</code> <code>16 GB</code> + <code>32 GB RAM</code>):</strong> probamos <strong><code>133,4 GB</code></strong> de modelos cuantizados (<code>FP8</code>, <code>int8_convrot</code>, <code>nvfp4</code>), desmontando con fotogramas reales la <strong>trampa de las LoRAs de 4 pasos</strong> (<code>CFG 1.0</code> anula el prompt negativo, deforma manos en inglés y desliza personajes hacia atrás en <code>FLF2V</code>).</li>\n<li>*<em>Experimento ciego de <code>29,75 s</code> en <code>6</code> planos de </em>Proyecto Ícaro<em>:<strong> enfrentamos sobre exactamente las mismas láminas <code>16:9</code> y voces reales a </strong>Google Flow<strong>, </strong>MiniMax H3<strong> (<code>10,3 min</code>/clip <code>24 fps</code> + audio estéreo nativo), </strong>Wan 2.2 S2V HQ</em><em> (<code>~21 min</code>/clip con el mejor </em>lip-sync<em> ES/EN), <strong>Wan 2.2 I2V HQ</strong> (<code>41 min</code>/clip) y <strong>HunyuanVideo 1.5 (<code>1080p SR</code>)</strong>, documentando su colapso de </em>swap* en <code>32 GB RAM</code> (<code>1 h 05 min → 3 h 45 min → &gt; 5 h 30 min</code> con GPU al <code>100 %</code> pero fría a <code>44,6 °C</code> esperando al disco).</li>\n<li><strong>Receta ganadora hoy (<code>Híbrido Local Óptimo</code> + nube quirúrgica):</strong> ejecutar colas nocturnas automatizadas por API (<code>POST /free</code> entre motores + escalado <code>spandrel</code> por teselas <code>512 px</code> a <code>4K NVENC</code>) para producir <strong><code>60–75 %</code></strong> del metraje a cero créditos (<code>~7 horas</code> de noche = <code>2 minutos</code> terminados) y reservar <strong>Google Flow</strong> exclusivamente para el <strong><code>25–40 %</code></strong> de planos héroe 3D más complejos.</li>\n</ul>",
+      "body_en_html": "<p>Now available on <strong><a href=\"https://youtu.be/hbNVHjQBq0M\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K UHD</a></strong> is our new unvarnished technical breakdown and side-by-side benchmark on the real state of local AI video generation versus cloud tools, centralized alongside our comics, mods, and courses at <strong><a href=\"https://videotutoriales.com/\">Outkast Dispatch (<code>videotutoriales.com</code>)</a></strong>.</p>\n<p>For years, text-to-video demos have delivered flashy 3–5 second clips while failing completely at <strong>20- to 30-minute narratives</strong> with consistent characters, outfits, vehicles, and architecture. In this release we show how our production-verified <strong>3-step pipeline</strong> breaks that barrier — and put a domestic local workstation through a timed, transparent stress test.</p>\n<h3>Key Highlights Covered in This 4K Release</h3>\n<ul>\n<li><strong>The 3-Step Consistency Pipeline:</strong> (1) build custom game mods and capture master scenes inside the engine, (2) ink those clean frames into <strong>Level-B local graphic novels</strong> (<code>SDXL</code> + <code>ControlNet Canny</code> + <code>LoRA</code>) as a locked visual bible, and (3) animate those inked comic panels into <strong><code>4K UHD</code> (<code>3840×2160</code>)</strong> video.</li>\n<li><strong>Permissive Modding Legality &amp; Free 3D Sets:</strong> choosing games with open, permissive modding and fan-recording policies — strictly <strong>non-commercial</strong> with clear attribution — is completely legal and unlocks monumental rain-slicked cityscapes, lighting, and vehicles at zero studio cost.</li>\n<li><strong>Real Hardware Setup (<code>ComfyUI 0.47.0</code> + <code>RTX 5070 Ti 16 GB</code> + <code>32 GB RAM</code>):</strong> benchmarked across <strong><code>133.4 GB</code></strong> of quantized weights (<code>FP8</code>, <code>int8_convrot</code>, <code>nvfp4</code>), showing with uncropped frames why <strong>4-step fast LoRAs</strong> (<code>CFG 1.0</code>) disable negative prompts and break hands and <code>FLF2V</code> physics.</li>\n<li>*<em>Blind <code>29.75s</code> 6-Shot Benchmark (</em>Project Icarus<em>):<strong> side-by-side evaluation from identical <code>16:9</code> plates and real voice tracks comparing </strong>Google Flow<strong>, </strong>MiniMax H3<strong> (<code>10.3 min</code>/clip at <code>24 fps</code> + native stereo audio), </strong>Wan 2.2 S2V HQ<strong> (<code>~21 min</code>/clip, best ES/EN lip-sync), </strong>Wan 2.2 I2V HQ<strong> (<code>41 min</code>/clip), and </strong>HunyuanVideo 1.5 (<code>1080p SR</code>)</em>*, including the <code>32 GB RAM</code> swap collapse (<code>1h 05m → 3h 45m → &gt; 5h 30m</code> with GPU at <code>100%</code> stalled at <code>44.6 °C</code> waiting on disk paging).</li>\n<li><strong>The Practical Winning Recipe Today (<code>Optimal Local Hybrid</code>):</strong> automated overnight API queues (<code>POST /free</code> cleanup + <code>512px</code> tiled <code>spandrel</code> 4K GPU upscaling + <code>FFmpeg NVENC</code>) handling <strong><code>60–75%</code></strong> of shots at zero cloud credit cost (<code>~7 hours</code> overnight = <code>2 minutes</code> of finished film), reserving <strong>Google Flow</strong> purely for the hardest <strong><code>25–40%</code></strong> 3D hero camera shots.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "coleccion-libros-paris-amazon",
       "date": "2026-12-09",
