@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-11T17:24:03Z",
+  "updatedAt": "2026-12-11T17:24:37Z",
   "count": 29,
   "repos": [
-    {
-      "name": "minecraft-ai-lab-sparky",
-      "url": "https://github.com/0utKast/minecraft-ai-lab-sparky",
-      "homepage": "",
-      "description": "Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-10",
-      "topics": []
-    },
     {
       "name": "starfield-vascos-secret",
       "url": "https://github.com/0utKast/starfield-vascos-secret",
@@ -19,7 +9,7 @@
       "description": "Vasco's Secret / El Secreto de Vasco (v1.0.0) - 3-Act Starfield Base-Game Campaign & Outpost Engineering Academy Mod (260 EN/ES Voices, Galileo III Corvette, Zero SFSE, 36p Graphic Novel & 4K Animated Short)",
       "language": "Python",
       "stars": 0,
-      "pushedAt": "2026-12-10",
+      "pushedAt": "2026-12-11",
       "topics": [
         "graphic-novel",
         "open-permissions",
@@ -32,13 +22,23 @@
       ]
     },
     {
+      "name": "minecraft-ai-lab-sparky",
+      "url": "https://github.com/0utKast/minecraft-ai-lab-sparky",
+      "homepage": "",
+      "description": "Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-11",
+      "topics": []
+    },
+    {
       "name": "fallout4-piper-ai-companion",
       "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
       "homepage": "",
       "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
       "language": "Python",
       "stars": 0,
-      "pushedAt": "2026-12-10",
+      "pushedAt": "2026-12-11",
       "topics": []
     },
     {
