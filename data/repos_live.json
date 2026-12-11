@@ -1,7 +1,45 @@
 {
-  "updatedAt": "2026-12-11T17:24:37Z",
+  "updatedAt": "2026-12-11T21:57:34Z",
   "count": 29,
   "repos": [
+    {
+      "name": "local-ai-video-studio-benchmark",
+      "url": "https://github.com/0utKast/local-ai-video-studio-benchmark",
+      "homepage": "",
+      "description": "ComfyUI API workflows, batch scripts and 4K benchmarks (RTX 5070 Ti vs Google Flow) with 23 original 4K videos on Google Drive",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-11",
+      "topics": []
+    },
+    {
+      "name": "fallout4-piper-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
+      "homepage": "",
+      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-11",
+      "topics": []
+    },
+    {
+      "name": "graviqwen4-local",
+      "url": "https://github.com/0utKast/graviqwen4-local",
+      "homepage": "https://videotutoriales.com/",
+      "description": "GraviQwen 4: Agente local 100% offline con Qwen 4 MoE (35B/3B), diffs reversibles, aprobacion PowerShell, multimodalidad y telemetria en vivo",
+      "language": "Python",
+      "stars": 3,
+      "pushedAt": "2026-12-11",
+      "topics": [
+        "ai-agents",
+        "fastapi",
+        "llama-cpp",
+        "local-llm",
+        "qwen4",
+        "react",
+        "windows"
+      ]
+    },
     {
       "name": "starfield-vascos-secret",
       "url": "https://github.com/0utKast/starfield-vascos-secret",
@@ -26,16 +64,6 @@
       "url": "https://github.com/0utKast/minecraft-ai-lab-sparky",
       "homepage": "",
       "description": "Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-11",
-      "topics": []
-    },
-    {
-      "name": "fallout4-piper-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
-      "homepage": "",
-      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
       "language": "Python",
       "stars": 0,
       "pushedAt": "2026-12-11",
@@ -144,24 +172,6 @@
       "stars": 0,
       "pushedAt": "2026-12-09",
       "topics": []
-    },
-    {
-      "name": "graviqwen4-local",
-      "url": "https://github.com/0utKast/graviqwen4-local",
-      "homepage": "https://videotutoriales.com/",
-      "description": "GraviQwen 4: Agente local 100% offline con Qwen 4 MoE (35B/3B), diffs reversibles, aprobacion PowerShell, multimodalidad y telemetria en vivo",
-      "language": "Python",
-      "stars": 3,
-      "pushedAt": "2026-12-09",
-      "topics": [
-        "ai-agents",
-        "fastapi",
-        "llama-cpp",
-        "local-llm",
-        "qwen4",
-        "react",
-        "windows"
-      ]
     },
     {
       "name": "fallout4-project-astro-cosmos",
@@ -384,16 +394,6 @@
       "language": "TypeScript",
       "stars": 1,
       "pushedAt": "2026-09-05",
-      "topics": []
-    },
-    {
-      "name": "telegram_mini_app",
-      "url": "https://github.com/0utKast/telegram_mini_app",
-      "homepage": "",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 3,
-      "pushedAt": "2026-08-24",
       "topics": []
     }
   ]
