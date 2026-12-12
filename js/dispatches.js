@@ -47,6 +47,7 @@
     "mods",
     "comics",
     "cortos",
+    "juegos",
     "libros",
     "ia-cursos",
     "herramientas",

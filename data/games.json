@@ -1,0 +1,54 @@
+{
+  "author": "0utKast (Jesús Conde)",
+  "portalUrl": "https://videotutoriales.com/games/",
+  "games": [
+    {
+      "id": "puesto-avanzado-13",
+      "slug": "puesto-avanzado-13",
+      "date": "2026-12-12",
+      "featured": true,
+      "status": "playable",
+      "engine": "Unreal Engine 5.9",
+      "engineKey": "ue5",
+      "runtime": "WebGPU + Wasm",
+      "runtimeKey": "webgpu",
+      "playUrl": "https://juegos.videotutoriales.com/puesto-avanzado-13/",
+      "dispatchUrl": "../posts/puesto-avanzado-13-webgpu.html",
+      "image": "assets/img/puesto-avanzado-13-webgpu.webp",
+      "downloadSize": "~75 MB",
+      "es": {
+        "title": "Puesto Avanzado 13",
+        "subtitle": "Aventura narrativa 3D Sci-Fi en el navegador · Unreal Engine 5.9 WebGPU",
+        "summary": "Explora el Puesto Avanzado 13 y el búnker subterráneo con voces originales en español, rueda de diálogos interactiva, brújula de objetivos y una misión en 4 fases para reactivar la torre repetidora.",
+        "statusLabel": "Jugable en navegador",
+        "genre": "Aventura 3D Sci-Fi",
+        "controls": "Teclado + Ratón (WASD / E / Espacio / Tab) y Mando Xbox",
+        "requirements": "Chrome o Edge de escritorio con WebGPU · Sin instalación · Caché local offline tras la primera carga",
+        "tags": [
+          "Unreal Engine 5.9",
+          "WebGPU",
+          "Wasm",
+          "Voces ES",
+          "Mando Xbox"
+        ]
+      },
+      "en": {
+        "title": "Outpost 13 (Puesto Avanzado 13)",
+        "subtitle": "3D Sci-Fi Narrative Browser Adventure · Unreal Engine 5.9 WebGPU",
+        "summary": "Explore Outpost 13 and its subterranean Bunker 13 with original Spanish voice acting, an interactive dialogue wheel, mission compass, and a 4-phase quest to bring the repeater tower back online.",
+        "statusLabel": "Playable in browser",
+        "genre": "3D Sci-Fi Adventure",
+        "controls": "Keyboard + Mouse (WASD / E / Space / Tab) & Xbox Controller",
+        "requirements": "Desktop Chrome or Edge with WebGPU · Zero install · Cached locally via Service Worker after first visit",
+        "tags": [
+          "Unreal Engine 5.9",
+          "WebGPU",
+          "Wasm",
+          "Spanish Voices",
+          "Xbox Gamepad"
+        ]
+      }
+    }
+  ],
+  "updatedAt": "2026-12-12T08:58:21Z"
+}

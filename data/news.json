@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-12T05:40:39Z",
-  "count": 14,
+  "updatedAt": "2026-12-12T08:58:21Z",
+  "count": 15,
   "posts": [
+    {
+      "slug": "puesto-avanzado-13-webgpu",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T10:30:00Z",
+      "category": "juegos",
+      "featured": true,
+      "image": "assets/img/puesto-avanzado-13-webgpu.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Puesto Avanzado 13: ya puedes jugar en el navegador con Unreal Engine 5.9 y WebGPU (+ nueva sección Juegos)",
+        "summary": "Estrenamos la nueva sección de Juegos de videotutoriales.com con Puesto Avanzado 13: una aventura interactiva 3D de ciencia ficción creada en Unreal Engine 5.9, con voces originales en español, rueda de diálogos y mando Xbox, jugable directamente en Chrome o Edge sin instalar nada.",
+        "tags": [
+          "Unreal Engine 5.9",
+          "WebGPU",
+          "Wasm",
+          "Juegos Web",
+          "ElevenLabs",
+          "Unreal MCP"
+        ]
+      },
+      "en": {
+        "title": "Outpost 13: Playable Now in Your Browser with Unreal Engine 5.9 & WebGPU (+ New Games Hub)",
+        "summary": "Launching the brand-new Games section at videotutoriales.com with Outpost 13 (Puesto Avanzado 13): a 3D sci-fi narrative adventure built in Unreal Engine 5.9 featuring original Spanish voice acting, an interactive dialogue wheel, and Xbox controller support—playable right in Chrome or Edge with zero installation.",
+        "tags": [
+          "Unreal Engine 5.9",
+          "WebGPU",
+          "Wasm",
+          "Web Games",
+          "ElevenLabs",
+          "Unreal MCP"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Jugar ahora en WebGPU",
+          "label_en": "Play now in WebGPU",
+          "url": "https://juegos.videotutoriales.com/puesto-avanzado-13/",
+          "primary": true
+        },
+        {
+          "label_es": "Nueva Sección de Juegos",
+          "label_en": "New Games Section",
+          "url": "https://videotutoriales.com/games/"
+        },
+        {
+          "label_es": "Outkast Dispatch (La Central)",
+          "label_en": "Outkast Dispatch (Central Hub)",
+          "url": "https://videotutoriales.com/"
+        }
+      ],
+      "url": "posts/puesto-avanzado-13-webgpu.html",
+      "body_es_html": "<p>Ya puedes entrar y jugar directamente desde el navegador —sin descargas ni instaladores— a <strong><a href=\"https://juegos.videotutoriales.com/puesto-avanzado-13/\" target=\"_blank\" rel=\"noopener noreferrer\">Puesto Avanzado 13</a></strong>, nuestra primera aventura narrativa 3D desarrollada en <strong>Unreal Engine 5.9</strong> y compilada para <strong>WebGPU + WebAssembly</strong>. Además, inauguramos en <strong><a href=\"https://videotutoriales.com/games/\"><code>https://videotutoriales.com/games/</code></a></strong> una nueva sección permanente de <strong>Juegos</strong> pensada para ir creciendo con futuros títulos jugables en web dentro de <strong><a href=\"https://videotutoriales.com/\">Outkast Dispatch (<code>https://videotutoriales.com/</code>)</a></strong>.</p>\n<h3>Qué es Puesto Avanzado 13</h3>\n<p>Despiertas en un puesto de comunicaciones aislado en medio de un cañón árido. Tu misión es seguir las balizas del diario de servicio, recuperar las piezas clave dispersas por el valle, descender al <strong>Búnker 13</strong> subterráneo y reconstruir en <strong>4 fases</strong> la torre repetidora para restablecer la señal del sector.</p>\n<ul>\n<li><strong>Narrativa interactiva y rueda de diálogos:</strong> conversa con <strong>Mateo Vargas</strong>, <strong>Elena Roldán</strong> y el terminal de inteligencia artificial <strong>VIGÍA-13</strong> eligiendo tus respuestas en tiempo real.</li>\n<li><strong>Voces originales en español:</strong> prólogo narrado y doblaje de personajes creados específicamente para la obra con diseño de voz en ElevenLabs.</li>\n<li><strong>Control dual nativo:</strong> juega indistintamente con <strong>Teclado y Ratón</strong> (<code>WASD</code> mover, ratón cámara, <code>Espacio</code> saltar, <code>E</code> interactuar, <code>Tab</code> diario) o con <strong>mando de Xbox</strong>.</li>\n</ul>\n<h3>De Unreal Engine 5.9 y Unreal MCP directo a tu navegador</h3>\n<p>Este proyecto nació como prueba de concepto combinando flujos agénticos con <strong>Unreal MCP</strong>, modelado en Blender, materiales dedicados y el nuevo soporte oficial <strong>Wasm / WebGPU</strong> de Unreal Engine 5.9. Todo el empaquetado final se sirve desde un entorno aislado (<code>COOP</code>/<code>COEP</code>) optimizado con compresión Brotli y carga bajo demanda por <em>Service Worker</em>.</p>\n<h3>Requisitos rápidos para jugar</h3>\n<ul>\n<li><strong>Navegador recomendado:</strong> <strong>Chrome</strong> o <strong>Edge</strong> de escritorio actualizados con soporte <strong>WebGPU</strong> habilitado.</li>\n<li><strong>Peso y caché:</strong> alrededor de <strong><code>75 MB</code></strong> en la primera carga inicial; las visitas posteriores arrancan al instante desde la caché local del navegador.</li>\n<li>Accede directamente al juego en <strong><a href=\"https://juegos.videotutoriales.com/puesto-avanzado-13/\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://juegos.videotutoriales.com/puesto-avanzado-13/</code></a></strong> o explora la ficha completa en <strong><a href=\"https://videotutoriales.com/games/\">la nueva sección de Juegos</a></strong>.</li>\n</ul>\n<p>Muy pronto publicaremos también un <strong>vídeo explicativo paso a paso</strong> detallando la arquitectura completa y todo lo que hay detrás de esta primera experiencia WebGPU.</p>",
+      "body_en_html": "<p>You can now launch and play <strong><a href=\"https://juegos.videotutoriales.com/puesto-avanzado-13/\" target=\"_blank\" rel=\"noopener noreferrer\">Outpost 13 (Puesto Avanzado 13)</a></strong> directly in your web browser—with zero downloads or installers—our first 3D sci-fi narrative adventure built in <strong>Unreal Engine 5.9</strong> and compiled to <strong>WebGPU + WebAssembly</strong>. Alongside the release, we are opening a brand-new permanent <strong>Games</strong> hub at <strong><a href=\"https://videotutoriales.com/games/\"><code>https://videotutoriales.com/games/</code></a></strong> within <strong><a href=\"https://videotutoriales.com/\">Outkast Dispatch (<code>https://videotutoriales.com/</code>)</a></strong> designed to grow with future playable titles.</p>\n<h3>Inside Outpost 13 (Puesto Avanzado 13)</h3>\n<p>You arrive at an isolated communications outpost carved into an arid canyon. Follow your service journal beacons, track down missing hardware across the valley, head down into the subterranean <strong>Bunker 13</strong>, and assemble the <strong>4-phase repeater tower</strong> to restore sector communications.</p>\n<ul>\n<li><strong>Interactive Storytelling &amp; Dialogue Wheel:</strong> speak with <strong>Mateo Vargas</strong>, <strong>Elena Roldán</strong>, and the AI terminal <strong>VIGÍA-13</strong> using a responsive 4-option dialogue wheel.</li>\n<li><strong>Original Spanish Voice Acting:</strong> spoken prologue and bespoke character voices crafted via ElevenLabs voice design.</li>\n<li><strong>Dual Native Controls:</strong> seamless switching between <strong>Keyboard + Mouse</strong> (<code>WASD</code> move, mouse look, <code>Space</code> jump, <code>E</code> interact, <code>Tab</code> journal) and <strong>Xbox controller</strong>.</li>\n</ul>\n<h3>From Unreal Engine 5.9 &amp; Unreal MCP Straight to WebGPU</h3>\n<p>Built as a hands-on proof of concept combining agentic <strong>Unreal MCP</strong> automation, Blender custom canyon assets, dedicated materials, and Unreal Engine 5.9&#x27;s <strong>Wasm / WebGPU</strong> target, the build is served with strict cross-origin isolation (<code>COOP</code>/<code>COEP</code>), Brotli compression, and Service Worker caching.</p>\n<h3>Quick Requirements</h3>\n<ul>\n<li><strong>Recommended browser:</strong> up-to-date desktop <strong>Chrome</strong> or <strong>Edge</strong> with <strong>WebGPU</strong> enabled.</li>\n<li><strong>Download &amp; cache:</strong> roughly <strong><code>75 MB</code></strong> on first launch; subsequent sessions load straight from your browser&#x27;s local cache.</li>\n<li>Jump straight into the game at <strong><a href=\"https://juegos.videotutoriales.com/puesto-avanzado-13/\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://juegos.videotutoriales.com/puesto-avanzado-13/</code></a></strong> or browse its card in <strong><a href=\"https://videotutoriales.com/games/\">the new Games section</a></strong>.</li>\n</ul>\n<p>A <strong>step-by-step walkthrough video</strong> breaking down the entire Unreal 5.9 + WebGPU pipeline is coming up next.</p>",
+      "categoryLabel": {
+        "es": "Juegos",
+        "en": "Games"
+      }
+    },
     {
       "slug": "video-ia-local-vs-nube-4k",
       "date": "2026-12-11",

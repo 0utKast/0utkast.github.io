@@ -37,6 +37,8 @@ SHORTS_SRC = ROOT / "content" / "shorts.json"
 OUT_SHORTS_DIR = ROOT / "shorts"
 BOOKS_SRC = ROOT / "content" / "books.json"
 OUT_BOOKS_DIR = ROOT / "books"
+GAMES_SRC = ROOT / "content" / "games.json"
+OUT_GAMES_DIR = ROOT / "games"
 OUT_DISPATCHES_DIR = ROOT / "dispatches"
 DATA_DIR = ROOT / "data"
 
@@ -47,6 +49,7 @@ CATEGORY_LABELS = {
     "mods": {"es": "Mods", "en": "Mods"},
     "comics": {"es": "Cómics", "en": "Comics"},
     "cortos": {"es": "Cortos 4K", "en": "4K Shorts"},
+    "juegos": {"es": "Juegos", "en": "Games"},
     "libros": {"es": "Libros", "en": "Books"},
     "ia-cursos": {"es": "IA & Cursos", "en": "AI & Courses"},
     "herramientas": {"es": "Herramientas", "en": "Tools"},
@@ -342,6 +345,7 @@ def render_article_page(
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
         <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
         <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
@@ -396,7 +400,7 @@ def render_article_page(
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -548,6 +552,7 @@ def render_highlight_page(
         <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
         <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
         <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
@@ -750,6 +755,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
         <a href="index.html" class="nav-link is-current" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
         <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
         <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
@@ -914,6 +920,7 @@ def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="index.html" class="nav-link is-current" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
         <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
         <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
         <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
@@ -1013,6 +1020,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="index.html" class="nav-link is-current" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
         <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
@@ -1085,7 +1093,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -1152,6 +1160,7 @@ def render_books_hub(css_v: str, books_v: str) -> str:
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
         <a href="index.html" class="nav-link is-current" data-es="Libros" data-en="Books">Libros</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
@@ -1196,7 +1205,7 @@ def render_books_hub(css_v: str, books_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -1263,6 +1272,7 @@ def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
         <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
         <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
         <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
         <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
         <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
         <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
@@ -1315,6 +1325,7 @@ def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
         <button type="button" class="filter-chip" data-cat="mods" data-es="Mods" data-en="Mods">Mods</button>
         <button type="button" class="filter-chip" data-cat="comics" data-es="Cómics" data-en="Comics">Cómics</button>
         <button type="button" class="filter-chip" data-cat="cortos" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</button>
+        <button type="button" class="filter-chip" data-cat="juegos" data-es="Juegos" data-en="Games">Juegos</button>
         <button type="button" class="filter-chip" data-cat="libros" data-es="Libros" data-en="Books">Libros</button>
         <button type="button" class="filter-chip" data-cat="ia-cursos" data-es="IA &amp; Cursos" data-en="AI &amp; Courses">IA &amp; Cursos</button>
         <button type="button" class="filter-chip" data-cat="herramientas" data-es="Herramientas" data-en="Tools">Herramientas</button>
@@ -1329,7 +1340,7 @@ def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -1364,6 +1375,117 @@ def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
 """
 
 
+def render_games_hub(css_v: str, games_v: str) -> str:
+    """Render standalone 3D WebGPU Games catalog subportal at games/index.html."""
+    return f"""<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juegos 3D WebGPU en el Navegador — 0utKast Dispatch</title>
+  <meta name="description" content="Sección de juegos web 3D creados por 0utKast con Unreal Engine 5.9 y WebGPU: juega en Chrome o Edge sin descargas ni instalación." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v={css_v}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="index.html" class="nav-link is-current" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <a class="back-link" href="../index.html" data-es="← Volver a La Central" data-en="← Back to Main Hub">← Volver a La Central</a>
+
+    <section class="cinema-hero" id="gamesHero" aria-label="Featured WebGPU Game"></section>
+
+    <section class="news-section" aria-labelledby="gamesCatalogHeading">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker" data-es="CATÁLOGO INTERACTIVO · UNREAL ENGINE + WEBGPU" data-en="INTERACTIVE CATALOG · UNREAL ENGINE + WEBGPU">CATÁLOGO INTERACTIVO · UNREAL ENGINE + WEBGPU</span>
+          <h2 class="section-title" id="gamesCatalogHeading" data-es="Juegos Disponibles en el Navegador" data-en="Playable Browser Games Catalog">Juegos Disponibles en el Navegador</h2>
+        </div>
+
+        <div class="filter-bar" id="gamesFilterBar" role="group" aria-label="Game technology filter">
+          <button type="button" class="filter-chip is-active" data-filter="all">Todos (1)</button>
+          <button type="button" class="filter-chip" data-filter="webgpu">WebGPU (1)</button>
+          <button type="button" class="filter-chip" data-filter="ue5">Unreal Engine 5.9 (1)</button>
+        </div>
+      </div>
+
+      <div class="games-grid" id="gamesGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {{
+      const applyTheme = (th) => {{
+        const val = th === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = val;
+        localStorage.setItem("outkast_theme", val);
+      }};
+      const applyLang = (lg) => {{
+        const val = lg === "en" ? "en" : "es";
+        document.documentElement.lang = val;
+        localStorage.setItem("outkast_lang", val);
+        document.querySelectorAll("[data-es]").forEach(el => {{
+          el.textContent = val === "es" ? el.dataset.es : el.dataset.en;
+        }});
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === val ? "true" : "false"));
+      }};
+      applyTheme(localStorage.getItem("outkast_theme") || "dark");
+      document.getElementById("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    }})();
+  </script>
+  <script src="../js/games.js?v={games_v}"></script>
+</body>
+</html>
+"""
+
+
 def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
     feed_entries = []
     url_entries = [
@@ -1371,6 +1493,7 @@ def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
         f"  <url><loc>{SITE_URL}/dispatches/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/highlights/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/shorts/</loc><priority>0.9</priority></url>",
+        f"  <url><loc>{SITE_URL}/games/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/books/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/community/</loc><priority>0.85</priority></url>",
     ]
@@ -1434,6 +1557,7 @@ def main() -> None:
     OUT_COMMUNITY_DIR.mkdir(parents=True, exist_ok=True)
     OUT_SHORTS_DIR.mkdir(parents=True, exist_ok=True)
     OUT_BOOKS_DIR.mkdir(parents=True, exist_ok=True)
+    OUT_GAMES_DIR.mkdir(parents=True, exist_ok=True)
     OUT_DISPATCHES_DIR.mkdir(parents=True, exist_ok=True)
 
     css_v = _asset_hash(ROOT / "css" / "styles.css")
@@ -1443,6 +1567,7 @@ def main() -> None:
     forum_v = _asset_hash(ROOT / "js" / "community.js")
     shorts_v = _asset_hash(ROOT / "js" / "shorts.js")
     books_v = _asset_hash(ROOT / "js" / "books.js")
+    games_v = _asset_hash(ROOT / "js" / "games.js")
     dispatches_v = _asset_hash(ROOT / "js" / "dispatches.js")
 
     md_files = sorted(POSTS_DIR.glob("*.md"), reverse=True)
@@ -1492,6 +1617,10 @@ def main() -> None:
         render_books_hub(css_v, books_v),
         encoding="utf-8",
     )
+    (OUT_GAMES_DIR / "index.html").write_text(
+        render_games_hub(css_v, games_v),
+        encoding="utf-8",
+    )
     (OUT_DISPATCHES_DIR / "index.html").write_text(
         render_dispatches_hub(css_v, dispatches_v),
         encoding="utf-8",
@@ -1514,6 +1643,13 @@ def main() -> None:
         books_payload["updatedAt"] = now_utc
         (DATA_DIR / "books.json").write_text(
             json.dumps(books_payload, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
+
+    if GAMES_SRC.is_file():
+        games_payload = json.loads(GAMES_SRC.read_text(encoding="utf-8"))
+        games_payload["updatedAt"] = now_utc
+        (DATA_DIR / "games.json").write_text(
+            json.dumps(games_payload, indent=2, ensure_ascii=False), encoding="utf-8"
         )
 
     repos_payload = {"updatedAt": now_utc, "count": len(repos), "repos": repos}

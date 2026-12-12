@@ -1,0 +1,15 @@
+name = "videotutoriales-games-host"
+main = "src/index.js"
+compatibility_date = "2026-04-01"
+workers_dev = true
+
+routes = [
+  { pattern = "juegos.videotutoriales.com", custom_domain = true }
+]
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "videotutoriales-games"
+
+[vars]
+GAMES_JSON = "{\"puesto-avanzado-13\":\"puesto-avanzado-13-v1\"}"
