@@ -37,6 +37,7 @@ SHORTS_SRC = ROOT / "content" / "shorts.json"
 OUT_SHORTS_DIR = ROOT / "shorts"
 BOOKS_SRC = ROOT / "content" / "books.json"
 OUT_BOOKS_DIR = ROOT / "books"
+OUT_DISPATCHES_DIR = ROOT / "dispatches"
 DATA_DIR = ROOT / "data"
 
 SITE_URL = "https://videotutoriales.com"
@@ -395,7 +396,7 @@ def render_article_page(
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -602,7 +603,7 @@ def render_highlight_page(
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -804,7 +805,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -944,7 +945,7 @@ def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -1084,7 +1085,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -1195,7 +1196,7 @@ def render_books_hub(css_v: str, books_v: str) -> str:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
     </div>
   </footer>
 
@@ -1228,10 +1229,146 @@ def render_books_hub(css_v: str, books_v: str) -> str:
 """
 
 
+def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
+    """Render standalone full chronological Dispatches Archive with pagination at dispatches/index.html."""
+    return f"""<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista Completa de Despachos — 0utKast Dispatch</title>
+  <meta name="description" content="Hemeroteca cronológica y paginada de todos los despachos, mods, cómics, cortos 4K, libros, herramientas y destacadas de 0utKast Dispatch." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v={css_v}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <a class="back-link" href="../index.html" data-es="← Volver a La Central" data-en="← Back to Main Hub">← Volver a La Central</a>
+
+    <section class="subportal-hero">
+      <span class="section-kicker" data-es="HEMEROTECA CRONOLÓGICA · TODOS LOS DESPACHOS" data-en="CHRONOLOGICAL ARCHIVE · ALL DISPATCHES">HEMEROTECA CRONOLÓGICA · TODOS LOS DESPACHOS</span>
+      <h1 data-es="Lista Completa de Despachos" data-en="Full Dispatches Archive">Lista Completa de Despachos</h1>
+      <p class="subportal-lead" data-es="Archivo cronológico unificado con todos los lanzamientos propios y noticias destacadas publicadas en La Central, con búsqueda, filtro por categoría y navegación paginada." data-en="Unified chronological archive of every release, dispatch, and curated highlight published in the hub, with live search, category filtering, and paginated browsing.">Archivo cronológico unificado con todos los lanzamientos propios y noticias destacadas publicadas en La Central, con búsqueda, filtro por categoría y navegación paginada.</p>
+    </section>
+
+    <div class="subportal-toolbar" id="dispatchesToolbar">
+      <div class="subportal-search-row">
+        <div class="subportal-search">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="dispatchesSearchInput" aria-label="Search dispatches" placeholder="Buscar despachos..." data-es-ph="Buscar despachos..." data-en-ph="Search dispatches..." />
+        </div>
+        <span class="subportal-count" id="dispatchesCount"></span>
+        <label class="subportal-perpage">
+          <span id="dispatchesPerPageLabel" data-es="Por página" data-en="Per page">Por página</span>
+          <select id="dispatchesPerPage" aria-labelledby="dispatchesPerPageLabel">
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+            <option value="50">50</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="filter-bar" id="dispatchesFilterBar" role="group" aria-label="Dispatches category filter">
+        <button type="button" class="filter-chip is-active" data-cat="all" data-es="Todas" data-en="All">Todas</button>
+        <button type="button" class="filter-chip" data-cat="mods" data-es="Mods" data-en="Mods">Mods</button>
+        <button type="button" class="filter-chip" data-cat="comics" data-es="Cómics" data-en="Comics">Cómics</button>
+        <button type="button" class="filter-chip" data-cat="cortos" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</button>
+        <button type="button" class="filter-chip" data-cat="libros" data-es="Libros" data-en="Books">Libros</button>
+        <button type="button" class="filter-chip" data-cat="ia-cursos" data-es="IA &amp; Cursos" data-en="AI &amp; Courses">IA &amp; Cursos</button>
+        <button type="button" class="filter-chip" data-cat="herramientas" data-es="Herramientas" data-en="Tools">Herramientas</button>
+        <button type="button" class="filter-chip" data-cat="destacadas" data-es="Destacadas" data-en="Highlights">Destacadas</button>
+      </div>
+    </div>
+
+    <div class="dispatch-list" id="dispatchesList" aria-live="polite"></div>
+    <p id="dispatchesEmpty" style="color:var(--text-dim)" hidden data-es="No hay despachos para ese filtro." data-en="No dispatches match this filter.">No hay despachos para ese filtro.</p>
+    <nav class="pagination-bar" id="dispatchesPagination" aria-label="Pagination" hidden></nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../feed.xml">RSS</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {{
+      const applyTheme = (th) => {{
+        const val = th === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = val;
+        localStorage.setItem("outkast_theme", val);
+      }};
+      const applyLang = (lg) => {{
+        const val = lg === "en" ? "en" : "es";
+        document.documentElement.lang = val;
+        localStorage.setItem("outkast_lang", val);
+        document.querySelectorAll("[data-es]").forEach(el => {{
+          el.textContent = val === "es" ? el.dataset.es : el.dataset.en;
+        }});
+        const inp = document.getElementById("dispatchesSearchInput");
+        if (inp) inp.placeholder = val === "es" ? inp.dataset.esPh : inp.dataset.enPh;
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === val ? "true" : "false"));
+      }};
+      applyTheme(localStorage.getItem("outkast_theme") || "dark");
+      document.getElementById("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    }})();
+  </script>
+  <script src="../js/dispatches.js?v={dispatches_v}"></script>
+</body>
+</html>
+"""
+
+
 def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
     feed_entries = []
     url_entries = [
         f"  <url><loc>{SITE_URL}/</loc><priority>1.0</priority></url>",
+        f"  <url><loc>{SITE_URL}/dispatches/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/highlights/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/shorts/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/books/</loc><priority>0.9</priority></url>",
@@ -1297,6 +1434,7 @@ def main() -> None:
     OUT_COMMUNITY_DIR.mkdir(parents=True, exist_ok=True)
     OUT_SHORTS_DIR.mkdir(parents=True, exist_ok=True)
     OUT_BOOKS_DIR.mkdir(parents=True, exist_ok=True)
+    OUT_DISPATCHES_DIR.mkdir(parents=True, exist_ok=True)
 
     css_v = _asset_hash(ROOT / "css" / "styles.css")
     js_v = _asset_hash(ROOT / "js" / "app.js")
@@ -1305,6 +1443,7 @@ def main() -> None:
     forum_v = _asset_hash(ROOT / "js" / "community.js")
     shorts_v = _asset_hash(ROOT / "js" / "shorts.js")
     books_v = _asset_hash(ROOT / "js" / "books.js")
+    dispatches_v = _asset_hash(ROOT / "js" / "dispatches.js")
 
     md_files = sorted(POSTS_DIR.glob("*.md"), reverse=True)
     posts = [parse_post(p) for p in md_files]
@@ -1353,6 +1492,10 @@ def main() -> None:
         render_books_hub(css_v, books_v),
         encoding="utf-8",
     )
+    (OUT_DISPATCHES_DIR / "index.html").write_text(
+        render_dispatches_hub(css_v, dispatches_v),
+        encoding="utf-8",
+    )
     stamp_index_assets(css_v, js_v)
 
     repos_cache = DATA_DIR / "repos_live.json"
@@ -1387,7 +1530,8 @@ def main() -> None:
     write_rss_and_sitemap(posts, highlights)
     print(
         f"[BUILD OK] {len(posts)} posts HTML + {len(highlights)} highlights HTML + "
-        f"data/news.json + data/highlights.json + {len(repos)} live repos + feed.xml + sitemap.xml"
+        f"dispatches/index.html + data/news.json + data/highlights.json + "
+        f"{len(repos)} live repos + feed.xml + sitemap.xml"
     )
 
 

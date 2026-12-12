@@ -7,6 +7,7 @@
       navHighlights: "Destacadas",
       navShorts: "Cortos 4K",
       navBooks: "Libros",
+      navArchive: "Archivo",
       navCommunity: "Comunidad",
       navRadar: "Radar GitHub",
       navComics: "Cómics",
@@ -14,6 +15,7 @@
       latestLabel: "ÚLTIMA HORA",
       readFull: "Leer noticia",
       wireHeading: "Últimos Despachos",
+      wireViewMore: "Ver todos los despachos",
       newsKicker: "HEMEROTECA DE CREACIONES",
       newsTitle: "Todas las Noticias y Lanzamientos",
       catAll: "Todas",
@@ -27,6 +29,7 @@
       openHighlightsHub: "Abrir subportal de Destacadas →",
       openShortsHub: "Sala de Cortos 4K →",
       openBooksHub: "Catálogo de Libros →",
+      openDispatchesHub: "Lista completa de despachos →",
       highlightBadgePrefix: "Destacada",
       readSummary: "Leer resumen",
       openSource: "Fuente",
@@ -45,6 +48,7 @@
       navHighlights: "Highlights",
       navShorts: "4K Shorts",
       navBooks: "Books",
+      navArchive: "Archive",
       navCommunity: "Community",
       navRadar: "GitHub Radar",
       navComics: "Comics",
@@ -52,6 +56,7 @@
       latestLabel: "LATEST",
       readFull: "Read dispatch",
       wireHeading: "Latest Wire",
+      wireViewMore: "View all dispatches",
       newsKicker: "CREATIONS ARCHIVE",
       newsTitle: "All News & Releases",
       catAll: "All",
@@ -65,6 +70,7 @@
       openHighlightsHub: "Open Highlights Subportal →",
       openShortsHub: "4K Shorts Theater →",
       openBooksHub: "Books Catalog →",
+      openDispatchesHub: "Full Dispatches List →",
       highlightBadgePrefix: "Highlight",
       readSummary: "Read summary",
       openSource: "Source",
@@ -77,6 +83,8 @@
       footerDesc: "0utKast Dispatch · Dynamic newsroom for mods, graphic novels, 4K animated shorts, and open-source courses.",
     }
   };
+
+  const WIRE_LIMIT = 15;
 
   const state = {
     news: [],
@@ -190,7 +198,10 @@
       </article>
     `;
 
-    $("wireList").innerHTML = unified.slice(0, 6).map((item) => {
+    const wireItems = unified.slice(0, WIRE_LIMIT);
+    const wireListEl = $("wireList");
+    wireListEl.setAttribute("aria-label", t("wireHeading"));
+    wireListEl.innerHTML = wireItems.map((item) => {
       const metaLabel = item.isHighlight
         ? `${t("highlightBadgePrefix").toUpperCase()} · ${escHtml(item.source).toUpperCase()}`
         : escHtml(item.categoryLabel[state.lang]).toUpperCase();
@@ -207,6 +218,17 @@
         </a>
       `;
     }).join("");
+
+    const wireCountEl = $("wireCount");
+    if (wireCountEl) {
+      wireCountEl.textContent = unified.length > wireItems.length
+        ? `${wireItems.length} / ${unified.length}`
+        : String(unified.length);
+    }
+    const wireMoreTotalEl = $("wireMoreTotal");
+    if (wireMoreTotalEl) {
+      wireMoreTotalEl.textContent = `(${unified.length})`;
+    }
   }
 
   function renderNewsGrid() {
