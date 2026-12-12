@@ -12,4 +12,4 @@ binding = "BUCKET"
 bucket_name = "videotutoriales-games"
 
 [vars]
-GAMES_JSON = "{\"puesto-avanzado-13\":\"puesto-avanzado-13-v1\"}"
+GAMES_JSON = "{\"puesto-avanzado-13\":\"puesto-avanzado-13-v2\"}"
