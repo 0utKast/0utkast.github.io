@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-14T05:59:58Z",
-  "count": 17,
+  "updatedAt": "2026-12-14T06:02:44Z",
+  "count": 18,
   "posts": [
+    {
+      "slug": "videotutorial-npc-3d-blender-trellis2-santa-claus",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T06:15:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/videotutorial-npc-3d-santa-claus.webp",
+      "youtube_es": "9bDGdq8TVEQ",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus)",
+        "summary": "Ya público en YouTube en 4K a 60 fps (15:42, en español): explicamos paso a paso cómo pasar de una hoja de diseño e IA generativa (TRELLIS.2-4B + MPFB2 + Blender + PyNifly) a un personaje modular y animable dentro de Fallout 4 cumpliendo 6 contratos matemáticos de motor y Open Modding Policy.",
+        "tags": [
+          "Videotutorial 4K60",
+          "Blender",
+          "TRELLIS.2",
+          "NPC 3D",
+          "MPFB2",
+          "Open Modding",
+          "Fallout 4"
+        ]
+      },
+      "en": {
+        "title": "4K60 Video Tutorial (Spanish): From Concept Image to Blender 3D Render and Modular Playable Game NPC (Santa Claus Case Study)",
+        "summary": "Now public on YouTube in 4K60 (15:42, Spanish audio with English technical documentation): complete engineering walkthrough converting a concept turnaround sheet through MPFB2 (CC0), Microsoft TRELLIS.2-4B (MIT), and Blender/PyNifly into a rigged, lip-synced Fallout 4 NPC across 6 deterministic engine contracts.",
+        "tags": [
+          "Video Tutorial",
+          "Blender",
+          "TRELLIS.2",
+          "3D Game NPC",
+          "MPFB2",
+          "Open Permissions",
+          "Fallout 4"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Videotutorial 4K60 (YouTube ES)",
+          "label_en": "Watch 4K60 Video Tutorial (YouTube ES)",
+          "url": "https://youtu.be/9bDGdq8TVEQ",
+          "primary": true
+        },
+        {
+          "label_es": "Monografía PDF, Visor HTML y Clips 4K60 (GitHub)",
+          "label_en": "Technical PDF, HTML Visualizer & 4K60 Clips (GitHub)",
+          "url": "https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/santa_3d_making_of"
+        },
+        {
+          "label_es": "Scripts de Rigging y Contratos NIF (GitHub)",
+          "label_en": "Rigging & NIF Contract Scripts (GitHub)",
+          "url": "https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/mod_src/santa_3d_lab"
+        },
+        {
+          "label_es": "Mod Jugable en Nexus #112591",
+          "label_en": "Playable Mod on Nexus #112591",
+          "url": "https://www.nexusmods.com/fallout4/mods/112591"
+        },
+        {
+          "label_es": "Noticia de Lanzamiento del Mod",
+          "label_en": "Mod Launch Dispatch",
+          "url": "https://videotutoriales.com/posts/navidad-en-el-yermo-fallout4-v1.html"
+        }
+      ],
+      "url": "posts/videotutorial-npc-3d-blender-trellis2-santa-claus.html",
+      "body_es_html": "<p>Ya puedes ver en abierto en <strong><a href=\"https://youtu.be/9bDGdq8TVEQ\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>15:42</code>)</a></strong> este nuevo videotutorial práctico donde diseccionamos la ingeniería real detrás de <strong>Nicolás (Santa Claus)</strong> para <em>Navidad en el Yermo</em> (<em>Fallout 4</em>): por qué un render espectacular o una malla salida de IA son solo una estatua monolítica, y qué hace falta exactamente para convertirlos en un <strong>NPC modular, articulado, sincronizado por voz y jugable en tiempo real</strong>.</p>\n<h3>Qué aprenderás en este videotutorial y documentación abierta</h3>\n<ul>\n<li>*<em>Auditoría legal previa (</em>Open Modding Policy<em>):<strong> Análisis comparativo de por qué descartamos MetaHuman, DAZ Studio, Character Creator 4 y Hunyuan3D frente a </strong>MPFB2 (<code>CC0</code>)<strong>, </strong>Blender / PyNifly (<code>GPLv3</code>)<strong> y </strong>Microsoft TRELLIS.2-4B (<code>MIT</code>)</em>* para distribuir mods 100 % libres sin dependencias ni trabas de redistribución.</li>\n<li><strong>Fase 0 a Iteración 3 en local:</strong> Problemas reales resueltos iterando el personaje en Blender: doble deformación abdominal, huesos colgantes, escultura facial manteniendo la topología base de <code>1.696</code> vértices, atlas capilar de <code>2.600</code> hebras y vestuario procedural.</li>\n<li><strong>Puente IA -&gt; Motor con <code>TRELLIS.2-4B</code> en RTX 5070 Ti:</strong> Conversión híbrida desde la lámina de diseño canónica hasta malla orgánica y PBR limpio (<code>xatlas</code>, <code>nvdiffrast</code>, transferencia espacial <code>cKDTree</code> e <em>inpainting</em>), separando rostro, barba, abrigo, gorro y botas en ensamblajes modulares.</li>\n<li><strong>Los <code>6</code> contratos matemáticos del motor en tiempo real:</strong> Paridad facial <code>.tri</code> (<code>1.696</code> vértices) para <em>lip-sync</em>, <code>42</code> rayos Fibonacci con BVH en mallas de doble pared, partición estricta en <code>Z = 61.0</code> bajo el techo <code>uint16</code> (<code>65.535</code>), tangentes MikkTSpace con área UV positiva, alineación cuaterniónica <code>ArmAlign</code> sin huesos <code>*_skin</code> y máscaras corporales <code>BOD2</code> (ranuras <code>34 + 35</code>).</li>\n<li><strong>Material complementario completo en GitHub:</strong> Todo el código Python de las 4 iteraciones (<code>santa_3d_lab</code>), la monografía técnica en PDF/Markdown, el visualizador HTML interactivo y los dos clips giratorios <code>4K60</code> están abiertos en <a href=\"https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/santa_3d_making_of\" target=\"_blank\" rel=\"noopener noreferrer\"><code>santa_3d_making_of/</code></a> y <a href=\"https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/mod_src/santa_3d_lab\" target=\"_blank\" rel=\"noopener noreferrer\"><code>mod_src/santa_3d_lab/</code></a>.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/9bDGdq8TVEQ\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>15:42</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, paired with open-source Python scripts and technical documentation on GitHub)</em> is our hands-on engineering breakdown behind <strong>Nicholas (Santa Claus)</strong> in <em>Christmas in the Wasteland</em> (<em>Fallout 4</em>): explaining why a great Blender render or AI-generated mesh is just a static statue, and every mathematical contract needed to turn it into a <strong>modular, articulated, lip-synced playable game NPC</strong>.</p>\n<h3>Key Topics Covered in This Case Study</h3>\n<ul>\n<li>*<em>Pre-Production Open Licensing Audit (</em>Open Modding Policy<em>):<strong> Why MetaHuman, DAZ, CC4, and Hunyuan3D were ruled out in favor of </strong>MPFB2 (<code>CC0</code>)<strong>, </strong>Blender / PyNifly (<code>GPLv3</code>)<strong>, and </strong>Microsoft TRELLIS.2-4B (<code>MIT</code>)</em>* so the final mod and assets remain 100% redistributable without external dependencies.</li>\n<li><strong>Phase 0 through Iteration 3 in Blender:</strong> Solving real production bugs step by step—abdominal double deformation, dangling skinning weights, sculpting a bespoke facial topology locked to <code>1,696</code> vertices, a <code>2,600</code>-strand hair-card beard atlas, and procedural fur-trimmed cloth.</li>\n<li><strong>Hybrid AI-to-Engine Bridge (<code>TRELLIS.2-4B</code> on RTX 5070 Ti):</strong> Adapting Microsoft TRELLIS.2-4B output (<code>xatlas</code>, <code>nvdiffrast</code>, <code>cKDTree</code> spatial projection, and inpainting) from a canonical turnaround sheet into clean PBR materials and modular separable clothing/equipment pieces.</li>\n<li><strong>The <code>6</code> Deterministic Game-Engine Contracts:</strong> Exact <code>.tri</code> facial vertex parity (<code>1,696</code> verts) for lip-sync, <code>42</code> Fibonacci BVH rays across double-walled garments, geometry splitting at <code>Z = 61.0</code> under the <code>uint16</code> (<code>65,535</code>) ceiling, positive-UV MikkTSpace tangents, quaternion <code>ArmAlign</code> excluding <code>*_skin</code> bones, and <code>BOD2</code> biped slots (<code>34 + 35</code>).</li>\n<li><strong>Full Open-Source Code &amp; Companion Materials:</strong> Inspect all four Blender/NIF Python pipelines (<code>mod_src/santa_3d_lab</code>), the full technical monograph (<code>PDF</code>/<code>MD</code>), the interactive HTML visualizer, and uncompressed <code>4K60</code> turntable clips inside <a href=\"https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/santa_3d_making_of\" target=\"_blank\" rel=\"noopener noreferrer\"><code>santa_3d_making_of/</code></a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "navidad-en-el-yermo-corto-y-comic",
       "date": "2026-12-14",

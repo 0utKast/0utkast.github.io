@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus) — 0utKast Dispatch</title>
+  <meta name="description" content="Ya público en YouTube en 4K a 60 fps (15:42, en español): explicamos paso a paso cómo pasar de una hoja de diseño e IA generativa (TRELLIS.2-4B + MPFB2 + Blender + PyNifly) a un personaje modular y animable dentro de Fallout 4 cumpliendo 6 contratos matemáticos de motor y Open Modding Policy." />
+  <meta property="og:title" content="Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus)" />
+  <meta property="og:description" content="Ya público en YouTube en 4K a 60 fps (15:42, en español): explicamos paso a paso cómo pasar de una hoja de diseño e IA generativa (TRELLIS.2-4B + MPFB2 + Blender + PyNifly) a un personaje modular y animable dentro de Fallout 4 cumpliendo 6 contratos matemáticos de motor y Open Modding Policy." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/videotutorial-npc-3d-santa-claus.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-14" data-es="14/12/2026" data-en="Dec 14, 2026">14/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus)</h1>
+      <h1 class="article-headline lang-en" hidden>4K60 Video Tutorial (Spanish): From Concept Image to Blender 3D Render and Modular Playable Game NPC (Santa Claus Case Study)</h1>
+
+      <p class="article-deck lang-es">Ya público en YouTube en 4K a 60 fps (15:42, en español): explicamos paso a paso cómo pasar de una hoja de diseño e IA generativa (TRELLIS.2-4B + MPFB2 + Blender + PyNifly) a un personaje modular y animable dentro de Fallout 4 cumpliendo 6 contratos matemáticos de motor y Open Modding Policy.</p>
+      <p class="article-deck lang-en" hidden>Now public on YouTube in 4K60 (15:42, Spanish audio with English technical documentation): complete engineering walkthrough converting a concept turnaround sheet through MPFB2 (CC0), Microsoft TRELLIS.2-4B (MIT), and Blender/PyNifly into a rigged, lip-synced Fallout 4 NPC across 6 deterministic engine contracts.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/videotutorial-npc-3d-santa-claus.webp" alt="Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus)" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/9bDGdq8TVEQ" target="_blank" rel="noopener noreferrer">Ver Videotutorial 4K60 (YouTube ES) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/santa_3d_making_of" target="_blank" rel="noopener noreferrer">Monografía PDF, Visor HTML y Clips 4K60 (GitHub) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/mod_src/santa_3d_lab" target="_blank" rel="noopener noreferrer">Scripts de Rigging y Contratos NIF (GitHub) ↗</a><a class="btn btn-secondary" href="https://www.nexusmods.com/fallout4/mods/112591" target="_blank" rel="noopener noreferrer">Mod Jugable en Nexus #112591 ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/posts/navidad-en-el-yermo-fallout4-v1.html">Noticia de Lanzamiento del Mod ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/9bDGdq8TVEQ" target="_blank" rel="noopener noreferrer">Watch 4K60 Video Tutorial (YouTube ES) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/santa_3d_making_of" target="_blank" rel="noopener noreferrer">Technical PDF, HTML Visualizer &amp; 4K60 Clips (GitHub) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/mod_src/santa_3d_lab" target="_blank" rel="noopener noreferrer">Rigging &amp; NIF Contract Scripts (GitHub) ↗</a><a class="btn btn-secondary" href="https://www.nexusmods.com/fallout4/mods/112591" target="_blank" rel="noopener noreferrer">Playable Mod on Nexus #112591 ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/posts/navidad-en-el-yermo-fallout4-v1.html">Mod Launch Dispatch ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya puedes ver en abierto en <strong><a href="https://youtu.be/9bDGdq8TVEQ" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>15:42</code>)</a></strong> este nuevo videotutorial práctico donde diseccionamos la ingeniería real detrás de <strong>Nicolás (Santa Claus)</strong> para <em>Navidad en el Yermo</em> (<em>Fallout 4</em>): por qué un render espectacular o una malla salida de IA son solo una estatua monolítica, y qué hace falta exactamente para convertirlos en un <strong>NPC modular, articulado, sincronizado por voz y jugable en tiempo real</strong>.</p>
+<h3>Qué aprenderás en este videotutorial y documentación abierta</h3>
+<ul>
+<li>*<em>Auditoría legal previa (</em>Open Modding Policy<em>):<strong> Análisis comparativo de por qué descartamos MetaHuman, DAZ Studio, Character Creator 4 y Hunyuan3D frente a </strong>MPFB2 (<code>CC0</code>)<strong>, </strong>Blender / PyNifly (<code>GPLv3</code>)<strong> y </strong>Microsoft TRELLIS.2-4B (<code>MIT</code>)</em>* para distribuir mods 100 % libres sin dependencias ni trabas de redistribución.</li>
+<li><strong>Fase 0 a Iteración 3 en local:</strong> Problemas reales resueltos iterando el personaje en Blender: doble deformación abdominal, huesos colgantes, escultura facial manteniendo la topología base de <code>1.696</code> vértices, atlas capilar de <code>2.600</code> hebras y vestuario procedural.</li>
+<li><strong>Puente IA -&gt; Motor con <code>TRELLIS.2-4B</code> en RTX 5070 Ti:</strong> Conversión híbrida desde la lámina de diseño canónica hasta malla orgánica y PBR limpio (<code>xatlas</code>, <code>nvdiffrast</code>, transferencia espacial <code>cKDTree</code> e <em>inpainting</em>), separando rostro, barba, abrigo, gorro y botas en ensamblajes modulares.</li>
+<li><strong>Los <code>6</code> contratos matemáticos del motor en tiempo real:</strong> Paridad facial <code>.tri</code> (<code>1.696</code> vértices) para <em>lip-sync</em>, <code>42</code> rayos Fibonacci con BVH en mallas de doble pared, partición estricta en <code>Z = 61.0</code> bajo el techo <code>uint16</code> (<code>65.535</code>), tangentes MikkTSpace con área UV positiva, alineación cuaterniónica <code>ArmAlign</code> sin huesos <code>*_skin</code> y máscaras corporales <code>BOD2</code> (ranuras <code>34 + 35</code>).</li>
+<li><strong>Material complementario completo en GitHub:</strong> Todo el código Python de las 4 iteraciones (<code>santa_3d_lab</code>), la monografía técnica en PDF/Markdown, el visualizador HTML interactivo y los dos clips giratorios <code>4K60</code> están abiertos en <a href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/santa_3d_making_of" target="_blank" rel="noopener noreferrer"><code>santa_3d_making_of/</code></a> y <a href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/mod_src/santa_3d_lab" target="_blank" rel="noopener noreferrer"><code>mod_src/santa_3d_lab/</code></a>.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/9bDGdq8TVEQ" title="Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus)" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now public on <strong><a href="https://youtu.be/9bDGdq8TVEQ" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>15:42</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, paired with open-source Python scripts and technical documentation on GitHub)</em> is our hands-on engineering breakdown behind <strong>Nicholas (Santa Claus)</strong> in <em>Christmas in the Wasteland</em> (<em>Fallout 4</em>): explaining why a great Blender render or AI-generated mesh is just a static statue, and every mathematical contract needed to turn it into a <strong>modular, articulated, lip-synced playable game NPC</strong>.</p>
+<h3>Key Topics Covered in This Case Study</h3>
+<ul>
+<li>*<em>Pre-Production Open Licensing Audit (</em>Open Modding Policy<em>):<strong> Why MetaHuman, DAZ, CC4, and Hunyuan3D were ruled out in favor of </strong>MPFB2 (<code>CC0</code>)<strong>, </strong>Blender / PyNifly (<code>GPLv3</code>)<strong>, and </strong>Microsoft TRELLIS.2-4B (<code>MIT</code>)</em>* so the final mod and assets remain 100% redistributable without external dependencies.</li>
+<li><strong>Phase 0 through Iteration 3 in Blender:</strong> Solving real production bugs step by step—abdominal double deformation, dangling skinning weights, sculpting a bespoke facial topology locked to <code>1,696</code> vertices, a <code>2,600</code>-strand hair-card beard atlas, and procedural fur-trimmed cloth.</li>
+<li><strong>Hybrid AI-to-Engine Bridge (<code>TRELLIS.2-4B</code> on RTX 5070 Ti):</strong> Adapting Microsoft TRELLIS.2-4B output (<code>xatlas</code>, <code>nvdiffrast</code>, <code>cKDTree</code> spatial projection, and inpainting) from a canonical turnaround sheet into clean PBR materials and modular separable clothing/equipment pieces.</li>
+<li><strong>The <code>6</code> Deterministic Game-Engine Contracts:</strong> Exact <code>.tri</code> facial vertex parity (<code>1,696</code> verts) for lip-sync, <code>42</code> Fibonacci BVH rays across double-walled garments, geometry splitting at <code>Z = 61.0</code> under the <code>uint16</code> (<code>65,535</code>) ceiling, positive-UV MikkTSpace tangents, quaternion <code>ArmAlign</code> excluding <code>*_skin</code> bones, and <code>BOD2</code> biped slots (<code>34 + 35</code>).</li>
+<li><strong>Full Open-Source Code &amp; Companion Materials:</strong> Inspect all four Blender/NIF Python pipelines (<code>mod_src/santa_3d_lab</code>), the full technical monograph (<code>PDF</code>/<code>MD</code>), the interactive HTML visualizer, and uncompressed <code>4K60</code> turntable clips inside <a href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/tree/main/santa_3d_making_of" target="_blank" rel="noopener noreferrer"><code>santa_3d_making_of/</code></a>.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="navidad-en-el-yermo-corto-y-comic.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Estreno de «Navidad en el Yermo»: Cortometraje Animado Completo 4K (ES &amp; EN) y Cómic de 32 Páginas</strong><strong class="lang-en" hidden>Premiere: «Christmas in the Wasteland» — Full 4K Animated Short Film (EN &amp; ES) &amp; 32-Page Bilingual Graphic Novel</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:videotutorial-npc-3d-blender-trellis2-santa-claus" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+</body>
+</html>
