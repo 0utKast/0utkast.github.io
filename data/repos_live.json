@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-13T22:31:53Z",
+  "updatedAt": "2026-12-14T05:59:48Z",
   "count": 29,
   "repos": [
+    {
+      "name": "fallout4-christmas-in-the-wasteland",
+      "url": "https://github.com/0utKast/fallout4-christmas-in-the-wasteland",
+      "homepage": "",
+      "description": "Fallout 4 non-violent holiday quest mod (EN/ES), custom 3D Santa Claus, 32-page graphic novel, 4K short film & trailer. https://videotutoriales.com/",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-14",
+      "topics": []
+    },
     {
       "name": "fallout4-piper-ai-companion",
       "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
@@ -381,16 +391,6 @@
       "url": "https://github.com/0utKast/medisummary-studio",
       "homepage": "",
       "description": "Chrome Extension (Manifest V3) for Zero-Knowledge Medical Triage, Clinical Entity Extraction & SOAP Summarization with Gemini Nano",
-      "language": "TypeScript",
-      "stars": 1,
-      "pushedAt": "2026-09-05",
-      "topics": []
-    },
-    {
-      "name": "edge-compute-studio",
-      "url": "https://github.com/0utKast/edge-compute-studio",
-      "homepage": "",
-      "description": "Chrome Extension (Manifest V3) for Client-Side Edge Compute, WebGPU WGSL Shaders, WASM SIMD & Gemini Nano Prompt API",
       "language": "TypeScript",
       "stars": 1,
       "pushedAt": "2026-09-05",
