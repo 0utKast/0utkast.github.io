@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-14T06:02:54Z",
+  "updatedAt": "2026-12-15T01:30:58Z",
   "count": 29,
   "repos": [
+    {
+      "name": "polizas-ai-mvp",
+      "url": "https://github.com/0utKast/polizas-ai-mvp",
+      "homepage": "",
+      "description": "Asistente Interno de Bitácoras, Pólizas de Servicio, RAG Híbrido (FTS5 + Embeddings) y Voz Local con Whisper",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-15",
+      "topics": []
+    },
     {
       "name": "fallout4-christmas-in-the-wasteland",
       "url": "https://github.com/0utKast/fallout4-christmas-in-the-wasteland",
@@ -381,16 +391,6 @@
       "url": "https://github.com/0utKast/videofx-studio",
       "homepage": "",
       "description": "Chrome Extension (Manifest V3) for Hardware-Accelerated Video Processing with WebGPU WGSL Shaders & WASM SIMD at 60+ FPS",
-      "language": "TypeScript",
-      "stars": 1,
-      "pushedAt": "2026-09-05",
-      "topics": []
-    },
-    {
-      "name": "medisummary-studio",
-      "url": "https://github.com/0utKast/medisummary-studio",
-      "homepage": "",
-      "description": "Chrome Extension (Manifest V3) for Zero-Knowledge Medical Triage, Clinical Entity Extraction & SOAP Summarization with Gemini Nano",
       "language": "TypeScript",
       "stars": 1,
       "pushedAt": "2026-09-05",

@@ -994,7 +994,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cortos Animados 4K (ES &amp; EN) — 0utKast Dispatch</title>
-  <meta name="description" content="Sala de cortos animados en 4K UHD de 0utKast: El Secreto de Vasco (Starfield), El Credo de un Netrunner y Proyecto Ícaro en Español e Inglés." />
+  <meta name="description" content="Sala de cortos animados en 4K UHD de 0utKast: Navidad en el Yermo (Fallout 4), El Secreto de Vasco (Starfield), El Credo de un Netrunner y Proyecto Ícaro en Español e Inglés." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1052,9 +1052,9 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
         </div>
 
         <div class="filter-bar" id="shortsFilterBar" role="group" aria-label="Language edition filter">
-          <button type="button" class="filter-chip is-active" data-edition="all">Todas (4)</button>
-          <button type="button" class="filter-chip" data-edition="es">Audio Español (2)</button>
-          <button type="button" class="filter-chip" data-edition="en">English Audio (2)</button>
+          <button type="button" class="filter-chip is-active" data-edition="all">Todas (8)</button>
+          <button type="button" class="filter-chip" data-edition="es">Audio Español (4)</button>
+          <button type="button" class="filter-chip" data-edition="en">English Audio (4)</button>
         </div>
       </div>
 

@@ -3,10 +3,56 @@
   "portalUrl": "https://videotutoriales.com/shorts/",
   "shorts": [
     {
+      "slug": "christmas-in-the-wasteland",
+      "issueNumber": "04",
+      "date": "2026-12-14",
+      "featured": true,
+      "universe": "Fallout 4",
+      "resolution": "4K UHD",
+      "image": "assets/img/navidad-en-el-yermo-corto-comic.webp",
+      "trailer": {
+        "youtubeId": "TvftGKrggYw",
+        "duration": "2:30"
+      },
+      "links": {
+        "post": "../posts/navidad-en-el-yermo-corto-y-comic.html",
+        "comicEs": "https://videotutoriales.com/comics/#read/christmas-in-the-wasteland/es/1",
+        "comicEn": "https://videotutoriales.com/comics/#read/christmas-in-the-wasteland/en/1",
+        "nexus": "https://www.nexusmods.com/fallout4/mods/112591",
+        "github": "https://github.com/0utKast/fallout4-christmas-in-the-wasteland"
+      },
+      "es": {
+        "youtubeId": "_HCO8enFc9E",
+        "duration": "6:13",
+        "title": "Navidad en el Yermo",
+        "subtitle": "Cortometraje Animado Completo · Actos I–IV",
+        "synopsis": "Sintoniza la señal invernal de 104.7 MHz en el sótano de Clara Buci, sigue la respuesta en 106.3 MHz hasta la hoguera de Nicolás (Santa Claus) y enciende tres chispas de bondad sin disparar un solo tiro hasta iluminar Diamond City en Nochebuena.",
+        "tags": [
+          "Audio Español",
+          "4K UHD",
+          "6:13",
+          "Fallout 4"
+        ]
+      },
+      "en": {
+        "youtubeId": "TqobAd4nSW0",
+        "duration": "6:28",
+        "title": "Christmas in the Wasteland",
+        "subtitle": "Full Animated Short Film · Acts I–IV",
+        "synopsis": "Tune into Clara Buci's 104.7 MHz winter broadcast, follow a 106.3 MHz reply to Nicholas (Santa Claus) by his hillside fire, and kindle three non-violent sparks of kindness across the Commonwealth before lighting up Diamond City on Christmas Eve.",
+        "tags": [
+          "English Audio",
+          "4K UHD",
+          "6:28",
+          "Fallout 4"
+        ]
+      }
+    },
+    {
       "slug": "vascos-secret",
       "issueNumber": "03",
       "date": "2026-12-09",
-      "featured": true,
+      "featured": false,
       "universe": "Starfield",
       "resolution": "4K UHD",
       "image": "assets/img/vascos-secret.webp",
@@ -18,8 +64,8 @@
         "post": "../posts/el-secreto-de-vasco-corto-y-comic.html",
         "comicEs": "https://videotutoriales.com/comics/#read/vascos-secret/es/1",
         "comicEn": "https://videotutoriales.com/comics/#read/vascos-secret/en/1",
-        "nexus": null,
-        "github": null
+        "nexus": "https://www.nexusmods.com/starfield/mods/19077",
+        "github": "https://github.com/0utKast/starfield-vascos-secret"
       },
       "es": {
         "youtubeId": "xG0sz-8B3Vg",
@@ -141,5 +187,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T06:02:54Z"
+  "updatedAt": "2026-12-15T01:30:58Z"
 }
