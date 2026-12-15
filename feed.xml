@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Videotutorial 4K60: Construir un Copiloto IA de Soporte y Pólizas en Local (SQL + RAG Híbrido + Whisper CUDA + Ollama)</title>
+      <link>https://videotutoriales.com/posts/videotutorial-copiloto-ia-polizas-local.html</link>
+      <guid>https://videotutoriales.com/posts/videotutorial-copiloto-ia-polizas-local.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:05:00 +0000</pubDate>
+      <description>Ya público en YouTube en 4K a 60 fps (20:31, en español): construimos y probamos de extremo a extremo una aplicación web funcional que combina backend determinista en SQLite con confirmación Human-in-the-Loop, RAG híbrido (FTS5 + nomic-embed-text + fusión RRF), entrada de voz local con faster-whisper CUDA y cambio en caliente entre Ollama local (qwen3.5:9b vs. qwen4) y proveedores en la nube.</description>
+    </item>
+    <item>
       <title>Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus)</title>
       <link>https://videotutoriales.com/posts/videotutorial-npc-3d-blender-trellis2-santa-claus.html</link>
       <guid>https://videotutoriales.com/posts/videotutorial-npc-3d-blender-trellis2-santa-claus.html</guid>

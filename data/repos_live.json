@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-15T03:07:02Z",
+  "updatedAt": "2026-12-15T12:06:05Z",
   "count": 29,
   "repos": [
+    {
+      "name": "polizas-ai-mvp",
+      "url": "https://github.com/0utKast/polizas-ai-mvp",
+      "homepage": "",
+      "description": "Asistente Interno de Bitácoras, Pólizas de Servicio, RAG Híbrido (FTS5 + Embeddings) y Voz Local con Whisper",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-15",
+      "topics": []
+    },
     {
       "name": "comics",
       "url": "https://github.com/0utKast/comics",
@@ -19,16 +29,6 @@
         "graphic-novel",
         "open-permissions"
       ]
-    },
-    {
-      "name": "polizas-ai-mvp",
-      "url": "https://github.com/0utKast/polizas-ai-mvp",
-      "homepage": "",
-      "description": "Asistente Interno de Bitácoras, Pólizas de Servicio, RAG Híbrido (FTS5 + Embeddings) y Voz Local con Whisper",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-15",
-      "topics": []
     },
     {
       "name": "fallout4-christmas-in-the-wasteland",

@@ -1,7 +1,81 @@
 {
-  "updatedAt": "2026-12-15T03:07:02Z",
-  "count": 18,
+  "updatedAt": "2026-12-15T12:06:05Z",
+  "count": 19,
   "posts": [
+    {
+      "slug": "videotutorial-copiloto-ia-polizas-local",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T12:05:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/videotutorial-copiloto-ia-polizas-local.webp",
+      "youtube_es": "j_t8zXbIzb4",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Videotutorial 4K60: Construir un Copiloto IA de Soporte y Pólizas en Local (SQL + RAG Híbrido + Whisper CUDA + Ollama)",
+        "summary": "Ya público en YouTube en 4K a 60 fps (20:31, en español): construimos y probamos de extremo a extremo una aplicación web funcional que combina backend determinista en SQLite con confirmación Human-in-the-Loop, RAG híbrido (FTS5 + nomic-embed-text + fusión RRF), entrada de voz local con faster-whisper CUDA y cambio en caliente entre Ollama local (qwen3.5:9b vs. qwen4) y proveedores en la nube.",
+        "tags": [
+          "Videotutorial 4K60",
+          "IA Local",
+          "Ollama",
+          "RAG Híbrido",
+          "SQLite FTS5",
+          "Whisper CUDA",
+          "FastAPI",
+          "Human-in-the-Loop"
+        ]
+      },
+      "en": {
+        "title": "4K60 Video Tutorial (Spanish): Building a Local AI Support & Policy Copilot (SQL + Hybrid RAG + Whisper CUDA + Ollama)",
+        "summary": "Now public on YouTube in 4K60 (20:31, Spanish audio with full open-source code and engineering docs on GitHub): end-to-end engineering build combining deterministic SQLite policy accounting and Human-in-the-Loop log drafts, hybrid RAG (FTS5 + nomic-embed-text + RRF fusion), CUDA-accelerated faster-whisper voice transcription, and live switching between local Ollama models (qwen3.5:9b vs. qwen4) and cloud APIs.",
+        "tags": [
+          "Video Tutorial",
+          "Local AI",
+          "Ollama",
+          "Hybrid RAG",
+          "SQLite FTS5",
+          "Whisper CUDA",
+          "FastAPI",
+          "Human-in-the-Loop"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Videotutorial 4K60 (YouTube ES)",
+          "label_en": "Watch 4K60 Video Tutorial (YouTube ES)",
+          "url": "https://youtu.be/j_t8zXbIzb4",
+          "primary": true
+        },
+        {
+          "label_es": "Código Fuente y Tests en GitHub",
+          "label_en": "Source Code & Tests on GitHub",
+          "url": "https://github.com/0utKast/polizas-ai-mvp"
+        },
+        {
+          "label_es": "Diario de Ingeniería (Decisiones y Bugs)",
+          "label_en": "Engineering Diary (Decisions & Bugs)",
+          "url": "https://github.com/0utKast/polizas-ai-mvp/blob/main/DIARIO_INGENIERIA.md"
+        },
+        {
+          "label_es": "Guía de Traspaso Windows + CUDA",
+          "label_en": "Windows + CUDA Handoff Guide",
+          "url": "https://github.com/0utKast/polizas-ai-mvp/blob/main/HANDOFF_WINDOWS.md"
+        },
+        {
+          "label_es": "Curso Origen: Agentes Locales con Google ADK",
+          "label_en": "Origin Course: Local Agents with Google ADK",
+          "url": "https://www.youtube.com/watch?v=E6S2yg2hpJQ"
+        }
+      ],
+      "url": "posts/videotutorial-copiloto-ia-polizas-local.html",
+      "body_es_html": "<p>Ya puedes ver en abierto en <strong><a href=\"https://youtu.be/j_t8zXbIzb4\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>20:31</code>)</a></strong> el nuevo videotutorial completo donde diseñamos, programamos y verificamos de extremo a extremo un <strong>Asistente Interno de Bitácoras, Control de Pólizas y Copiloto Técnico</strong> ejecutándose íntegramente en local. La idea arquitectónica genérica parte de un comentario en nuestro <a href=\"https://www.youtube.com/watch?v=E6S2yg2hpJQ\" target=\"_blank\" rel=\"noopener noreferrer\">curso de sistemas de agentes locales con Google ADK y Antigravity</a> realizado por alguien que conoce a fondo la estructura interna de su empresa y busca incorporar IA generativa con criterio —un ejemplo claro de por qué readaptar infraestructuras complejas a la era agéntica exige el mismo conocimiento profundo del dominio que ya resultaba decisivo en ciencia de datos—. Todas las empresas, pólizas, saldos, bitácoras y notas de voz mostradas en el proyecto son 100 % ficticias y sintéticas.</p>\n<h3>Qué construimos y verificamos paso a paso</h3>\n<ul>\n<li>*<em>Backend determinista en <code>SQLite</code> y confirmación </em>Human-in-the-Loop<em> (Fase 1):<strong> separamos las cuentas exactas (<code>saldo contable - horas comprometidas en servicios pendientes = saldo proyectado</code>) del razonamiento del LLM para evitar alucinaciones aritméticas o dobles descuentos. El agente redacta cada bitácora técnica como <code>BORRADOR</code>, muestra el impacto exacto en la póliza y bloquea cualquier descuento real e indexación hasta que el asesor pulsa </strong>Confirmar y Descontar</em>*.</li>\n<li><strong>Capa agéntica multi-modelo (<code>OpenAI-compatible</code>) y benchmark en RTX 5070 Ti:</strong> comparación medida entre ejecución en Mac (<code>24 GB</code>) y Windows (<code>RTX 5070 Ti</code> de <code>16 GB VRAM</code> + <code>32 GB RAM</code>). En GPU pura, <code>qwen3.5:9b</code> (<code>5,6 GB</code>) alcanza <strong><code>116,6 tok/s</code></strong> tras <code>2,9 s</code> de carga; frente a un modelo híbrido de gran tamaño como <code>qwen4</code> (<code>36 GB</code>, repartido <code>63 % CPU / 37 % GPU</code> a <code>32,7 tok/s</code> tras <code>37,5 s</code> de carga), con selector en caliente en la interfaz web para alternar también con Gemini, OpenAI u OpenRouter.</li>\n<li><strong>RAG Híbrido integrado sin bases vectoriales externas (Fase 2):</strong> sobre el propio archivo <code>SQLite</code> combinamos búsqueda léxica exacta <code>FTS5</code> (para códigos como <code>CRP20214</code> o <code>NOM157</code> que los <em>embeddings</em> suelen diluir) con similitud coseno de <code>768</code> dimensiones mediante <code>nomic-embed-text</code> y <strong>Fusión por Rango Recíproco (<code>RRF</code>)</strong>, indexando de forma automática únicamente las bitácoras confirmadas (nunca los borradores descartados).</li>\n<li><strong>Voz local acelerada por CUDA con contexto de dominio (Fase 3):</strong> transcripción desde micrófono o archivos <code>.ogg</code>/<code>.wav</code>/<code>.mp3</code> con <code>faster-whisper</code> (<code>float16</code> en RTX 5070 Ti a <strong><code>0,305 s</code></strong> en caliente para <code>10,4 s</code> de audio, frente a <code>2,56 s</code> en CPU), inyectando dinámicamente el catálogo de sistemas, siglas y clientes desde SQLite en <code>initial_prompt</code> y con carga automática de DLLs CUDA y respaldo limpio a <code>cpu/int8</code> en Windows.</li>\n<li><strong>Seis bugs reales de ingeniería resueltos y código abierto (<code>16/16</code> tests en <code>pytest</code>):</strong> documentamos los fallos reales resueltos entre macOS y Windows —timeout <code>0.0.0.0</code> vs. <code>127.0.0.1</code>, respuestas vacías en modelos razonadores tras llamar herramientas, fechas <code>&quot;None&quot;</code> tipadas como texto, decodificación robusta con <code>FFmpeg</code> + <code>PyAV</code>, carga de <code>cuBLAS</code>/<code>cuDNN</code> en Windows y reparto VRAM/RAM— junto a referencias técnicas de O&#x27;Reilly Learning y todo el código fuente abierto en <a href=\"https://github.com/0utKast/polizas-ai-mvp\" target=\"_blank\" rel=\"noopener noreferrer\"><code>0utKast/polizas-ai-mvp</code></a>.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/j_t8zXbIzb4\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>20:31</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, accompanied by complete open-source code, <code>16/16</code> passing tests, and full engineering notes on GitHub)</em> is our end-to-end engineering walkthrough of a <strong>Local Service Log, Policy Control &amp; Technical Support Copilot</strong>. The generic architectural problem stems from a comment on our <a href=\"https://www.youtube.com/watch?v=E6S2yg2hpJQ\" target=\"_blank\" rel=\"noopener noreferrer\">Google ADK &amp; Antigravity local agent systems course</a> written by an engineer with deep insider knowledge of their company&#x27;s internal workflows looking to integrate generative AI sensibly—illustrating why retrofitting complex infrastructures for the agentic AI era demands the same deep domain expertise that proved decisive in data science. Every company, policy, balance, log entry, and voice sample in the repository is 100% synthetic and fictitious.</p>\n<h3>Core Architecture &amp; Verified Engineering Highlights</h3>\n<ul>\n<li><strong>Deterministic <code>SQLite</code> Ledger &amp; Human-in-the-Loop Safeguards (Phase 1):</strong> keeps exact hour arithmetic (<code>accounted balance - committed pending service hours = projected balance</code>) strictly outside the LLM to eliminate math drift or double-counting. The agent drafts structured technical logs as <code>BORRADOR</code>, previews exact policy impact, and withholds balance deduction and RAG indexing until the human advisor clicks <strong>Confirmar y Descontar</strong>.</li>\n<li><strong>Multi-Model <code>OpenAI-compatible</code> Layer &amp; Live RTX 5070 Ti Benchmark:</strong> real measured comparison moving from macOS (<code>24 GB</code> unified memory) to Windows (<code>RTX 5070 Ti 16 GB VRAM</code> + <code>32 GB RAM</code>): <code>qwen3.5:9b</code> (<code>5.6 GB</code>, <code>100% GPU</code>) sustains <strong><code>116.6 tok/s</code></strong> after a <code>2.9 s</code> load, versus <code>qwen4</code> (<code>36 GB</code> split <code>63% CPU / 37% GPU</code> at <code>32.7 tok/s</code>, <code>37.5 s</code> load), with hot-swapping in the web UI across Ollama, Gemini, OpenAI, and OpenRouter.</li>\n<li><strong>Self-Contained Hybrid RAG Inside <code>SQLite</code> (Phase 2):</strong> pairs exact <code>FTS5</code> lexical matching (essential for verbatim error codes like <code>CRP20214</code> or <code>NOM157</code>) with <code>768</code>-dimension <code>nomic-embed-text</code> dense embeddings fused via <strong>Reciprocal Rank Fusion (<code>RRF</code>)</strong>, automatically indexing only confirmed service logs while isolating unapproved drafts.</li>\n<li><strong>CUDA-Accelerated Local Voice Transcription (<code>faster-whisper</code> Phase 3):</strong> accepts live microphone capture or <code>.ogg</code>/<code>.wav</code>/<code>.mp3</code> uploads using <code>float16</code> on RTX 5070 Ti (<strong><code>0.305 s</code></strong> warm GPU latency for <code>10.4 s</code> of audio vs <code>2.56 s</code> CPU), seeded with a dynamic SQLite-backed domain glossary (<code>initial_prompt</code>) plus automated Windows <code>cuBLAS</code>/<code>cuDNN</code> DLL registration and clean <code>cpu/int8</code> fallback.</li>\n<li><strong>Six Real Cross-Platform Bugs Solved &amp; Full Source Open (<code>16/16</code> <code>pytest</code> suite):</strong> covers every real failure resolved across macOS and Windows—<code>0.0.0.0</code> vs. <code>127.0.0.1</code> loopback timeouts, empty post-tool replies in reasoning models, <code>&quot;None&quot;</code> string dates from tool calls, resilient <code>FFmpeg</code>/<code>PyAV</code> decoding, Windows CUDA library resolution, and VRAM/RAM model splitting—alongside O&#x27;Reilly Learning technical citations in <a href=\"https://github.com/0utKast/polizas-ai-mvp\" target=\"_blank\" rel=\"noopener noreferrer\"><code>0utKast/polizas-ai-mvp</code></a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "videotutorial-npc-3d-blender-trellis2-santa-claus",
       "date": "2026-12-14",

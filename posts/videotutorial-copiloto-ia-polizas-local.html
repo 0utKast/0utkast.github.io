@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Videotutorial 4K60: Construir un Copiloto IA de Soporte y Pólizas en Local (SQL + RAG Híbrido + Whisper CUDA + Ollama) — 0utKast Dispatch</title>
+  <meta name="description" content="Ya público en YouTube en 4K a 60 fps (20:31, en español): construimos y probamos de extremo a extremo una aplicación web funcional que combina backend determinista en SQLite con confirmación Human-in-the-Loop, RAG híbrido (FTS5 + nomic-embed-text + fusión RRF), entrada de voz local con faster-whisper CUDA y cambio en caliente entre Ollama local (qwen3.5:9b vs. qwen4) y proveedores en la nube." />
+  <meta property="og:title" content="Videotutorial 4K60: Construir un Copiloto IA de Soporte y Pólizas en Local (SQL + RAG Híbrido + Whisper CUDA + Ollama)" />
+  <meta property="og:description" content="Ya público en YouTube en 4K a 60 fps (20:31, en español): construimos y probamos de extremo a extremo una aplicación web funcional que combina backend determinista en SQLite con confirmación Human-in-the-Loop, RAG híbrido (FTS5 + nomic-embed-text + fusión RRF), entrada de voz local con faster-whisper CUDA y cambio en caliente entre Ollama local (qwen3.5:9b vs. qwen4) y proveedores en la nube." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/videotutorial-copiloto-ia-polizas-local.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-15" data-es="15/12/2026" data-en="Dec 15, 2026">15/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Videotutorial 4K60: Construir un Copiloto IA de Soporte y Pólizas en Local (SQL + RAG Híbrido + Whisper CUDA + Ollama)</h1>
+      <h1 class="article-headline lang-en" hidden>4K60 Video Tutorial (Spanish): Building a Local AI Support &amp; Policy Copilot (SQL + Hybrid RAG + Whisper CUDA + Ollama)</h1>
+
+      <p class="article-deck lang-es">Ya público en YouTube en 4K a 60 fps (20:31, en español): construimos y probamos de extremo a extremo una aplicación web funcional que combina backend determinista en SQLite con confirmación Human-in-the-Loop, RAG híbrido (FTS5 + nomic-embed-text + fusión RRF), entrada de voz local con faster-whisper CUDA y cambio en caliente entre Ollama local (qwen3.5:9b vs. qwen4) y proveedores en la nube.</p>
+      <p class="article-deck lang-en" hidden>Now public on YouTube in 4K60 (20:31, Spanish audio with full open-source code and engineering docs on GitHub): end-to-end engineering build combining deterministic SQLite policy accounting and Human-in-the-Loop log drafts, hybrid RAG (FTS5 + nomic-embed-text + RRF fusion), CUDA-accelerated faster-whisper voice transcription, and live switching between local Ollama models (qwen3.5:9b vs. qwen4) and cloud APIs.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/videotutorial-copiloto-ia-polizas-local.webp" alt="Videotutorial 4K60: Construir un Copiloto IA de Soporte y Pólizas en Local (SQL + RAG Híbrido + Whisper CUDA + Ollama)" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/j_t8zXbIzb4" target="_blank" rel="noopener noreferrer">Ver Videotutorial 4K60 (YouTube ES) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/polizas-ai-mvp" target="_blank" rel="noopener noreferrer">Código Fuente y Tests en GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/polizas-ai-mvp/blob/main/DIARIO_INGENIERIA.md" target="_blank" rel="noopener noreferrer">Diario de Ingeniería (Decisiones y Bugs) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/polizas-ai-mvp/blob/main/HANDOFF_WINDOWS.md" target="_blank" rel="noopener noreferrer">Guía de Traspaso Windows + CUDA ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/watch?v=E6S2yg2hpJQ" target="_blank" rel="noopener noreferrer">Curso Origen: Agentes Locales con Google ADK ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/j_t8zXbIzb4" target="_blank" rel="noopener noreferrer">Watch 4K60 Video Tutorial (YouTube ES) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/polizas-ai-mvp" target="_blank" rel="noopener noreferrer">Source Code &amp; Tests on GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/polizas-ai-mvp/blob/main/DIARIO_INGENIERIA.md" target="_blank" rel="noopener noreferrer">Engineering Diary (Decisions &amp; Bugs) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/polizas-ai-mvp/blob/main/HANDOFF_WINDOWS.md" target="_blank" rel="noopener noreferrer">Windows + CUDA Handoff Guide ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/watch?v=E6S2yg2hpJQ" target="_blank" rel="noopener noreferrer">Origin Course: Local Agents with Google ADK ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya puedes ver en abierto en <strong><a href="https://youtu.be/j_t8zXbIzb4" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>20:31</code>)</a></strong> el nuevo videotutorial completo donde diseñamos, programamos y verificamos de extremo a extremo un <strong>Asistente Interno de Bitácoras, Control de Pólizas y Copiloto Técnico</strong> ejecutándose íntegramente en local. La idea arquitectónica genérica parte de un comentario en nuestro <a href="https://www.youtube.com/watch?v=E6S2yg2hpJQ" target="_blank" rel="noopener noreferrer">curso de sistemas de agentes locales con Google ADK y Antigravity</a> realizado por alguien que conoce a fondo la estructura interna de su empresa y busca incorporar IA generativa con criterio —un ejemplo claro de por qué readaptar infraestructuras complejas a la era agéntica exige el mismo conocimiento profundo del dominio que ya resultaba decisivo en ciencia de datos—. Todas las empresas, pólizas, saldos, bitácoras y notas de voz mostradas en el proyecto son 100 % ficticias y sintéticas.</p>
+<h3>Qué construimos y verificamos paso a paso</h3>
+<ul>
+<li>*<em>Backend determinista en <code>SQLite</code> y confirmación </em>Human-in-the-Loop<em> (Fase 1):<strong> separamos las cuentas exactas (<code>saldo contable - horas comprometidas en servicios pendientes = saldo proyectado</code>) del razonamiento del LLM para evitar alucinaciones aritméticas o dobles descuentos. El agente redacta cada bitácora técnica como <code>BORRADOR</code>, muestra el impacto exacto en la póliza y bloquea cualquier descuento real e indexación hasta que el asesor pulsa </strong>Confirmar y Descontar</em>*.</li>
+<li><strong>Capa agéntica multi-modelo (<code>OpenAI-compatible</code>) y benchmark en RTX 5070 Ti:</strong> comparación medida entre ejecución en Mac (<code>24 GB</code>) y Windows (<code>RTX 5070 Ti</code> de <code>16 GB VRAM</code> + <code>32 GB RAM</code>). En GPU pura, <code>qwen3.5:9b</code> (<code>5,6 GB</code>) alcanza <strong><code>116,6 tok/s</code></strong> tras <code>2,9 s</code> de carga; frente a un modelo híbrido de gran tamaño como <code>qwen4</code> (<code>36 GB</code>, repartido <code>63 % CPU / 37 % GPU</code> a <code>32,7 tok/s</code> tras <code>37,5 s</code> de carga), con selector en caliente en la interfaz web para alternar también con Gemini, OpenAI u OpenRouter.</li>
+<li><strong>RAG Híbrido integrado sin bases vectoriales externas (Fase 2):</strong> sobre el propio archivo <code>SQLite</code> combinamos búsqueda léxica exacta <code>FTS5</code> (para códigos como <code>CRP20214</code> o <code>NOM157</code> que los <em>embeddings</em> suelen diluir) con similitud coseno de <code>768</code> dimensiones mediante <code>nomic-embed-text</code> y <strong>Fusión por Rango Recíproco (<code>RRF</code>)</strong>, indexando de forma automática únicamente las bitácoras confirmadas (nunca los borradores descartados).</li>
+<li><strong>Voz local acelerada por CUDA con contexto de dominio (Fase 3):</strong> transcripción desde micrófono o archivos <code>.ogg</code>/<code>.wav</code>/<code>.mp3</code> con <code>faster-whisper</code> (<code>float16</code> en RTX 5070 Ti a <strong><code>0,305 s</code></strong> en caliente para <code>10,4 s</code> de audio, frente a <code>2,56 s</code> en CPU), inyectando dinámicamente el catálogo de sistemas, siglas y clientes desde SQLite en <code>initial_prompt</code> y con carga automática de DLLs CUDA y respaldo limpio a <code>cpu/int8</code> en Windows.</li>
+<li><strong>Seis bugs reales de ingeniería resueltos y código abierto (<code>16/16</code> tests en <code>pytest</code>):</strong> documentamos los fallos reales resueltos entre macOS y Windows —timeout <code>0.0.0.0</code> vs. <code>127.0.0.1</code>, respuestas vacías en modelos razonadores tras llamar herramientas, fechas <code>&quot;None&quot;</code> tipadas como texto, decodificación robusta con <code>FFmpeg</code> + <code>PyAV</code>, carga de <code>cuBLAS</code>/<code>cuDNN</code> en Windows y reparto VRAM/RAM— junto a referencias técnicas de O&#x27;Reilly Learning y todo el código fuente abierto en <a href="https://github.com/0utKast/polizas-ai-mvp" target="_blank" rel="noopener noreferrer"><code>0utKast/polizas-ai-mvp</code></a>.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/j_t8zXbIzb4" title="Videotutorial 4K60: Construir un Copiloto IA de Soporte y Pólizas en Local (SQL + RAG Híbrido + Whisper CUDA + Ollama)" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now public on <strong><a href="https://youtu.be/j_t8zXbIzb4" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>20:31</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, accompanied by complete open-source code, <code>16/16</code> passing tests, and full engineering notes on GitHub)</em> is our end-to-end engineering walkthrough of a <strong>Local Service Log, Policy Control &amp; Technical Support Copilot</strong>. The generic architectural problem stems from a comment on our <a href="https://www.youtube.com/watch?v=E6S2yg2hpJQ" target="_blank" rel="noopener noreferrer">Google ADK &amp; Antigravity local agent systems course</a> written by an engineer with deep insider knowledge of their company&#x27;s internal workflows looking to integrate generative AI sensibly—illustrating why retrofitting complex infrastructures for the agentic AI era demands the same deep domain expertise that proved decisive in data science. Every company, policy, balance, log entry, and voice sample in the repository is 100% synthetic and fictitious.</p>
+<h3>Core Architecture &amp; Verified Engineering Highlights</h3>
+<ul>
+<li><strong>Deterministic <code>SQLite</code> Ledger &amp; Human-in-the-Loop Safeguards (Phase 1):</strong> keeps exact hour arithmetic (<code>accounted balance - committed pending service hours = projected balance</code>) strictly outside the LLM to eliminate math drift or double-counting. The agent drafts structured technical logs as <code>BORRADOR</code>, previews exact policy impact, and withholds balance deduction and RAG indexing until the human advisor clicks <strong>Confirmar y Descontar</strong>.</li>
+<li><strong>Multi-Model <code>OpenAI-compatible</code> Layer &amp; Live RTX 5070 Ti Benchmark:</strong> real measured comparison moving from macOS (<code>24 GB</code> unified memory) to Windows (<code>RTX 5070 Ti 16 GB VRAM</code> + <code>32 GB RAM</code>): <code>qwen3.5:9b</code> (<code>5.6 GB</code>, <code>100% GPU</code>) sustains <strong><code>116.6 tok/s</code></strong> after a <code>2.9 s</code> load, versus <code>qwen4</code> (<code>36 GB</code> split <code>63% CPU / 37% GPU</code> at <code>32.7 tok/s</code>, <code>37.5 s</code> load), with hot-swapping in the web UI across Ollama, Gemini, OpenAI, and OpenRouter.</li>
+<li><strong>Self-Contained Hybrid RAG Inside <code>SQLite</code> (Phase 2):</strong> pairs exact <code>FTS5</code> lexical matching (essential for verbatim error codes like <code>CRP20214</code> or <code>NOM157</code>) with <code>768</code>-dimension <code>nomic-embed-text</code> dense embeddings fused via <strong>Reciprocal Rank Fusion (<code>RRF</code>)</strong>, automatically indexing only confirmed service logs while isolating unapproved drafts.</li>
+<li><strong>CUDA-Accelerated Local Voice Transcription (<code>faster-whisper</code> Phase 3):</strong> accepts live microphone capture or <code>.ogg</code>/<code>.wav</code>/<code>.mp3</code> uploads using <code>float16</code> on RTX 5070 Ti (<strong><code>0.305 s</code></strong> warm GPU latency for <code>10.4 s</code> of audio vs <code>2.56 s</code> CPU), seeded with a dynamic SQLite-backed domain glossary (<code>initial_prompt</code>) plus automated Windows <code>cuBLAS</code>/<code>cuDNN</code> DLL registration and clean <code>cpu/int8</code> fallback.</li>
+<li><strong>Six Real Cross-Platform Bugs Solved &amp; Full Source Open (<code>16/16</code> <code>pytest</code> suite):</strong> covers every real failure resolved across macOS and Windows—<code>0.0.0.0</code> vs. <code>127.0.0.1</code> loopback timeouts, empty post-tool replies in reasoning models, <code>&quot;None&quot;</code> string dates from tool calls, resilient <code>FFmpeg</code>/<code>PyAV</code> decoding, Windows CUDA library resolution, and VRAM/RAM model splitting—alongside O&#x27;Reilly Learning technical citations in <a href="https://github.com/0utKast/polizas-ai-mvp" target="_blank" rel="noopener noreferrer"><code>0utKast/polizas-ai-mvp</code></a>.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="videotutorial-npc-3d-blender-trellis2-santa-claus.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Videotutorial 4K60: De la Idea e Imagen al Render 3D en Blender y al NPC Jugable en Juegos (Caso Santa Claus)</strong><strong class="lang-en" hidden>4K60 Video Tutorial (Spanish): From Concept Image to Blender 3D Render and Modular Playable Game NPC (Santa Claus Case Study)</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:videotutorial-copiloto-ia-polizas-local" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+</body>
+</html>
