@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T01:30:58Z",
+  "updatedAt": "2026-12-15T01:31:17Z",
   "count": 29,
   "repos": [
+    {
+      "name": "comics",
+      "url": "https://github.com/0utKast/comics",
+      "homepage": "",
+      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-15",
+      "topics": [
+        "bilingual",
+        "comic-reader",
+        "comics",
+        "cyberpunk2077",
+        "github-pages",
+        "graphic-novel",
+        "open-permissions"
+      ]
+    },
     {
       "name": "polizas-ai-mvp",
       "url": "https://github.com/0utKast/polizas-ai-mvp",
@@ -127,24 +145,6 @@
         "local-ai",
         "ollama",
         "rag"
-      ]
-    },
-    {
-      "name": "comics",
-      "url": "https://github.com/0utKast/comics",
-      "homepage": "",
-      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-09",
-      "topics": [
-        "bilingual",
-        "comic-reader",
-        "comics",
-        "cyberpunk2077",
-        "github-pages",
-        "graphic-novel",
-        "open-permissions"
       ]
     },
     {
