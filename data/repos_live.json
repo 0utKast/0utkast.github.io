@@ -1,14 +1,43 @@
 {
-  "updatedAt": "2026-12-15T12:06:30Z",
+  "updatedAt": "2026-12-16T02:46:16Z",
   "count": 29,
   "repos": [
+    {
+      "name": "fallout4-lucy-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
+      "homepage": "",
+      "description": "Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-16",
+      "topics": [
+        "ai-companion",
+        "fallout-4-mod",
+        "fallout4",
+        "generative-ai",
+        "kokoro-tts",
+        "local-ai",
+        "ollama",
+        "rag"
+      ]
+    },
+    {
+      "name": "fallout4-piper-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
+      "homepage": "",
+      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-16",
+      "topics": []
+    },
     {
       "name": "polizas-ai-mvp",
       "url": "https://github.com/0utKast/polizas-ai-mvp",
       "homepage": "",
       "description": "Asistente Interno de Bitácoras, Pólizas de Servicio, RAG Híbrido (FTS5 + Embeddings) y Voz Local con Whisper",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "pushedAt": "2026-12-15",
       "topics": []
     },
@@ -41,16 +70,6 @@
       "topics": []
     },
     {
-      "name": "fallout4-piper-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
-      "homepage": "",
-      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-12",
-      "topics": []
-    },
-    {
       "name": "local-ai-video-studio-benchmark",
       "url": "https://github.com/0utKast/local-ai-video-studio-benchmark",
       "homepage": "",
@@ -66,7 +85,7 @@
       "homepage": "https://videotutoriales.com/",
       "description": "GraviQwen 4: Agente local 100% offline con Qwen 4 MoE (35B/3B), diffs reversibles, aprobacion PowerShell, multimodalidad y telemetria en vivo",
       "language": "Python",
-      "stars": 3,
+      "stars": 4,
       "pushedAt": "2026-12-11",
       "topics": [
         "ai-agents",
@@ -126,25 +145,6 @@
         "open-permissions",
         "redscript",
         "tweakxl"
-      ]
-    },
-    {
-      "name": "fallout4-lucy-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
-      "homepage": "",
-      "description": "Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-09",
-      "topics": [
-        "ai-companion",
-        "fallout-4-mod",
-        "fallout4",
-        "generative-ai",
-        "kokoro-tts",
-        "local-ai",
-        "ollama",
-        "rag"
       ]
     },
     {
