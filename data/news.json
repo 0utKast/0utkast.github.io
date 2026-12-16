@@ -1,7 +1,138 @@
 {
-  "updatedAt": "2026-12-16T02:46:16Z",
-  "count": 19,
+  "updatedAt": "2026-12-16T07:32:11Z",
+  "count": 20,
   "posts": [
+    {
+      "slug": "sistemas-liquidos-modelos-decision-gemini-decision-2",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T07:30:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/sistemas-liquidos-modelos-decision-gemini-decision-2.webp",
+      "youtube_es": "jY4kyQp609U",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "«Be Water, My Friend»: Por qué el Software ha dejado de ser estático (Agentes y Sistemas)",
+        "summary": "Ya público en YouTube en 4K a 60 fps (24:05, en español): analizamos el cambio de paradigma hacia arquitecturas líquidas en constante evolución junto a especialistas apoyados por agentes, fuentes técnicas de autoridad (O'Reilly MCP y Unreal Engine) y el estudio técnico completo de los modelos de decisión Tipo 1 / Sistema 1 (Gemini Decision 2, Jev, pesos abiertos, 4 vías en local y cascadas calibradas Sistema 1 + Sistema 2).",
+        "tags": [
+          "Software Líquido",
+          "Agentes de IA",
+          "Gemini Decision 2",
+          "Sistema 1 y Sistema 2",
+          "Modelos de Decisión",
+          "MCP",
+          "O'Reilly Learning",
+          "IA Local",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "\"Be Water, My Friend\": Why Software Is No Longer Static (Agents & Systems)",
+        "summary": "Now public on YouTube in 4K at 60 fps (24:05, Spanish narration): a deep dive into liquid software architectures built for daily mutation by domain experts augmented with AI agents, anchored in authoritative sources (O'Reilly via MCP and Unreal Engine docs) and illustrated through a complete technical study of System 1 / Type 1 decision models (Gemini Decision 2, Jev, open-weights families, 4 local/edge paths, and calibrated System 1 + System 2 cascades).",
+        "tags": [
+          "Liquid Software",
+          "AI Agents",
+          "Gemini Decision 2",
+          "System 1 vs System 2",
+          "Decision Models",
+          "MCP",
+          "O'Reilly Learning",
+          "Local AI",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Videotutorial 4K60 (YouTube ES)",
+          "label_en": "Watch 4K60 Video Tutorial (YouTube ES)",
+          "url": "https://youtu.be/jY4kyQp609U",
+          "primary": true
+        },
+        {
+          "label_es": "Google Blog — Gemini Decision 2",
+          "label_en": "Google Blog — Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "label_es": "Artificial Analysis — Decision Index",
+          "label_en": "Artificial Analysis — Decision Index",
+          "url": "https://artificialanalysis.ai/"
+        },
+        {
+          "label_es": "TypeSafe AI (Jev) — System One & RLCD",
+          "label_en": "TypeSafe AI (Jev) — System One & RLCD",
+          "url": "https://jevai.net/"
+        },
+        {
+          "label_es": "Google AI for Developers (Decisions API / MediaPipe)",
+          "label_en": "Google AI for Developers (Decisions API / MediaPipe)",
+          "url": "https://ai.google.dev/"
+        },
+        {
+          "label_es": "Documentación Oficial de Unreal Engine",
+          "label_en": "Unreal Engine Official Documentation",
+          "url": "https://dev.epicgames.com/documentation/"
+        },
+        {
+          "label_es": "O'Reilly: AI Engineering (Chip Huyen)",
+          "label_en": "O'Reilly: AI Engineering (Chip Huyen)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098166298/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Architecture for Flow (Susanne Kaiser)",
+          "label_en": "O'Reilly: Architecture for Flow (Susanne Kaiser)",
+          "url": "https://learning.oreilly.com/library/view/-/9780137392759/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Generative AI Design Patterns (Lakshmanan & Hapke)",
+          "label_en": "O'Reilly: Generative AI Design Patterns (Lakshmanan & Hapke)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341622654/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: An Illustrated Guide to AI Agents (Grootendorst & Alammar)",
+          "label_en": "O'Reilly: An Illustrated Guide to AI Agents (Grootendorst & Alammar)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341662681/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: AI Agents with MCP (Kyle Stratis)",
+          "label_en": "O'Reilly: AI Agents with MCP (Kyle Stratis)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341639546/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Evals for AI Engineers (Shankar & Husain)",
+          "label_en": "O'Reilly: Evals for AI Engineers (Shankar & Husain)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341660717/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: AI-Native Software Engineering (Alfonso Graziano)",
+          "label_en": "O'Reilly: AI-Native Software Engineering (Alfonso Graziano)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572352530/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Agentic Engineering (Addy Osmani)",
+          "label_en": "O'Reilly: Agentic Engineering (Addy Osmani)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572392291/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Scaling AI Adoption in Engineering (Peter Bell)",
+          "label_en": "O'Reilly: Scaling AI Adoption in Engineering (Peter Bell)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572246563/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Self-Hosted AI (Chris Brousseau)",
+          "label_en": "O'Reilly: Self-Hosted AI (Chris Brousseau)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572423391/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/sistemas-liquidos-modelos-decision-gemini-decision-2.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/jY4kyQp609U\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>24:05</code>)</a></strong> el nuevo análisis técnico donde desmontamos el mito simplista de que «la IA lo hace todo» y explicamos por qué la ingeniería de software ha dejado de producir piezas estáticas cerradas para convertirse en un <strong>ecosistema líquido en mutación diaria</strong>. Para ilustrar con rigor esa velocidad de cambio, recorremos de principio a fin la nueva oleada de <strong>modelos de decisión (Sistema 1 / Tipo 1)</strong> con <strong><code>Gemini Decision 2</code></strong>, sus competidores propietarios, las familias de pesos abiertos y su despliegue real en local y <em>edge</em>.</p>\n<h3>Qué analizamos en el vídeo y fuentes de referencia</h3>\n<ul>\n<li><strong>Dos principios para equipos técnicos en 2026:</strong> por qué el trabajo complejo ya es inviable sin el apoyo continuo de agentes de IA, pero al mismo tiempo esos agentes sin un especialista veterano que conozca a fondo su nicho apenas aportan criterio arquitectónico (humanos «vitaminados»), junto a la transición hacia sistemas líquidos bajo la máxima <em>«Be water, my friend»</em> (apoyada en obras de O&#x27;Reilly como <em>Architecture for Flow</em>, <em>Scaling AI Adoption in Engineering</em>, <em>AI-Native Software Engineering</em> y <em>Agentic Engineering</em>).</li>\n<li><strong>Vigilancia continua frente al ruido de redes:</strong> cómo usar agentes en una doble vía —ejecutar adaptaciones rápidas y monitorizar novedades reales— desconectando del sensacionalismo de las redes para conectar directamente los flujos de trabajo a centros de conocimiento de autoridad, como <strong>O&#x27;Reilly Learning vía MCP</strong> (<em>AI Agents with MCP</em>) y la <strong>documentación y tutoriales oficiales de Unreal Engine</strong>, además de <em>Artificial Analysis</em> y los blogs de ingeniería de los propios laboratorios.</li>\n<li><strong>Sistema 1 frente a Sistema 2 en IA:</strong> partiendo del mismo tronco <em>Transformer</em> (o arquitecturas híbridas como Gemma 4, Qwen o ModernBERT), los modelos de Tipo 1 eliminan por completo la fase secuencial de <em>decode</em> token a token y devuelven en un único <em>forward pass</em> primitivas tipadas (<code>noul</code>, <code>choice</code>, <code>score</code>) calibradas probabilísticamente mediante <strong>RLCD</strong> y <em>Brier score</em> (diferenciando claramente esta vía práctica para APIs y agentes de los modelos del mundo <em>JEPA</em> de Yann LeCun).</li>\n<li><strong><code>Gemini Decision 2</code> y el mapa completo de variantes:</strong> evolución desde el pionero <strong>Jev</strong> (septiembre de 2026, TypeSafe AI) hasta <strong>Gemini Decision 1</strong> y <strong>Gemini Decision 2</strong> (diciembre de 2026, &gt;30.000 millones de decisiones procesadas, <strong>79 puntos</strong> en el <em>Artificial Analysis Decision Index</em>, <strong>120–170 ms</strong>, ventana multimodal de <strong>256K tokens</strong>, hasta <strong>1.000 preguntas por llamada</strong> a <strong>$0.10 / 1M entrada y $0 salida</strong>), junto a APIs propietarias (<code>GPT-6 Luna</code>, <code>Drex Max v1.1/v2</code>, <code>Span-02/03</code>) y pesos abiertos (<code>Nemotron 3.5 Decision</code>, <code>Perplexity Decider</code>, <code>Mammoth 27B</code>, <code>H2O-Lightning 31B/4B</code>, <code>Karpo-Decision-31B</code>, <code>GLiDE</code>, <code>Laya</code>, <code>Liquid d1/d3</code> y <code>dgem</code>).</li>\n<li>*<em>Cuatro vías reales en local/</em>edge<em> y seis casos de uso en cascada:</em><em> explicación de por qué fallan muchos modelos de Tipo 1 en <code>Ollama</code> o <code>llama.cpp</code> GGUF estándar (</em>Self-Hosted AI<em>), las 4 rutas sólidas de producción (GPU propia con PyTorch/<code>transformers</code>/<code>vLLM</code>, CPU ligera, </em>on-device<em> con <strong>MediaPipe Decision Maker <code>.litertlm</code></strong> y <strong>Android ML Kit Decisions API / Gemini Nano 4</strong>, y <code>dgem</code>/</em>logits<em>) y la arquitectura en cascada <strong>Sistema 1 (reflejo) + Sistema 2 (razonamiento)</strong> con bandas calibradas (<code>p &gt;= 0.90</code>, <code>0.50 &lt; p &lt; 0.90</code> y <code>p &lt;= 0.50</code>) para enrutamiento, </em>guardrails<em> masivos, auditoría documental, </em>Computer Use<em>, sustitución de </em>LLM-as-a-Judge<em> y escalado </em>Human-in-the-Loop*.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/jY4kyQp609U\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>24:05</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, paired with full technical references and 10 O&#x27;Reilly Learning sources)</em> is our new technical deep dive dismantling the simplistic &quot;AI does everything&quot; myth and explaining why software engineering has shifted from static, finished deliverables to <strong>liquid ecosystems mutating day by day</strong>. To ground this pace of change in concrete engineering, the tutorial provides a complete technical study of <strong>System 1 / Type 1 decision models</strong>, featuring <strong><code>Gemini Decision 2</code></strong>, proprietary and open-weight alternatives, four real local/edge deployment paths, and calibrated <strong>System 1 + System 2</strong> cascades.</p>\n<h3>Technical Breakdown &amp; Authoritative Sources</h3>\n<ul>\n<li><strong>Two Principles for Modern Engineering Teams:</strong> why complex engineering is no longer competitive without continuous AI agent support—yet agents without deep niche specialists deliver very little (&quot;augmented specialists&quot;)—paired with adopting liquid architectures under <em>&quot;Be water, my friend&quot;</em> (referencing O&#x27;Reilly titles <em>Architecture for Flow</em>, <em>Scaling AI Adoption in Engineering</em>, <em>AI-Native Software Engineering</em>, and <em>Agentic Engineering</em>).</li>\n<li><strong>Replacing Social Media Noise with Authoritative Monitoring:</strong> structuring agents along a dual track—executing fast adaptations while systematically monitoring real breakthroughs—by connecting directly to canonical engineering hubs such as <strong>O&#x27;Reilly Learning via MCP</strong> (<em>AI Agents with MCP</em>), <strong>Unreal Engine&#x27;s official documentation and tutorials</strong>, <em>Artificial Analysis</em>, and primary lab specifications.</li>\n<li><strong>System 1 vs. System 2 in AI:</strong> sharing the same Transformer or hybrid backbone (such as Gemma 4, Qwen, or ModernBERT), Type 1 decision models eliminate sequential token-by-token <em>decode</em> entirely, running a single forward pass over a shared <em>prefill</em> to emit strictly typed primitives (<code>noul</code>, <code>choice</code>, <code>score</code>) calibrated via <strong>RLCD</strong> and <em>Brier score</em> (distinct from Yann LeCun&#x27;s <em>JEPA</em> world-model line).</li>\n<li><strong><code>Gemini Decision 2</code> &amp; Ecosystem Landscape:</strong> tracing the rapid evolution from <strong>Jev</strong> (September 2026, TypeSafe AI) through <strong>Gemini Decision 1</strong> to <strong>Gemini Decision 2</strong> (December 2026, &gt;30B processed decisions, <strong>79</strong> on the <em>Artificial Analysis Decision Index</em>, <strong>120–170 ms</strong> end-to-end latency, <strong>256K</strong> multimodal context, up to <strong>1,000 questions per request</strong> at <strong>$0.10 / 1M input tokens and $0 output</strong>), alongside proprietary endpoints (<code>GPT-6 Luna</code>, <code>Drex Max v1.1/v2</code>, <code>Span-02/03</code>) and open-weights models (<code>Nemotron 3.5 Decision</code>, <code>Perplexity Decider</code>, <code>Mammoth 27B</code>, <code>H2O-Lightning 31B/4B</code>, <code>Karpo-Decision-31B</code>, <code>GLiDE</code>, <code>Laya</code>, <code>Liquid d1/d3</code>, and <code>dgem</code>).</li>\n<li><strong>Four Local/Edge Deployment Paths &amp; Six Production Cascade Patterns:</strong> why standard GGUF runners (<code>Ollama</code> / <code>llama.cpp</code>) cannot directly execute many custom readout heads (<em>Self-Hosted AI</em>), the four production local routes (dedicated GPU via PyTorch/<code>transformers</code>/<code>vLLM</code>, lightweight CPU microservices, <em>on-device</em> via <strong>MediaPipe Decision Maker <code>.litertlm</code></strong> and <strong>Android ML Kit Decisions API / Gemini Nano 4</strong>, and <code>dgem</code>/direct <em>logits</em>), and calibrated <strong>System 1 + System 2</strong> cascades (<code>p &gt;= 0.90</code>, <code>0.50 &lt; p &lt; 0.90</code>, <code>p &lt;= 0.50</code>) across routing, massive <em>guardrails</em>, long-document triage, <em>Computer Use</em> visual verification, RAG/<em>LLM-as-a-Judge</em> replacement, and <em>Human-in-the-Loop</em> escalation.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "videotutorial-copiloto-ia-polizas-local",
       "date": "2026-12-15",
