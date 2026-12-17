@@ -1,7 +1,72 @@
 {
-  "updatedAt": "2026-12-16T17:45:41Z",
-  "count": 20,
+  "updatedAt": "2026-12-17T04:36:14Z",
+  "count": 21,
   "posts": [
+    {
+      "slug": "la-central-agent-native-webmcp-llms-txt",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T04:45:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/la-central-webmcp-agent-native.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "La Central entra en modo Agent-Native: añadimos soporte experimental WebMCP y el índice /llms.txt",
+        "summary": "Siguiendo el debate abierto por Vercel sobre WebMCP, dotamos a videotutoriales.com de una capa experimental de solo lectura vía document.modelContext (6 herramientas MCP tipadas) junto a un índice automático /llms.txt para agentes CLI y modelos locales como GraviQwen 4, sin backend ni impacto para visitantes.",
+        "tags": [
+          "WebMCP",
+          "llms.txt",
+          "Agentes IA",
+          "MCP",
+          "GitHub Pages",
+          "Estándares Web"
+        ]
+      },
+      "en": {
+        "title": "La Central Goes Agent-Native: Experimental WebMCP Tools and Auto-Generated /llms.txt Now Live",
+        "summary": "Inspired by Vercel's WebMCP engineering breakdown, videotutoriales.com now exposes 6 read-only structured tools through browser-native document.modelContext alongside an auto-built /llms.txt Markdown index for HTTP, CLI, and local agents like GraviQwen 4—100% static and zero-overhead for human visitors.",
+        "tags": [
+          "WebMCP",
+          "llms.txt",
+          "AI Agents",
+          "MCP",
+          "GitHub Pages",
+          "Web Standards"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver índice /llms.txt",
+          "label_en": "Inspect /llms.txt Index",
+          "url": "https://videotutoriales.com/llms.txt",
+          "primary": true
+        },
+        {
+          "label_es": "Código WebMCP (js/webmcp.js)",
+          "label_en": "WebMCP Source (js/webmcp.js)",
+          "url": "https://github.com/0utKast/0utkast.github.io/blob/master/js/webmcp.js"
+        },
+        {
+          "label_es": "Artículo de referencia en Vercel",
+          "label_en": "Reference Article on Vercel",
+          "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp"
+        },
+        {
+          "label_es": "Repositorio de La Central (GitHub)",
+          "label_en": "La Central Repository (GitHub)",
+          "url": "https://github.com/0utKast/0utkast.github.io"
+        }
+      ],
+      "url": "posts/la-central-agent-native-webmcp-llms-txt.html",
+      "body_es_html": "<p>A raíz de analizar en profundidad la propuesta publicada por Vercel (<a href=\"https://vercel.com/blog/making-the-web-agent-native-with-webmcp\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Making the web agent-native with WebMCP</em></a>), hemos decidido convertir <strong>La Central (<a href=\"https://videotutoriales.com/\"><code>https://videotutoriales.com/</code></a>)</strong> en un <strong>laboratorio vivo de investigación sobre cómo readaptar sitios web para la era de los agentes de IA</strong>.</p>\n<h3>Por qué añadir WebMCP sin riesgos hoy</h3>\n<p>Aunque <strong>WebMCP</strong> (<code>W3C Web Machine Learning Community Group</code>) se encuentra todavía en fase experimental / <em>Origin Trial</em> de Chrome (<code>149+</code>) y <em>flags</em> de pruebas (<code>chrome://flags/#enable-webmcp-testing</code>), integrarlo de forma defensiva en un portal estático <strong>no introduce ningún problema ni penalización</strong>:</p>\n<ul>\n<li><strong>Degradación progresiva limpia:</strong> Si el navegador no implementa <code>document.modelContext</code> (o <code>navigator.modelContext</code> en borradores previos), <a href=\"https://github.com/0utKast/0utkast.github.io/blob/master/js/webmcp.js\" target=\"_blank\" rel=\"noopener noreferrer\"><code>js/webmcp.js</code></a> termina al instante sin errores ni descargas adicionales.</li>\n<li><strong>Carga diferida (<code>lazy</code>) real:</strong> Ninguno de los JSON estáticos de La Central se solicita mientras un visitante humano navega; solo se leen bajo demanda cuando un agente invoca una herramienta.</li>\n<li><strong>Cero escritura ni superficie de abuso:</strong> Las <code>6</code> herramientas expuestas llevan <code>readOnlyHint: true</code> y consultan únicamente catálogos públicos estáticos en JSON.</li>\n</ul>\n<h3>Arquitectura en dos capas: <code>WebMCP</code> + <code>/llms.txt</code></h3>\n<ol>\n<li><strong>Capa de navegador (<code>document.modelContext</code> vía <code>js/webmcp.js</code>):</strong> Registra <code>6</code> herramientas tipadas con <em>JSON Schema</em> en todas las páginas de La Central:</li>\n</ol>\n<ul>\n<li><code>search_dispatches</code>: búsqueda cronológica filtrada por texto, categoría e idioma (<code>ES</code>/<code>EN</code>).</li>\n<li><code>get_dispatch</code>: lectura completa en texto limpio de cualquier noticia o destacada por <code>slug</code>.</li>\n<li><code>list_4k_shorts</code>: catálogo completo de la <a href=\"https://videotutoriales.com/shorts/\">Sala de Cortos 4K</a> con duraciones, enlaces a YouTube, cómics y mods.</li>\n<li><code>list_comics</code>: biblioteca completa de <a href=\"https://videotutoriales.com/comics/\">0utKast Comics</a> con visor online y descargas <code>PDF</code>/<code>CBZ</code>.</li>\n<li><code>list_books_and_games</code>: catálogo de la serie ilustrada de París (<a href=\"https://videotutoriales.com/books/\">Libros</a>) y títulos 3D WebGPU (<a href=\"https://videotutoriales.com/games/\">Juegos</a>).</li>\n<li><code>list_github_repos</code>: consulta del radar de repositorios públicos de <code>0utKast</code>.</li>\n</ul>\n<ol>\n<li><strong>Capa HTTP inmediata (<a href=\"https://videotutoriales.com/llms.txt\"><code>/llms.txt</code></a>):</strong> Porque los agentes de terminal, IDEs y modelos locales como <strong>GraviQwen 4</strong> consultan por HTTP sin ejecutar JavaScript en un navegador completo, el generador del sitio compila automáticamente <code>https://videotutoriales.com/llms.txt</code> en cada publicación y en la sincronización diaria con un mapa Markdown estructurado del portal.</li>\n</ol>\n<h3>Cómo comprobarlo tú mismo y próximos pasos</h3>\n<p>Puedes abrir las herramientas de desarrollador en cualquier página de <code>https://videotutoriales.com/</code> y evaluar <strong><code>window.__OUTKAST_WEBMCP__</code></strong> en la consola para inspeccionar los <code>6</code> esquemas publicados y si tu navegador ofrece <code>document.modelContext</code> activo (por ejemplo habilitando <code>chrome://flags/#enable-webmcp-testing</code> en Chrome). A medida que madure la especificación del W3C y aparezcan nuevos clientes compatibles, iremos ampliando y afinando esta capa en el sitio.</p>",
+      "body_en_html": "<p>Following a closer look at Vercel&#x27;s engineering post (<a href=\"https://vercel.com/blog/making-the-web-agent-native-with-webmcp\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Making the web agent-native with WebMCP</em></a>), we have decided to turn <strong>La Central (<a href=\"https://videotutoriales.com/\"><code>https://videotutoriales.com/</code></a>)</strong> into a <strong>live research testbed for adapting real websites to the AI-agent era</strong>.</p>\n<h3>Why Adding WebMCP Today Is Zero-Risk</h3>\n<p>Even though <strong>WebMCP</strong> (incubated in the W3C Web Machine Learning Community Group) is currently in Chrome&#x27;s Origin Trial (<code>149+</code>) and developer flag stage (<code>chrome://flags/#enable-webmcp-testing</code>), adding it defensively to a static GitHub Pages portal carries <strong>zero operational risk</strong>:</p>\n<ul>\n<li><strong>Clean progressive enhancement:</strong> On browsers without <code>document.modelContext</code> (or earlier draft <code>navigator.modelContext</code>), <a href=\"https://github.com/0utKast/0utkast.github.io/blob/master/js/webmcp.js\" target=\"_blank\" rel=\"noopener noreferrer\"><code>js/webmcp.js</code></a> exits immediately without throwing errors or modifying the UI.</li>\n<li><strong>Zero extra network cost for humans:</strong> Static JSON feeds are fetched lazily and cached only if an AI agent invokes one of the registered tools.</li>\n<li><strong>Strictly read-only surface:</strong> All <code>6</code> exposed tools declare <code>readOnlyHint: true</code> and query immutable static JSON endpoints—zero mutations, zero auth leakage, and no comment/forum write surface.</li>\n</ul>\n<h3>Dual-Layer Design: Browser <code>WebMCP</code> + HTTP <code>/llms.txt</code></h3>\n<ol>\n<li><strong>Browser Layer (<code>document.modelContext</code> via <code>js/webmcp.js</code>):</strong> Registers <code>6</code> JSON-Schema-typed tools across every page and article on <code>videotutoriales.com</code>:</li>\n</ol>\n<ul>\n<li><code>search_dispatches</code>: paginated, bilingual (<code>ES</code>/<code>EN</code>) chronological search across news and highlights.</li>\n<li><code>get_dispatch</code>: fetches full metadata, links, and plain-text article body by <code>slug</code>.</li>\n<li><code>list_4k_shorts</code>: queries the <a href=\"https://videotutoriales.com/shorts/\">4K Animated Shorts Theater</a> with exact durations, cinema deep links, YouTube URLs, companion comics, and mods.</li>\n<li><code>list_comics</code>: queries <a href=\"https://videotutoriales.com/comics/\">0utKast Comics</a> with online reader URLs and <code>PDF</code>/<code>CBZ</code> downloads.</li>\n<li><code>list_books_and_games</code>: exposes the Paris illustrated book series (<a href=\"https://videotutoriales.com/books/\">Books</a>) and browser WebGPU titles (<a href=\"https://videotutoriales.com/games/\">Games</a>).</li>\n<li><code>list_github_repos</code>: filters <code>0utKast</code>&#x27;s live public GitHub repository radar.</li>\n</ul>\n<ol>\n<li><strong>Immediate HTTP Layer (<a href=\"https://videotutoriales.com/llms.txt\"><code>/llms.txt</code></a>):</strong> Because CLI agents, IDEs, and local runners like <strong>GraviQwen 4</strong> fetch URLs over HTTP without executing browser JavaScript, our static builder automatically regenerates <code>https://videotutoriales.com/llms.txt</code> on every post and daily sync with a structured Markdown index of portals, works, JSON feeds, and recent dispatches.</li>\n</ol>\n<h3>How to Inspect It Yourself</h3>\n<p>Open browser DevTools on any page of <code>https://videotutoriales.com/</code> and inspect <strong><code>window.__OUTKAST_WEBMCP__</code></strong> in the console to verify all <code>6</code> tool schemas and live <code>document.modelContext</code> detection (or test active registration in Chrome with <code>chrome://flags/#enable-webmcp-testing</code>). As the W3C specification and browser agent clients evolve, we will continue tracking their maturity and iterating live on La Central.</p>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "sistemas-liquidos-modelos-decision-gemini-decision-2",
       "date": "2026-12-16",

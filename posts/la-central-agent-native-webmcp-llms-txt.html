@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Central entra en modo Agent-Native: añadimos soporte experimental WebMCP y el índice /llms.txt — 0utKast Dispatch</title>
+  <meta name="description" content="Siguiendo el debate abierto por Vercel sobre WebMCP, dotamos a videotutoriales.com de una capa experimental de solo lectura vía document.modelContext (6 herramientas MCP tipadas) junto a un índice automático /llms.txt para agentes CLI y modelos locales como GraviQwen 4, sin backend ni impacto para visitantes." />
+  <meta property="og:title" content="La Central entra en modo Agent-Native: añadimos soporte experimental WebMCP y el índice /llms.txt" />
+  <meta property="og:description" content="Siguiendo el debate abierto por Vercel sobre WebMCP, dotamos a videotutoriales.com de una capa experimental de solo lectura vía document.modelContext (6 herramientas MCP tipadas) junto a un índice automático /llms.txt para agentes CLI y modelos locales como GraviQwen 4, sin backend ni impacto para visitantes." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/la-central-webmcp-agent-native.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-17" data-es="17/12/2026" data-en="Dec 17, 2026">17/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">La Central entra en modo Agent-Native: añadimos soporte experimental WebMCP y el índice /llms.txt</h1>
+      <h1 class="article-headline lang-en" hidden>La Central Goes Agent-Native: Experimental WebMCP Tools and Auto-Generated /llms.txt Now Live</h1>
+
+      <p class="article-deck lang-es">Siguiendo el debate abierto por Vercel sobre WebMCP, dotamos a videotutoriales.com de una capa experimental de solo lectura vía document.modelContext (6 herramientas MCP tipadas) junto a un índice automático /llms.txt para agentes CLI y modelos locales como GraviQwen 4, sin backend ni impacto para visitantes.</p>
+      <p class="article-deck lang-en" hidden>Inspired by Vercel&#x27;s WebMCP engineering breakdown, videotutoriales.com now exposes 6 read-only structured tools through browser-native document.modelContext alongside an auto-built /llms.txt Markdown index for HTTP, CLI, and local agents like GraviQwen 4—100% static and zero-overhead for human visitors.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/la-central-webmcp-agent-native.webp" alt="La Central entra en modo Agent-Native: añadimos soporte experimental WebMCP y el índice /llms.txt" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://videotutoriales.com/llms.txt">Ver índice /llms.txt ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/0utkast.github.io/blob/master/js/webmcp.js" target="_blank" rel="noopener noreferrer">Código WebMCP (js/webmcp.js) ↗</a><a class="btn btn-secondary" href="https://vercel.com/blog/making-the-web-agent-native-with-webmcp" target="_blank" rel="noopener noreferrer">Artículo de referencia en Vercel ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/0utkast.github.io" target="_blank" rel="noopener noreferrer">Repositorio de La Central (GitHub) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://videotutoriales.com/llms.txt">Inspect /llms.txt Index ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/0utkast.github.io/blob/master/js/webmcp.js" target="_blank" rel="noopener noreferrer">WebMCP Source (js/webmcp.js) ↗</a><a class="btn btn-secondary" href="https://vercel.com/blog/making-the-web-agent-native-with-webmcp" target="_blank" rel="noopener noreferrer">Reference Article on Vercel ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/0utkast.github.io" target="_blank" rel="noopener noreferrer">La Central Repository (GitHub) ↗</a></div>
+
+      <div class="article-body lang-es"><p>A raíz de analizar en profundidad la propuesta publicada por Vercel (<a href="https://vercel.com/blog/making-the-web-agent-native-with-webmcp" target="_blank" rel="noopener noreferrer"><em>Making the web agent-native with WebMCP</em></a>), hemos decidido convertir <strong>La Central (<a href="https://videotutoriales.com/"><code>https://videotutoriales.com/</code></a>)</strong> en un <strong>laboratorio vivo de investigación sobre cómo readaptar sitios web para la era de los agentes de IA</strong>.</p>
+<h3>Por qué añadir WebMCP sin riesgos hoy</h3>
+<p>Aunque <strong>WebMCP</strong> (<code>W3C Web Machine Learning Community Group</code>) se encuentra todavía en fase experimental / <em>Origin Trial</em> de Chrome (<code>149+</code>) y <em>flags</em> de pruebas (<code>chrome://flags/#enable-webmcp-testing</code>), integrarlo de forma defensiva en un portal estático <strong>no introduce ningún problema ni penalización</strong>:</p>
+<ul>
+<li><strong>Degradación progresiva limpia:</strong> Si el navegador no implementa <code>document.modelContext</code> (o <code>navigator.modelContext</code> en borradores previos), <a href="https://github.com/0utKast/0utkast.github.io/blob/master/js/webmcp.js" target="_blank" rel="noopener noreferrer"><code>js/webmcp.js</code></a> termina al instante sin errores ni descargas adicionales.</li>
+<li><strong>Carga diferida (<code>lazy</code>) real:</strong> Ninguno de los JSON estáticos de La Central se solicita mientras un visitante humano navega; solo se leen bajo demanda cuando un agente invoca una herramienta.</li>
+<li><strong>Cero escritura ni superficie de abuso:</strong> Las <code>6</code> herramientas expuestas llevan <code>readOnlyHint: true</code> y consultan únicamente catálogos públicos estáticos en JSON.</li>
+</ul>
+<h3>Arquitectura en dos capas: <code>WebMCP</code> + <code>/llms.txt</code></h3>
+<ol>
+<li><strong>Capa de navegador (<code>document.modelContext</code> vía <code>js/webmcp.js</code>):</strong> Registra <code>6</code> herramientas tipadas con <em>JSON Schema</em> en todas las páginas de La Central:</li>
+</ol>
+<ul>
+<li><code>search_dispatches</code>: búsqueda cronológica filtrada por texto, categoría e idioma (<code>ES</code>/<code>EN</code>).</li>
+<li><code>get_dispatch</code>: lectura completa en texto limpio de cualquier noticia o destacada por <code>slug</code>.</li>
+<li><code>list_4k_shorts</code>: catálogo completo de la <a href="https://videotutoriales.com/shorts/">Sala de Cortos 4K</a> con duraciones, enlaces a YouTube, cómics y mods.</li>
+<li><code>list_comics</code>: biblioteca completa de <a href="https://videotutoriales.com/comics/">0utKast Comics</a> con visor online y descargas <code>PDF</code>/<code>CBZ</code>.</li>
+<li><code>list_books_and_games</code>: catálogo de la serie ilustrada de París (<a href="https://videotutoriales.com/books/">Libros</a>) y títulos 3D WebGPU (<a href="https://videotutoriales.com/games/">Juegos</a>).</li>
+<li><code>list_github_repos</code>: consulta del radar de repositorios públicos de <code>0utKast</code>.</li>
+</ul>
+<ol>
+<li><strong>Capa HTTP inmediata (<a href="https://videotutoriales.com/llms.txt"><code>/llms.txt</code></a>):</strong> Porque los agentes de terminal, IDEs y modelos locales como <strong>GraviQwen 4</strong> consultan por HTTP sin ejecutar JavaScript en un navegador completo, el generador del sitio compila automáticamente <code>https://videotutoriales.com/llms.txt</code> en cada publicación y en la sincronización diaria con un mapa Markdown estructurado del portal.</li>
+</ol>
+<h3>Cómo comprobarlo tú mismo y próximos pasos</h3>
+<p>Puedes abrir las herramientas de desarrollador en cualquier página de <code>https://videotutoriales.com/</code> y evaluar <strong><code>window.__OUTKAST_WEBMCP__</code></strong> en la consola para inspeccionar los <code>6</code> esquemas publicados y si tu navegador ofrece <code>document.modelContext</code> activo (por ejemplo habilitando <code>chrome://flags/#enable-webmcp-testing</code> en Chrome). A medida que madure la especificación del W3C y aparezcan nuevos clientes compatibles, iremos ampliando y afinando esta capa en el sitio.</p></div>
+      <div class="article-body lang-en" hidden><p>Following a closer look at Vercel&#x27;s engineering post (<a href="https://vercel.com/blog/making-the-web-agent-native-with-webmcp" target="_blank" rel="noopener noreferrer"><em>Making the web agent-native with WebMCP</em></a>), we have decided to turn <strong>La Central (<a href="https://videotutoriales.com/"><code>https://videotutoriales.com/</code></a>)</strong> into a <strong>live research testbed for adapting real websites to the AI-agent era</strong>.</p>
+<h3>Why Adding WebMCP Today Is Zero-Risk</h3>
+<p>Even though <strong>WebMCP</strong> (incubated in the W3C Web Machine Learning Community Group) is currently in Chrome&#x27;s Origin Trial (<code>149+</code>) and developer flag stage (<code>chrome://flags/#enable-webmcp-testing</code>), adding it defensively to a static GitHub Pages portal carries <strong>zero operational risk</strong>:</p>
+<ul>
+<li><strong>Clean progressive enhancement:</strong> On browsers without <code>document.modelContext</code> (or earlier draft <code>navigator.modelContext</code>), <a href="https://github.com/0utKast/0utkast.github.io/blob/master/js/webmcp.js" target="_blank" rel="noopener noreferrer"><code>js/webmcp.js</code></a> exits immediately without throwing errors or modifying the UI.</li>
+<li><strong>Zero extra network cost for humans:</strong> Static JSON feeds are fetched lazily and cached only if an AI agent invokes one of the registered tools.</li>
+<li><strong>Strictly read-only surface:</strong> All <code>6</code> exposed tools declare <code>readOnlyHint: true</code> and query immutable static JSON endpoints—zero mutations, zero auth leakage, and no comment/forum write surface.</li>
+</ul>
+<h3>Dual-Layer Design: Browser <code>WebMCP</code> + HTTP <code>/llms.txt</code></h3>
+<ol>
+<li><strong>Browser Layer (<code>document.modelContext</code> via <code>js/webmcp.js</code>):</strong> Registers <code>6</code> JSON-Schema-typed tools across every page and article on <code>videotutoriales.com</code>:</li>
+</ol>
+<ul>
+<li><code>search_dispatches</code>: paginated, bilingual (<code>ES</code>/<code>EN</code>) chronological search across news and highlights.</li>
+<li><code>get_dispatch</code>: fetches full metadata, links, and plain-text article body by <code>slug</code>.</li>
+<li><code>list_4k_shorts</code>: queries the <a href="https://videotutoriales.com/shorts/">4K Animated Shorts Theater</a> with exact durations, cinema deep links, YouTube URLs, companion comics, and mods.</li>
+<li><code>list_comics</code>: queries <a href="https://videotutoriales.com/comics/">0utKast Comics</a> with online reader URLs and <code>PDF</code>/<code>CBZ</code> downloads.</li>
+<li><code>list_books_and_games</code>: exposes the Paris illustrated book series (<a href="https://videotutoriales.com/books/">Books</a>) and browser WebGPU titles (<a href="https://videotutoriales.com/games/">Games</a>).</li>
+<li><code>list_github_repos</code>: filters <code>0utKast</code>&#x27;s live public GitHub repository radar.</li>
+</ul>
+<ol>
+<li><strong>Immediate HTTP Layer (<a href="https://videotutoriales.com/llms.txt"><code>/llms.txt</code></a>):</strong> Because CLI agents, IDEs, and local runners like <strong>GraviQwen 4</strong> fetch URLs over HTTP without executing browser JavaScript, our static builder automatically regenerates <code>https://videotutoriales.com/llms.txt</code> on every post and daily sync with a structured Markdown index of portals, works, JSON feeds, and recent dispatches.</li>
+</ol>
+<h3>How to Inspect It Yourself</h3>
+<p>Open browser DevTools on any page of <code>https://videotutoriales.com/</code> and inspect <strong><code>window.__OUTKAST_WEBMCP__</code></strong> in the console to verify all <code>6</code> tool schemas and live <code>document.modelContext</code> detection (or test active registration in Chrome with <code>chrome://flags/#enable-webmcp-testing</code>). As the W3C specification and browser agent clients evolve, we will continue tracking their maturity and iterating live on La Central.</p></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="sistemas-liquidos-modelos-decision-gemini-decision-2.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">«Be Water, My Friend»: Por qué el Software ha dejado de ser estático (Agentes y Sistemas)</strong><strong class="lang-en" hidden>&quot;Be Water, My Friend&quot;: Why Software Is No Longer Static (Agents &amp; Systems)</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:la-central-agent-native-webmcp-llms-txt" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>

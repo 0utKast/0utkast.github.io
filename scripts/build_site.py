@@ -236,12 +236,13 @@ def _asset_hash(path: pathlib.Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()[:8]
 
 
-def stamp_index_assets(css_v: str, js_v: str) -> None:
+def stamp_index_assets(css_v: str, js_v: str, webmcp_v: str) -> None:
     """Update versioned CSS/JS query parameters in root index.html."""
     idx_path = ROOT / "index.html"
     txt = idx_path.read_text(encoding="utf-8")
     txt = re.sub(r'css/styles\.css(?:\?v=[a-f0-9]+)?', f"css/styles.css?v={css_v}", txt)
     txt = re.sub(r'js/app\.js(?:\?v=[a-f0-9]+)?', f"js/app.js?v={js_v}", txt)
+    txt = re.sub(r'js/webmcp\.js(?:\?v=[a-f0-9]+)?', f"js/webmcp.js?v={webmcp_v}", txt)
     idx_path.write_text(txt, encoding="utf-8")
 
 
@@ -252,6 +253,7 @@ def render_article_page(
     css_v: str,
     cfg_v: str,
     comments_v: str,
+    webmcp_v: str,
 ) -> str:
     slug = post["slug"]
     title_es = html.escape(post["es"]["title"])
@@ -321,6 +323,7 @@ def render_article_page(
   <meta property="og:type" content="article" />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -429,6 +432,7 @@ def render_article_page(
   </script>
   <script src="../js/community-config.js?v={cfg_v}"></script>
   <script src="../js/comments.js?v={comments_v}"></script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
@@ -455,6 +459,7 @@ def render_highlight_page(
     css_v: str,
     cfg_v: str,
     comments_v: str,
+    webmcp_v: str,
 ) -> str:
     """Render a standalone bilingual curated highlight page under highlights/<slug>.html."""
     title_es = html.escape(item["es"]["title"])
@@ -528,6 +533,7 @@ def render_highlight_page(
   <meta property="og:type" content="article" />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -637,12 +643,13 @@ def render_highlight_page(
   </script>
   <script src="../js/community-config.js?v={cfg_v}"></script>
   <script src="../js/comments.js?v={comments_v}"></script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
 
 
-def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
+def render_highlights_hub(highlights: list[dict], css_v: str, webmcp_v: str) -> str:
     """Render Layer 2 subportal page at highlights/index.html."""
     note_icon = (
         '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" '
@@ -731,6 +738,7 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
   <meta name="description" content="Subportal de noticias, lanzamientos y lecturas recomendadas de IA, O'Reilly y desarrollo comentadas por 0utKast." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -880,12 +888,13 @@ def render_highlights_hub(highlights: list[dict], css_v: str) -> str:
       $("hubSearchInput")?.addEventListener("input", applyFilter);
     }})();
   </script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
 
 
-def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
+def render_community_hub(css_v: str, cfg_v: str, forum_v: str, webmcp_v: str) -> str:
     """Render standalone Community Forum subportal at community/index.html."""
     return f"""<!DOCTYPE html>
 <html lang="es" data-theme="dark">
@@ -896,6 +905,7 @@ def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
   <meta name="description" content="Subportal de comunidad y foro abierto de 0utKast Dispatch: dudas, debate, mods, cómics, cortos 4K e IA local." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -981,12 +991,13 @@ def render_community_hub(css_v: str, cfg_v: str, forum_v: str) -> str:
   </script>
   <script src="../js/community-config.js?v={cfg_v}"></script>
   <script src="../js/community.js?v={forum_v}"></script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
 
 
-def render_shorts_hub(css_v: str, shorts_v: str) -> str:
+def render_shorts_hub(css_v: str, shorts_v: str, webmcp_v: str) -> str:
     """Render standalone 4K Animated Shorts cinema subportal at shorts/index.html."""
     return f"""<!DOCTYPE html>
 <html lang="es" data-theme="dark">
@@ -997,6 +1008,7 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
   <meta name="description" content="Sala de cortos animados en 4K UHD de 0utKast: Navidad en el Yermo (Fallout 4), El Secreto de Vasco (Starfield), El Credo de un Netrunner y Proyecto Ícaro en Español e Inglés." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -1121,12 +1133,13 @@ def render_shorts_hub(css_v: str, shorts_v: str) -> str:
     }})();
   </script>
   <script src="../js/shorts.js?v={shorts_v}"></script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
 
 
-def render_books_hub(css_v: str, books_v: str) -> str:
+def render_books_hub(css_v: str, books_v: str, webmcp_v: str) -> str:
     """Render standalone Books catalog subportal at books/index.html."""
     return f"""<!DOCTYPE html>
 <html lang="es" data-theme="dark">
@@ -1137,6 +1150,7 @@ def render_books_hub(css_v: str, books_v: str) -> str:
   <meta name="description" content="Catálogo de libros ilustrados Guía de París escrita por alguien que nunca ha estado en París (Vols. 1–6) de Jesús Conde en Español, Francés e Inglés." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -1233,12 +1247,13 @@ def render_books_hub(css_v: str, books_v: str) -> str:
     }})();
   </script>
   <script src="../js/books.js?v={books_v}"></script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
 
 
-def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
+def render_dispatches_hub(css_v: str, dispatches_v: str, webmcp_v: str) -> str:
     """Render standalone full chronological Dispatches Archive with pagination at dispatches/index.html."""
     return f"""<!DOCTYPE html>
 <html lang="es" data-theme="dark">
@@ -1249,6 +1264,7 @@ def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
   <meta name="description" content="Hemeroteca cronológica y paginada de todos los despachos, mods, cómics, cortos 4K, libros, herramientas y destacadas de 0utKast Dispatch." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -1370,12 +1386,13 @@ def render_dispatches_hub(css_v: str, dispatches_v: str) -> str:
     }})();
   </script>
   <script src="../js/dispatches.js?v={dispatches_v}"></script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
 
 
-def render_games_hub(css_v: str, games_v: str) -> str:
+def render_games_hub(css_v: str, games_v: str, webmcp_v: str) -> str:
     """Render standalone 3D WebGPU Games catalog subportal at games/index.html."""
     return f"""<!DOCTYPE html>
 <html lang="es" data-theme="dark">
@@ -1386,6 +1403,7 @@ def render_games_hub(css_v: str, games_v: str) -> str:
   <meta name="description" content="Sección de juegos web 3D creados por 0utKast con Unreal Engine 5.9 y WebGPU: juega en Chrome o Edge sin descargas ni instalación." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -1481,9 +1499,132 @@ def render_games_hub(css_v: str, games_v: str) -> str:
     }})();
   </script>
   <script src="../js/games.js?v={games_v}"></script>
+  <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
 </body>
 </html>
 """
+
+
+def write_llms_txt(
+    posts: list[dict],
+    highlights: list[dict],
+    shorts_payload: dict | None,
+    books_payload: dict | None,
+    games_payload: dict | None,
+    repos: list[dict],
+    now_utc: str,
+) -> None:
+    """Generate a structured Markdown index at /llms.txt for HTTP/CLI/local LLM agents."""
+    lines: list[str] = [
+        "# 0utKast Dispatch — videotutoriales.com",
+        "",
+        "> Bilingual (ES / EN) static hub by 0utKast (Jesús Conde) covering open-permissions video game mods (Fallout 4, Starfield, Cyberpunk 2077, Minecraft), free digital graphic novels, 4K animated short films, WebGPU 3D browser games, Paris illustrated books, and local AI engineering courses.",
+        "",
+        f"- **Canonical URL:** {SITE_URL}/",
+        f"- **Updated:** {now_utc}",
+        "- **Languages:** Spanish (`es`) and English (`en`)",
+        "",
+        "## Agent-Native Access (WebMCP & Static JSON)",
+        f"- **Structured Markdown Index:** [{SITE_URL}/llms.txt]({SITE_URL}/llms.txt)",
+        f"- **RSS 2.0 Feed:** [{SITE_URL}/feed.xml]({SITE_URL}/feed.xml)",
+        f"- **Dispatches JSON:** [{SITE_URL}/data/news.json]({SITE_URL}/data/news.json)",
+        f"- **Curated Highlights JSON:** [{SITE_URL}/data/highlights.json]({SITE_URL}/data/highlights.json)",
+        f"- **4K Animated Shorts JSON:** [{SITE_URL}/data/shorts.json]({SITE_URL}/data/shorts.json)",
+        f"- **Graphic Novels JSON (0utKast Comics):** [{SITE_URL}/comics/data/catalog.json]({SITE_URL}/comics/data/catalog.json)",
+        f"- **WebGPU Games JSON:** [{SITE_URL}/data/games.json]({SITE_URL}/data/games.json)",
+        f"- **Paris Books JSON:** [{SITE_URL}/data/books.json]({SITE_URL}/data/books.json)",
+        f"- **Live GitHub Radar JSON:** [{SITE_URL}/data/repos_live.json]({SITE_URL}/data/repos_live.json)",
+        f"- **Browser WebMCP Script (`document.modelContext`):** [{SITE_URL}/js/webmcp.js]({SITE_URL}/js/webmcp.js) — registers 6 read-only tools (`search_dispatches`, `get_dispatch`, `list_4k_shorts`, `list_comics`, `list_books_and_games`, `list_github_repos`).",
+        "",
+        "## Main Portals",
+        f"- [Portada / Front Page]({SITE_URL}/): Lead story, latest chronological wire, filterable catalog, and live GitHub radar.",
+        f"- [Archivo Paginado / Full Dispatches Archive]({SITE_URL}/dispatches/): Chronological paginated list of every dispatch and highlight.",
+        f"- [Destacadas / Curated Highlights]({SITE_URL}/highlights/): External AI/O'Reilly/dev picks with curator commentary.",
+        f"- [Sala de Cortos 4K / 4K Animated Shorts Theater]({SITE_URL}/shorts/): Free bilingual 4K UHD animated films.",
+        f"- [0utKast Comics]({SITE_URL}/comics/): Free bilingual graphic novel reader + PDF/CBZ releases.",
+        f"- [Juegos WebGPU / Browser 3D Games]({SITE_URL}/games/): Unreal Engine 5.9 WebGPU titles playable in desktop Chrome/Edge.",
+        f"- [Libros de París / Illustrated Paris Guides]({SITE_URL}/books/): 6-volume series in ES/FR/EN on Amazon Kindle.",
+        f"- [Comunidad / Open Community Forum]({SITE_URL}/community/): Open discussion threads without registration.",
+        "",
+    ]
+
+    shorts_list = (shorts_payload or {}).get("shorts", [])
+    if shorts_list:
+        lines.append("## 4K Animated Short Films")
+        for s in shorts_list:
+            es_t = (s.get("es") or {}).get("title", s["slug"])
+            en_t = (s.get("en") or {}).get("title", s["slug"])
+            dur_es = (s.get("es") or {}).get("duration", "")
+            dur_en = (s.get("en") or {}).get("duration", "")
+            lk = s.get("links") or {}
+            extras = [f"[4K Cinema]({SITE_URL}/shorts/#watch/{s['slug']}/es)"]
+            if (s.get("es") or {}).get("youtubeId"):
+                extras.append(f"[YouTube ES ({dur_es})](https://youtu.be/{s['es']['youtubeId']})")
+            if (s.get("en") or {}).get("youtubeId"):
+                extras.append(f"[YouTube EN ({dur_en})](https://youtu.be/{s['en']['youtubeId']})")
+            if lk.get("comicEs"):
+                extras.append(f"[Comic ES]({lk['comicEs']})")
+            if lk.get("nexus"):
+                extras.append(f"[Nexus Mod]({lk['nexus']})")
+            lines.append(f"- **Short #{s.get('issueNumber', '')} — {es_t} / {en_t}** ({s.get('universe', '')}): " + " · ".join(extras))
+        lines.append("")
+
+    games_list = (games_payload or {}).get("games", [])
+    if games_list:
+        lines.append("## Playable WebGPU Games")
+        for g in games_list:
+            es_m = g.get("es") or {}
+            en_m = g.get("en") or {}
+            lines.append(
+                f"- [{es_m.get('title', g['slug'])} / {en_m.get('title', g['slug'])}]({g.get('playUrl', f'{SITE_URL}/games/')}) "
+                f"({g.get('engine', '')} · {g.get('runtime', '')}): {en_m.get('summary', '')}"
+            )
+        lines.append("")
+
+    books_list = (books_payload or {}).get("books", [])
+    if books_list:
+        lines.append("## Illustrated Books (Guía de París, Vols. 1–6)")
+        series = (books_payload or {}).get("series", {})
+        if series.get("es", {}).get("url"):
+            lines.append(f"- **Series ES (Kindle):** {series['es']['url']}")
+        if series.get("fr", {}).get("url"):
+            lines.append(f"- **Series FR (Kindle):** {series['fr']['url']}")
+        if series.get("en", {}).get("url"):
+            lines.append(f"- **Series EN (Kindle):** {series['en']['url']}")
+        for b in books_list:
+            es_t = (b.get("es") or {}).get("title", b["slug"])
+            lines.append(f"- Vol. {b.get('volumeNumber', '')} ({b.get('arrondissement', '')}): {es_t}")
+        lines.append("")
+
+    lines.append("## Latest Dispatches")
+    for p in posts:
+        es_m = p.get("es") or {}
+        en_m = p.get("en") or {}
+        lines.append(
+            f"- **{p['date']}** [`{p['category']}`] [{es_m.get('title', p['slug'])}]({SITE_URL}/{p['url']}) "
+            f"*(EN: {en_m.get('title', '')})* — {es_m.get('summary', '')}"
+        )
+    lines.append("")
+
+    if highlights:
+        lines.append("## Curated Highlights")
+        for h in highlights:
+            es_m = h.get("es") or {}
+            en_m = h.get("en") or {}
+            lines.append(
+                f"- **{h['date']}** [`{h.get('source', '')}`] [{es_m.get('title', h['slug'])}]({SITE_URL}/{h['url']}) "
+                f"*(EN: {en_m.get('title', '')})* — {es_m.get('summary', '')}"
+            )
+        lines.append("")
+
+    if repos:
+        lines.append("## Active Public GitHub Repositories")
+        for r in repos[:15]:
+            desc = (r.get("description") or "GitHub Repository").strip()
+            lines.append(f"- [{r['name']}]({r['url']}) (`{r.get('language', 'Multi')}`, pushed `{r.get('pushedAt', '')}`): {desc}")
+        lines.append("")
+
+    (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
 def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
@@ -1569,6 +1710,7 @@ def main() -> None:
     books_v = _asset_hash(ROOT / "js" / "books.js")
     games_v = _asset_hash(ROOT / "js" / "games.js")
     dispatches_v = _asset_hash(ROOT / "js" / "dispatches.js")
+    webmcp_v = _asset_hash(ROOT / "js" / "webmcp.js")
 
     md_files = sorted(POSTS_DIR.glob("*.md"), reverse=True)
     posts = [parse_post(p) for p in md_files]
@@ -1582,7 +1724,7 @@ def main() -> None:
         prev_p = posts[idx - 1] if idx > 0 else None
         next_p = posts[idx + 1] if idx + 1 < len(posts) else None
         (OUT_POSTS_DIR / f"{p['slug']}.html").write_text(
-            render_article_page(p, prev_p, next_p, css_v, cfg_v, comments_v),
+            render_article_page(p, prev_p, next_p, css_v, cfg_v, comments_v, webmcp_v),
             encoding="utf-8",
         )
 
@@ -1597,40 +1739,41 @@ def main() -> None:
         prev_h = highlights[idx - 1] if idx > 0 else None
         next_h = highlights[idx + 1] if idx + 1 < len(highlights) else None
         (OUT_HIGHLIGHTS_DIR / f"{h['slug']}.html").write_text(
-            render_highlight_page(h, prev_h, next_h, css_v, cfg_v, comments_v),
+            render_highlight_page(h, prev_h, next_h, css_v, cfg_v, comments_v, webmcp_v),
             encoding="utf-8",
         )
 
     (OUT_HIGHLIGHTS_DIR / "index.html").write_text(
-        render_highlights_hub(highlights, css_v),
+        render_highlights_hub(highlights, css_v, webmcp_v),
         encoding="utf-8",
     )
     (OUT_COMMUNITY_DIR / "index.html").write_text(
-        render_community_hub(css_v, cfg_v, forum_v),
+        render_community_hub(css_v, cfg_v, forum_v, webmcp_v),
         encoding="utf-8",
     )
     (OUT_SHORTS_DIR / "index.html").write_text(
-        render_shorts_hub(css_v, shorts_v),
+        render_shorts_hub(css_v, shorts_v, webmcp_v),
         encoding="utf-8",
     )
     (OUT_BOOKS_DIR / "index.html").write_text(
-        render_books_hub(css_v, books_v),
+        render_books_hub(css_v, books_v, webmcp_v),
         encoding="utf-8",
     )
     (OUT_GAMES_DIR / "index.html").write_text(
-        render_games_hub(css_v, games_v),
+        render_games_hub(css_v, games_v, webmcp_v),
         encoding="utf-8",
     )
     (OUT_DISPATCHES_DIR / "index.html").write_text(
-        render_dispatches_hub(css_v, dispatches_v),
+        render_dispatches_hub(css_v, dispatches_v, webmcp_v),
         encoding="utf-8",
     )
-    stamp_index_assets(css_v, js_v)
+    stamp_index_assets(css_v, js_v, webmcp_v)
 
     repos_cache = DATA_DIR / "repos_live.json"
     repos = fetch_github_repos(repos_cache)
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    shorts_payload = None
     if SHORTS_SRC.is_file():
         shorts_payload = json.loads(SHORTS_SRC.read_text(encoding="utf-8"))
         shorts_payload["updatedAt"] = now_utc
@@ -1638,6 +1781,7 @@ def main() -> None:
             json.dumps(shorts_payload, indent=2, ensure_ascii=False), encoding="utf-8"
         )
 
+    books_payload = None
     if BOOKS_SRC.is_file():
         books_payload = json.loads(BOOKS_SRC.read_text(encoding="utf-8"))
         books_payload["updatedAt"] = now_utc
@@ -1645,6 +1789,7 @@ def main() -> None:
             json.dumps(books_payload, indent=2, ensure_ascii=False), encoding="utf-8"
         )
 
+    games_payload = None
     if GAMES_SRC.is_file():
         games_payload = json.loads(GAMES_SRC.read_text(encoding="utf-8"))
         games_payload["updatedAt"] = now_utc
@@ -1663,10 +1808,11 @@ def main() -> None:
         json.dumps(highlights_payload, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
+    write_llms_txt(posts, highlights, shorts_payload, books_payload, games_payload, repos, now_utc)
     write_rss_and_sitemap(posts, highlights)
     print(
         f"[BUILD OK] {len(posts)} posts HTML + {len(highlights)} highlights HTML + "
-        f"dispatches/index.html + data/news.json + data/highlights.json + "
+        f"dispatches/index.html + llms.txt + data/news.json + data/highlights.json + "
         f"{len(repos)} live repos + feed.xml + sitemap.xml"
     )
 

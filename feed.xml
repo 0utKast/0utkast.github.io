@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>La Central entra en modo Agent-Native: añadimos soporte experimental WebMCP y el índice /llms.txt</title>
+      <link>https://videotutoriales.com/posts/la-central-agent-native-webmcp-llms-txt.html</link>
+      <guid>https://videotutoriales.com/posts/la-central-agent-native-webmcp-llms-txt.html</guid>
+      <pubDate>Thu, 17 Dec 2026 04:45:00 +0000</pubDate>
+      <description>Siguiendo el debate abierto por Vercel sobre WebMCP, dotamos a videotutoriales.com de una capa experimental de solo lectura vía document.modelContext (6 herramientas MCP tipadas) junto a un índice automático /llms.txt para agentes CLI y modelos locales como GraviQwen 4, sin backend ni impacto para visitantes.</description>
+    </item>
+    <item>
       <title>«Be Water, My Friend»: Por qué el Software ha dejado de ser estático (Agentes y Sistemas)</title>
       <link>https://videotutoriales.com/posts/sistemas-liquidos-modelos-decision-gemini-decision-2.html</link>
       <guid>https://videotutoriales.com/posts/sistemas-liquidos-modelos-decision-gemini-decision-2.html</guid>

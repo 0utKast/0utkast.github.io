@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-16T17:45:41Z",
+  "updatedAt": "2026-12-17T04:36:14Z",
   "count": 29,
   "repos": [
+    {
+      "name": "curso-rust",
+      "url": "https://github.com/0utKast/curso-rust",
+      "homepage": "",
+      "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
+      "language": "Rust",
+      "stars": 0,
+      "pushedAt": "2026-12-17",
+      "topics": []
+    },
     {
       "name": "fallout4-lucy-ai-companion",
       "url": "https://github.com/0utKast/fallout4-lucy-ai-companion",
@@ -383,16 +393,6 @@
       "description": "Chrome Extension (Manifest V3) for Real-Time Video Background Removal, WebGPU Matting Shaders & Alpha WebM VP9 Export",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-09-05",
-      "topics": []
-    },
-    {
-      "name": "videofx-studio",
-      "url": "https://github.com/0utKast/videofx-studio",
-      "homepage": "",
-      "description": "Chrome Extension (Manifest V3) for Hardware-Accelerated Video Processing with WebGPU WGSL Shaders & WASM SIMD at 60+ FPS",
-      "language": "TypeScript",
-      "stars": 1,
       "pushedAt": "2026-09-05",
       "topics": []
     }
