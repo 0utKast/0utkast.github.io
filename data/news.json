@@ -1,7 +1,129 @@
 {
-  "updatedAt": "2026-12-17T04:36:34Z",
-  "count": 21,
+  "updatedAt": "2026-12-17T09:11:41Z",
+  "count": 22,
   "posts": [
+    {
+      "slug": "xbox-rust-refactorizacion-agentes-fin-electron",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T09:10:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/xbox-rust-refactorizacion-agentes-fin-electron.webp",
+      "youtube_es": "NQhbRbwi6hw",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Xbox en Rust (1,7 s) y el fin de Electron: Refactorizar con Agentes ya es Práctica Cotidiana",
+        "summary": "Ya público en YouTube en 4K a 60 fps (19:47, en español): conectamos el lanzamiento experimental de la Xbox PC App en Rust (1,7 s de arranque y hasta −70 % de RAM frente a React Native) con GitHub Copilot Runtime (+830.000 líneas migradas en 14,5 semanas) y Discord Project Phoenix, analizando por qué el compilador de Rust actúa como arnés determinista, por qué dominar el lenguaje por dentro (con nuestros 48 capítulos publicados del Curso de Rust) es más decisivo que nunca y qué papel real juegan WebGPU (wgpu), WGSL y WebAssembly.",
+        "tags": [
+          "Rust",
+          "Agentes de IA",
+          "Xbox PC App",
+          "Fin de Electron",
+          "WebGPU",
+          "wgpu",
+          "WGSL",
+          "WebAssembly",
+          "Software Líquido",
+          "Curso de Rust",
+          "O'Reilly Learning",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Xbox in Rust (1.7 s) & the End of Electron: Agent-Driven Refactoring Is Now Daily Practice",
+        "summary": "Now public on YouTube in 4K at 60 fps (19:47, Spanish narration, paired with primary industry sources and 9 O'Reilly Learning references): connecting the experimental Rust rewrite of the Xbox PC App (1.7 s cold boot and up to −70% RAM vs. React Native) with GitHub Copilot Runtime (+830,000 Rust lines migrated in 14.5 weeks) and Discord Project Phoenix, examining why Rust's compiler provides a deterministic harness for coding agents, why deep human mastery of Rust (linked to our 48-chapter Rust course) matters more than ever, and the exact architectural boundaries between WebGPU (wgpu), WGSL, and WebAssembly.",
+        "tags": [
+          "Rust",
+          "AI Agents",
+          "Xbox PC App",
+          "End of Electron",
+          "WebGPU",
+          "wgpu",
+          "WGSL",
+          "WebAssembly",
+          "Liquid Software",
+          "Rust Course",
+          "O'Reilly Learning",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Videotutorial 4K60 (YouTube ES)",
+          "label_en": "Watch 4K60 Video Tutorial (YouTube ES)",
+          "url": "https://youtu.be/NQhbRbwi6hw",
+          "primary": true
+        },
+        {
+          "label_es": "Curso de Rust (48 capítulos publicados + nuevos episodios)",
+          "label_en": "Rust Course for C/C++ Developers (48 Chapters + New Episodes)",
+          "url": "https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do"
+        },
+        {
+          "label_es": "Episodio anterior: «Be Water, My Friend» (Sistemas Líquidos)",
+          "label_en": "Previous Episode: \"Be Water, My Friend\" (Liquid Systems)",
+          "url": "https://youtu.be/jY4kyQp609U"
+        },
+        {
+          "label_es": "Pure Xbox — Nueva Xbox PC App en Rust (< 2 s)",
+          "label_en": "Pure Xbox — New Rust-Powered Xbox PC App (< 2 s)",
+          "url": "https://www.purexbox.com/news/2026/12/it-boots-in-under-two-seconds-xbox-ceo-applauds-new-rust-powered-xbox-pc-app"
+        },
+        {
+          "label_es": "O'Reilly: Programming Rust, 3rd Edition (Blandy, Orendorff & Tindall)",
+          "label_en": "O'Reilly: Programming Rust, 3rd Edition (Blandy, Orendorff & Tindall)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098176228/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: The Rust Programming Language, 3rd Edition (Klabnik, Nichols & Krycho)",
+          "label_en": "O'Reilly: The Rust Programming Language, 3rd Edition (Klabnik, Nichols & Krycho)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572230241/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Async Rust (Flitton & Morton)",
+          "label_en": "O'Reilly: Async Rust (Flitton & Morton)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098149086/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: WebAssembly: The Definitive Guide (Brian Sletten)",
+          "label_en": "O'Reilly: WebAssembly: The Definitive Guide (Brian Sletten)",
+          "url": "https://learning.oreilly.com/library/view/-/9781492089834/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Server-Side WebAssembly (Danilo Chiarlone)",
+          "label_en": "O'Reilly: Server-Side WebAssembly (Danilo Chiarlone)",
+          "url": "https://learning.oreilly.com/library/view/-/9781633436206/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Game Development with Rust and WebAssembly (Eric Smith)",
+          "label_en": "O'Reilly: Game Development with Rust and WebAssembly (Eric Smith)",
+          "url": "https://learning.oreilly.com/library/view/-/9781801070973/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Building the Agentic Software Factory (Merced & Stemmildt)",
+          "label_en": "O'Reilly: Building the Agentic Software Factory (Merced & Stemmildt)",
+          "url": "https://learning.oreilly.com/library/view/-/9781807782771/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Building Applications with AI Agents (Michael Albada)",
+          "label_en": "O'Reilly: Building Applications with AI Agents (Michael Albada)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098176495/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Agentic Engineering (Addy Osmani)",
+          "label_en": "O'Reilly: Agentic Engineering (Addy Osmani)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572392291/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/xbox-rust-refactorizacion-agentes-fin-electron.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/NQhbRbwi6hw\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>19:47</code>)</a></strong> el nuevo análisis técnico con el que conectamos directamente el episodio anterior de <strong><a href=\"https://youtu.be/jY4kyQp609U\" target=\"_blank\" rel=\"noopener noreferrer\">Sistemas Líquidos</a></strong> con una prueba de laboratorio en producción real: la nueva <strong>Xbox PC App</strong> experimental presentada por Microsoft a través de <strong>Xbox Labs</strong>, reescrita desde cero en <strong>Rust</strong> con arranque en <strong>1,7 segundos</strong> y hasta un <strong>70 % menos de memoria RAM</strong>.</p>\n<h3>Qué analizamos en el vídeo y fuentes de referencia</h3>\n<ul>\n<li><strong>Escritorio nativo real frente al pasado híbrido (de <code>10,7 s</code> a <code>1,7 s</code> y <code>−70 % RAM</code>):</strong> despejamos la confusión habitual con la web explicando que la versión experimental de <strong>Xbox Labs</strong> no vive en un navegador ni levanta un árbol DOM, sino que compila directamente a binario nativo de Windows (<code>x86_64</code> y <code>ARM64</code>). En consolas portátiles con memoria unificada CPU/GPU como la ASUS ROG Ally, pasa de <code>10,7 s</code> en React Native for Windows (<code>4,6 s</code> tras la actualización de noviembre de 2026) a <code>1,7 s</code>, liberando cientos de megabytes frente a competidores como SteamOS.</li>\n<li><strong>Tres gigantes en el mismo trimestre (de proyecto imposible a práctica cotidiana):</strong> analizamos la convergencia en el tramo final de 2026 entre <strong>Xbox Labs</strong>, la migración de <strong>GitHub Copilot Runtime</strong> documentada por Stephen Toub (<code>+830.000</code> líneas de Rust en producción y <code>~470.000</code> líneas de tests en <code>~14,5</code> semanas dirigidas por un único ingeniero orquestando agentes en <code>128</code> <em>pull requests</em>) y <strong>Discord Project Phoenix</strong> (<code>Rust + GPUI</code> para jubilar Electron). Refactorizaciones antes prohibitivas hoy se convierten en práctica cotidiana en factorías agénticas (<em>Building the Agentic Software Factory</em>, <em>Building Applications with AI Agents</em>, <em>Agentic Engineering</em>).</li>\n<li><strong>Por qué gana Rust con agentes y por qué el especialista humano es más imprescindible que nunca:</strong> frente a fallos silenciosos en C++, el compilador de Rust (<em>ownership</em>, <em>borrow checker</em>, ausencia de nulos implícitos, concurrencia libre de <em>data races</em> y patrones en <em>Programming Rust</em>, <em>The Rust Programming Language</em> y <em>Async Rust</em>) actúa como un <strong>arnés determinista gratuito</strong> para el bucle agéntico. Sin embargo, producir código que simplemente compila no basta: conocer a fondo su modelo de memoria, estructura de tipos, <em>lifetimes</em> y <em>traits</em> es más determinante que nunca para dirigir a los agentes y evitar clones innecesarios o bloqueos ocultos —razón por la que retomamos en el canal el <strong><a href=\"https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do\" target=\"_blank\" rel=\"noopener noreferrer\">Curso de Rust para programadores C y C++</a></strong>, que ya cuenta con <strong>48 capítulos publicados</strong>—.</li>\n<li><strong>Rigor forense sobre WebGPU (<code>wgpu</code>), WGSL y WebAssembly (<code>Wasm</code>):</strong> separamos lo confirmado oficialmente por Microsoft (binario nativo en Rust con <code>1,7 s</code> y <code>−70 % RAM</code>) de las rutas gráficas plausibles (<code>windows-rs</code>, estilo <code>GPUI</code> o <code>wgpu</code>), explicando por qué el estándar <strong>WebGPU</strong> + <strong>WGSL</strong> permite un único <em>pipeline</em> multiplataforma directo sobre DirectX 12, Metal y Vulkan a <code>60–120 fps</code> sin Chromium ni <em>GC</em>, mientras que <strong>WebAssembly</strong> no debe intercalarse en el binario nativo principal de escritorio, brillando en cambio al portar el mismo núcleo al navegador (como Xbox Cloud Gaming) o en el <em>sandboxing</em> de plugins y <em>overlays</em> (<em>WebAssembly: The Definitive Guide</em>, <em>Server-Side WebAssembly</em>, <em>Game Development with Rust and WebAssembly</em>).</li>\n<li><strong>Mentalidad líquida por los dos extremos de la pila:</strong> conectamos esta oleada en Rust por abajo —dinamitando una década de «impuesto Electron y React Native»— con la liquidez cognitiva por arriba de los modelos de Sistema 1 tratados en nuestro vídeo anterior, invitando a los equipos a dejar de dar por intocable su deuda técnica heredada.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/NQhbRbwi6hw\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>19:47</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, paired with primary sources and 9 O&#x27;Reilly Learning references)</em> is our new technical deep dive connecting the previous <strong><a href=\"https://youtu.be/jY4kyQp609U\" target=\"_blank\" rel=\"noopener noreferrer\">Liquid Systems</a></strong> episode directly to a real-world production benchmark: Microsoft&#x27;s experimental <strong>Xbox PC App</strong> presented via <strong>Xbox Labs</strong>, rewritten from scratch in <strong>Rust</strong> to reach the home screen in <strong>1.7 seconds</strong> with up to <strong>70% less RAM</strong>.</p>\n<h3>Technical Breakdown &amp; Authoritative Sources</h3>\n<ul>\n<li><strong>True Native Desktop vs. Hybrid Web Legacy (<code>10.7 s</code> → <code>1.7 s</code> and <code>−70% RAM</code>):</strong> clearing up a frequent misconception, the <strong>Xbox Labs</strong> prototype does not run inside a browser or spin up a DOM tree—it compiles directly to native Windows machine code (<code>x86_64</code> and <code>ARM64</code>). Measured on handhelds with unified CPU/GPU memory like the ASUS ROG Ally, cold start drops from <code>10.7 s</code> on React Native for Windows (<code>4.6 s</code> after November 2026&#x27;s performance patch) to <code>1.7 s</code>, freeing hundreds of megabytes right where it competes with SteamOS.</li>\n<li><strong>Three Industry Giants in One Quarter — From &quot;Impossible&quot; to Everyday Practice:</strong> we connect the late-2026 convergence across <strong>Xbox Labs</strong>, <strong>GitHub Copilot Runtime</strong> documented by Stephen Toub (<code>+830,000</code> lines of production Rust and <code>~470,000</code> lines of unit tests migrated from TypeScript/Node.js in <code>~14.5</code> weeks across <code>128</code> PRs led primarily by one engineer orchestrating AI agents), and <strong>Discord Project Phoenix</strong> (<code>Rust + GPUI</code> retiring Electron), framed through agentic software factories (<em>Building the Agentic Software Factory</em>, <em>Building Applications with AI Agents</em>, <em>Agentic Engineering</em>).</li>\n<li><strong>Why Rust Wins with Coding Agents — and Demands Deeper Human Mastery:</strong> unlike silent memory hazards in C++, Rust&#x27;s compiler (<em>ownership</em>, <em>borrow checker</em>, explicit <code>Option</code>/<code>Result</code>, data-race freedom covered in <em>Programming Rust</em>, <em>The Rust Programming Language</em>, and <em>Async Rust</em>) acts as a <strong>free deterministic harness</strong> for automated agent loops. Yet relying heavily on generative AI makes deep human mastery of Rust&#x27;s memory model, lifetimes, traits, and internal mechanics <strong>more critical than ever</strong> to prevent clone-heavy or deadlock-prone designs that merely compile—which is why we are resuming the channel&#x27;s <strong><a href=\"https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do\" target=\"_blank\" rel=\"noopener noreferrer\">Rust Course for C and C++ Developers</a></strong>, with <strong>48 episodes already published</strong>.</li>\n<li><strong>Forensic Separation of WebGPU (<code>wgpu</code>), WGSL, and WebAssembly (<code>Wasm</code>):</strong> separating verified Microsoft disclosures from unconfirmed internal crate choices (<code>windows-rs</code>, <code>GPUI</code>-style GPU UI, or <code>wgpu</code>), showing how <strong>WebGPU</strong> (<code>wgpu</code>) + <strong>WGSL</strong> deliver a single portable native GPU pipeline over DirectX 12, Metal, and Vulkan at <code>60–120 fps</code> without Chromium or JS garbage collection—while explaining why <strong>WebAssembly</strong> is an anti-pattern for the main native desktop shell and instead shines for zero-duplication browser portability (e.g., Xbox Cloud Gaming) and microsecond plugin <em>sandboxing</em> (<em>WebAssembly: The Definitive Guide</em>, <em>Server-Side WebAssembly</em>, <em>Game Development with Rust and WebAssembly</em>).</li>\n<li><strong>Liquid Architecture at Both Ends of the Stack:</strong> tying this native Rust wave at the execution layer—ending ten years of the &quot;Electron and React Native tax&quot;—together with System 1 cognitive liquidity at the upper AI layer covered in our prior episode.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "la-central-agent-native-webmcp-llms-txt",
       "date": "2026-12-17",

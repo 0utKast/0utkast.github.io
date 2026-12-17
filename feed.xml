@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Xbox en Rust (1,7 s) y el fin de Electron: Refactorizar con Agentes ya es Práctica Cotidiana</title>
+      <link>https://videotutoriales.com/posts/xbox-rust-refactorizacion-agentes-fin-electron.html</link>
+      <guid>https://videotutoriales.com/posts/xbox-rust-refactorizacion-agentes-fin-electron.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:10:00 +0000</pubDate>
+      <description>Ya público en YouTube en 4K a 60 fps (19:47, en español): conectamos el lanzamiento experimental de la Xbox PC App en Rust (1,7 s de arranque y hasta −70 % de RAM frente a React Native) con GitHub Copilot Runtime (+830.000 líneas migradas en 14,5 semanas) y Discord Project Phoenix, analizando por qué el compilador de Rust actúa como arnés determinista, por qué dominar el lenguaje por dentro (con nuestros 48 capítulos publicados del Curso de Rust) es más decisivo que nunca y qué papel real juegan WebGPU (wgpu), WGSL y WebAssembly.</description>
+    </item>
+    <item>
       <title>La Central entra en modo Agent-Native: añadimos soporte experimental WebMCP y el índice /llms.txt</title>
       <link>https://videotutoriales.com/posts/la-central-agent-native-webmcp-llms-txt.html</link>
       <guid>https://videotutoriales.com/posts/la-central-agent-native-webmcp-llms-txt.html</guid>
