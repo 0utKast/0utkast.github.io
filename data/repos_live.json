@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-17T09:12:19Z",
+  "updatedAt": "2026-12-17T13:42:02Z",
   "count": 29,
   "repos": [
-    {
-      "name": "cyberpunk2077-project-icarus",
-      "url": "https://github.com/0utKast/cyberpunk2077-project-icarus",
-      "homepage": "https://youtu.be/ZGajwsbr6O8",
-      "description": "Project Icarus: The 2022 Ghost (v1.0.0) — Silent Antigravity Free Flight (1P/3P, Custom 152-Bone Anims, Full V Head), 5-Act Bilingual Campaign (282 EN & ES Studio Voices), Aerial Arsenal & 38-Page Graphic Novel (PDF & CBZ) for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)",
-      "language": "Redscript",
-      "stars": 0,
-      "pushedAt": "2026-12-17",
-      "topics": []
-    },
     {
       "name": "curso-rust",
       "url": "https://github.com/0utKast/curso-rust",
       "homepage": "",
       "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
       "language": "Rust",
+      "stars": 0,
+      "pushedAt": "2026-12-17",
+      "topics": []
+    },
+    {
+      "name": "cyberpunk2077-project-icarus",
+      "url": "https://github.com/0utKast/cyberpunk2077-project-icarus",
+      "homepage": "https://youtu.be/ZGajwsbr6O8",
+      "description": "Project Icarus: The 2022 Ghost (v1.0.0) — Silent Antigravity Free Flight (1P/3P, Custom 152-Bone Anims, Full V Head), 5-Act Bilingual Campaign (282 EN & ES Studio Voices), Aerial Arsenal & 38-Page Graphic Novel (PDF & CBZ) for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)",
+      "language": "Redscript",
       "stars": 0,
       "pushedAt": "2026-12-17",
       "topics": []

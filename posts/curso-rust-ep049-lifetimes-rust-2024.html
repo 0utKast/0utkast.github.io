@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition — 0utKast Dispatch</title>
+  <meta name="description" content="Ya disponible en YouTube en 4K a 60 fps (27:32, en español) el Episodio 49 del Curso de Rust desde C y C++: cerramos los lifetimes en profundidad (&#x27;a, elisión, structs zero-copy y &#x27;static), actualizamos el curso a Rust 2024 Edition (RPIT + use&lt;&#x27;a&gt;, let chains, cargo fix) e incluimos un desafío real resuelto con 8/8 tests en verde, repositorio oficial unificado en GitHub (Ep. 001–049) y cuaderno NotebookLM." />
+  <meta property="og:title" content="Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition" />
+  <meta property="og:description" content="Ya disponible en YouTube en 4K a 60 fps (27:32, en español) el Episodio 49 del Curso de Rust desde C y C++: cerramos los lifetimes en profundidad (&#x27;a, elisión, structs zero-copy y &#x27;static), actualizamos el curso a Rust 2024 Edition (RPIT + use&lt;&#x27;a&gt;, let chains, cargo fix) e incluimos un desafío real resuelto con 8/8 tests en verde, repositorio oficial unificado en GitHub (Ep. 001–049) y cuaderno NotebookLM." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/curso-rust-ep049-lifetimes-rust-2024.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-17" data-es="17/12/2026" data-en="Dec 17, 2026">17/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition</h1>
+      <h1 class="article-headline lang-en" hidden>Rust Course Relaunch (Ep. 49): Deep Dive into Lifetimes &amp; Rust 2024 Edition</h1>
+
+      <p class="article-deck lang-es">Ya disponible en YouTube en 4K a 60 fps (27:32, en español) el Episodio 49 del Curso de Rust desde C y C++: cerramos los lifetimes en profundidad (&#x27;a, elisión, structs zero-copy y &#x27;static), actualizamos el curso a Rust 2024 Edition (RPIT + use&lt;&#x27;a&gt;, let chains, cargo fix) e incluimos un desafío real resuelto con 8/8 tests en verde, repositorio oficial unificado en GitHub (Ep. 001–049) y cuaderno NotebookLM.</p>
+      <p class="article-deck lang-en" hidden>Now live on YouTube in 4K at 60 fps (27:32, Spanish narration): Episode 49 picks up right after Episode 48 with a deep systems dive into lifetimes (&#x27;a, elision, zero-copy structs, and &#x27;static), upgrades the course to Rust 2024 Edition (RPIT + use&lt;&#x27;a&gt;, let chains, cargo fix), and delivers a complete verified zero-copy log parser challenge (8/8 tests passing), a unified GitHub repo (Ep. 001–049), and a NotebookLM companion.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/curso-rust-ep049-lifetimes-rust-2024.webp" alt="Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/dKnXTls9_hc" target="_blank" rel="noopener noreferrer">Ver Episodio 49 en YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Lista completa del Curso de Rust (Ep. 001–049) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Repositorio Oficial en GitHub (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">NotebookLM del Curso de Rust ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener noreferrer">The Rust Programming Language (Oficial) ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/edition-guide/rust-2024/" target="_blank" rel="noopener noreferrer">Guía Oficial de Rust 2024 Edition ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/dKnXTls9_hc" target="_blank" rel="noopener noreferrer">Watch Episode 49 on YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Full Rust Course Playlist (Ep. 001–049) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Official GitHub Repository (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">Rust Course NotebookLM Companion ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener noreferrer">The Rust Programming Language (Official Book) ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/edition-guide/rust-2024/" target="_blank" rel="noopener noreferrer">Official Rust 2024 Edition Guide ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está publicado en abierto en <strong><a href="https://youtu.be/dKnXTls9_hc" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>27:32</code>)</a></strong> el <strong>Episodio 49</strong> con el que retomamos el <strong>Curso de Rust orientado a programadores de C y C++</strong> (y accesible desde la base), enlazando directamente tras el episodio 48 y actualizando toda la serie a la <strong>Edición Rust 2024</strong> con referencias de <em>The Rust Programming Language (3.ª Edición)</em>, <em>Programming Rust</em>, <em>Rust for C++ Developers</em> y <em>Effective Rust</em>.</p>
+<h3>Qué vemos en este episodio, desafío y repositorio unificado</h3>
+<ul>
+<li>*<em>De C/C++ al </em>Borrow Checker<em> sin mitos:</em><em> por qué un <code>std::string_view</code> o puntero crudo en C++ permite compilar código con </em>dangling pointers<em> y </em>Use-After-Free* silenciosos, y cómo una etiqueta <code>&#x27;a</code> en Rust describe la intersección común de ámbitos sin alargar ni acortar la vida real de los datos.</li>
+<li><strong>Lectura real de <code>rustc</code> (<code>E0597</code>) y reglas de elisión:</strong> análisis paso a paso del diagnóstico <code>E0597</code> del compilador, las tres reglas deterministas de elisión automática, lifetimes independientes entre parámetros y detección real con <code>cargo clippy</code> (<code>clippy::needless_lifetimes</code>).</li>
+<li>*<em>Arquitectura </em>zero-copy<em> y la verdad sobre <code>&#x27;static</code>:</em><em> definición de <code>structs</code> con referencias prestadas (<code>Extracto&lt;&#x27;a&gt;</code>) frente a copias en el </em>heap<em>, combinación de genéricos + </em>trait bounds* + lifetimes (<code>&lt; &#x27;a, T &gt; where T: Display</code>), distinción entre <code>&amp;&#x27;static str</code> (<code>.rodata</code>) y restricciones <code>T: &#x27;static</code>, y por qué no debemos usar <code>&#x27;static</code> como parche rápido.</li>
+<li><strong>Novedades prácticas de Rust 2024 Edition:</strong> captura explícita de lifetimes en <em>RPIT</em> con <code>+ use&lt;&#x27;a&gt;</code>, condiciones encadenadas limpias con <code>let chains</code> (<code>if let ... &amp;&amp; ...</code>), bloques <code>unsafe extern</code>, funciones de entorno <code>unsafe</code>, palabra reservada <code>gen</code> y migración automática con <code>cargo fix --edition</code>.</li>
+<li><strong>Desafío Práctico 049 resuelto y verificado:</strong> implementación completa paso a paso de un <em>parser</em> 100% <em>zero-copy</em> de logs estructurados (<code>RegistroLog&lt;&#x27;a&gt;</code>, <code>parsear_log_zero_copy</code> y <code>filtrar_errores_zero_copy</code>), verificado con <strong>8/8 tests de integración en verde</strong> y <strong>0 advertencias en <code>cargo clippy --all-targets -- -D warnings</code></strong>.</li>
+<li><strong>Repositorio unificado en GitHub y recursos de estudio:</strong> estrenamos el repositorio oficial <a href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer"><code>0utKast/curso-rust</code></a>, donde ya conviven tanto el proyecto verificado del Episodio 49 como el archivo histórico completo de prácticas de los <strong>Episodios 001 al 048</strong>, junto al acceso directo al <strong>NotebookLM del curso</strong>.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/dKnXTls9_hc" title="Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now live in open access on <strong><a href="https://youtu.be/dKnXTls9_hc" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>27:32</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and English/Spanish documentation on GitHub)</em> is <strong>Episode 49</strong>, relaunching our <strong>Rust Course for C and C++ developers</strong> right where Episode 48 left off and upgrading the entire track to the <strong>Rust 2024 Edition</strong>, grounded in <em>The Rust Programming Language (3rd Edition)</em>, <em>Programming Rust</em>, <em>Rust for C++ Developers</em>, and <em>Effective Rust</em>.</p>
+<h3>Episode Breakdown, Practical Challenge &amp; Unified Repository</h3>
+<ul>
+<li><strong>From C/C++ Dangling Pointers to the Borrow Checker:</strong> why C++ allows returning a dangling <code>std::string_view</code> or raw pointer silently until runtime, and how Rust&#x27;s <code>&#x27;a</code> parameters describe the common scope intersection between references without altering runtime data lifetimes.</li>
+<li><strong>Reading Real <code>rustc</code> Diagnostics (<code>E0597</code>) &amp; Elision Rules:</strong> step-by-step walkthrough of real compiler output (<code>E0597</code>), the three deterministic lifetime elision rules, independent parameter lifetimes, and live <code>cargo clippy</code> detection of <code>clippy::needless_lifetimes</code>.</li>
+<li><strong>Zero-Copy Structs &amp; <code>&#x27;static</code> Without Misconceptions:</strong> building non-owning <code>struct</code> wrappers (<code>Extracto&lt;&#x27;a&gt;</code>), combining generics + trait bounds + lifetimes (<code>where T: Display</code>), separating <code>&amp;&#x27;static str</code> literals in <code>.rodata</code> from <code>T: &#x27;static</code> bounds, and avoiding <code>&#x27;static</code> as a quick compiler-silencing crutch.</li>
+<li><strong>Practical Rust 2024 Edition Features:</strong> precise lifetime capture in return-position <code>impl Trait</code> (<code>+ use&lt;&#x27;a&gt;</code>), flattened <code>let chains</code> (<code>if let ... &amp;&amp; ...</code>), <code>unsafe extern</code> blocks, <code>unsafe</code> env mutators, the reserved <code>gen</code> keyword, and migrating crates cleanly with <code>cargo fix --edition</code>.</li>
+<li><strong>Verified Challenge 049 Solution:</strong> full implementation of a 100% zero-copy structured log parser (<code>RegistroLog&lt;&#x27;a&gt;</code>, <code>parsear_log_zero_copy</code>, and <code>filtrar_errores_zero_copy</code>) backed by <strong>8/8 passing integration tests</strong> and <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code>.</li>
+<li><strong>Unified GitHub Repository &amp; Study Companion:</strong> launching <a href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer"><code>0utKast/curso-rust</code></a>, consolidating Episode 49&#x27;s Cargo crate alongside the full historical archive from <strong>Episodes 001–048</strong>, paired with the course&#x27;s dedicated <strong>NotebookLM</strong> workspace.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="xbox-rust-refactorizacion-agentes-fin-electron.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Xbox en Rust (1,7 s) y el fin de Electron: Refactorizar con Agentes ya es Práctica Cotidiana</strong><strong class="lang-en" hidden>Xbox in Rust (1.7 s) &amp; the End of Electron: Agent-Driven Refactoring Is Now Daily Practice</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:curso-rust-ep049-lifetimes-rust-2024" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>

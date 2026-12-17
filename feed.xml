@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition</title>
+      <link>https://videotutoriales.com/posts/curso-rust-ep049-lifetimes-rust-2024.html</link>
+      <guid>https://videotutoriales.com/posts/curso-rust-ep049-lifetimes-rust-2024.html</guid>
+      <pubDate>Thu, 17 Dec 2026 13:45:00 +0000</pubDate>
+      <description>Ya disponible en YouTube en 4K a 60 fps (27:32, en español) el Episodio 49 del Curso de Rust desde C y C++: cerramos los lifetimes en profundidad (&#x27;a, elisión, structs zero-copy y &#x27;static), actualizamos el curso a Rust 2024 Edition (RPIT + use&lt;&#x27;a&gt;, let chains, cargo fix) e incluimos un desafío real resuelto con 8/8 tests en verde, repositorio oficial unificado en GitHub (Ep. 001–049) y cuaderno NotebookLM.</description>
+    </item>
+    <item>
       <title>Xbox en Rust (1,7 s) y el fin de Electron: Refactorizar con Agentes ya es Práctica Cotidiana</title>
       <link>https://videotutoriales.com/posts/xbox-rust-refactorizacion-agentes-fin-electron.html</link>
       <guid>https://videotutoriales.com/posts/xbox-rust-refactorizacion-agentes-fin-electron.html</guid>
