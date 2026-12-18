@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:56:44Z",
+  "updatedAt": "2026-12-18T13:35:12Z",
   "count": 29,
   "repos": [
     {
@@ -9,7 +9,7 @@
       "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
       "language": "Rust",
       "stars": 0,
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "topics": []
     },
     {
