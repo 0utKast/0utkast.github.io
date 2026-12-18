@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++ — 0utKast Dispatch</title>
+  <meta name="description" content="Ya publicado en YouTube en 4K a 60 fps (27:24, narración en español) el Episodio 50 del Curso de Rust: analizamos los Utility Traits esenciales en producción (cláusulas where y Blanket Impls, Drop y RAII en orden LIFO + error E0040, Deref sin herencia C++, From/Into y TryFrom/TryInto, AsRef frente a Borrow) y la sobrecarga de operadores con std::ops, PartialEq vs. Eq/NaN (E0277), cerrando con el Desafío 050 (tipo matemático Vec2D con 8/8 tests en verde y 0 avisos en cargo clippy)." />
+  <meta property="og:title" content="Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++" />
+  <meta property="og:description" content="Ya publicado en YouTube en 4K a 60 fps (27:24, narración en español) el Episodio 50 del Curso de Rust: analizamos los Utility Traits esenciales en producción (cláusulas where y Blanket Impls, Drop y RAII en orden LIFO + error E0040, Deref sin herencia C++, From/Into y TryFrom/TryInto, AsRef frente a Borrow) y la sobrecarga de operadores con std::ops, PartialEq vs. Eq/NaN (E0277), cerrando con el Desafío 050 (tipo matemático Vec2D con 8/8 tests en verde y 0 avisos en cargo clippy)." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/curso-rust-ep050-utility-traits-operadores.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-18" data-es="18/12/2026" data-en="Dec 18, 2026">18/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++</h1>
+      <h1 class="article-headline lang-en" hidden>Rust Course (Ep. 50): Utility Traits &amp; std::ops Operator Overloading vs. C++</h1>
+
+      <p class="article-deck lang-es">Ya publicado en YouTube en 4K a 60 fps (27:24, narración en español) el Episodio 50 del Curso de Rust: analizamos los Utility Traits esenciales en producción (cláusulas where y Blanket Impls, Drop y RAII en orden LIFO + error E0040, Deref sin herencia C++, From/Into y TryFrom/TryInto, AsRef frente a Borrow) y la sobrecarga de operadores con std::ops, PartialEq vs. Eq/NaN (E0277), cerrando con el Desafío 050 (tipo matemático Vec2D con 8/8 tests en verde y 0 avisos en cargo clippy).</p>
+      <p class="article-deck lang-en" hidden>Now live on YouTube in 4K at 60 fps (27:24, Spanish narration with verified Rust 2024 source code on GitHub): Episode 50 covers production Utility Traits (where clauses, blanket implementations, Drop/RAII LIFO cleanup &amp; error E0040, Deref without C++ inheritance, From/TryFrom, AsRef vs. Borrow) alongside std::ops operator overloading, PartialEq vs. Eq/NaN (E0277), and verified Challenge 050 (stack-allocated Vec2D with 8/8 passing tests and 0 clippy warnings).</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/curso-rust-ep050-utility-traits-operadores.webp" alt="Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/E4MbQ2-duRg" target="_blank" rel="noopener noreferrer">Ver Episodio 50 en YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Lista completa del Curso de Rust (Ep. 001–050) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep050_utility_traits_y_operadores" target="_blank" rel="noopener noreferrer">Código fuente y Desafío 050 en GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Repositorio Oficial en GitHub (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">NotebookLM del Curso de Rust ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/std/ops/index.html" target="_blank" rel="noopener noreferrer">Documentación oficial std::ops (Rust) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/E4MbQ2-duRg" target="_blank" rel="noopener noreferrer">Watch Episode 50 on YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Full Rust Course Playlist (Ep. 001–050) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep050_utility_traits_y_operadores" target="_blank" rel="noopener noreferrer">Episode 50 Source &amp; Challenge on GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Official GitHub Repository (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">Rust Course NotebookLM Companion ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/std/ops/index.html" target="_blank" rel="noopener noreferrer">Official std::ops Documentation (Rust) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está publicado en abierto en <strong><a href="https://youtu.be/E4MbQ2-duRg" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>27:24</code>)</a></strong> el <strong>Episodio 50</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, dedicado a la caja de herramientas de los <strong>Utility Traits</strong> estándar y la <strong>sobrecarga ergonómica de operadores con <code>std::ops</code></strong> bajo <strong>Rust 2024 Edition</strong>, contrastando cada mecanismo con los destructores, constructores implícitos, herencia y operadores de C++.</p>
+<h3>Contenidos técnicos del episodio, diagnósticos y Desafío 050</h3>
+<ul>
+<li>*<em>Cláusulas <code>where</code>, </em>Blanket Implementations<em> y Regla de Coherencia:</em><em> cómo un único bloque genérico otorga <code>ResumenTecnico</code> a cualquier tipo que implemente <code>Display + Debug</code> con comprobación previa en compilación frente a </em>templates<em>/SFINAE de C++, respetando la </em>Orphan Rule*.</li>
+<li><strong><code>Drop</code> y RAII determinista (LIFO) frente a destructores C++ (<code>~T()</code>):</strong> incompatibilidad estricta entre <code>Drop</code> y <code>Copy</code> para impedir <code>double-free</code>, demostración paso a paso de orden inverso LIFO con <code>GuardiaRecurso</code> y <code>GuardiaContador&lt;&#x27;a&gt;</code>, uso de <code>std::mem::drop</code> por movimiento y lectura del error real <code>E0040</code> al intentar invocar <code>g.drop()</code>.</li>
+<li>*<em><code>Deref</code> y </em>Deref Coercion<em> sin simular herencia C++:</em>* cómo el compilador encadena <code>&amp;TextoSeguro</code> en <code>&amp;String</code> y <code>&amp;str</code> a coste cero mediante <code>Deref&lt;Target = str&gt;</code>, y la regla clave de diseño para reservar <code>Deref</code> exclusivamente a punteros inteligentes o contenedores sin emular POO clásica.</li>
+<li><strong>Conversiones explícitas frente a coerciones ocultas:</strong> <code>From</code> / <code>Into</code> para conversiones infalibles (<code>PuertoRed</code>) frente a <code>TryFrom</code> / <code>TryInto</code> con <code>ErrorPuerto</code> explícito y operador <code>?</code>, eliminando truncamientos y constructores implícitos silenciosos propios de C++.</li>
+<li>*<em><code>AsRef</code> frente a <code>Borrow</code> en <code>HashMap</code> (</em>zero-allocation<em>):</em>* diferencias contractuales entre aceptar vistas flexibles (<code>AsRef&lt;str&gt;</code>) y exigir exactamente el mismo <code>Hash</code>, <code>Eq</code> y <code>Ord</code> que la clave propietaria (<code>Borrow&lt;str&gt;</code>) para buscar con <code>&amp;str</code> sin reservar un <code>String</code> temporal.</li>
+<li><strong>Sobrecarga de operadores <code>std::ops</code>, <code>PartialEq</code> vs. <code>Eq</code> y la trampa de <code>NaN</code> (<code>E0277</code>):</strong> operadores aritméticos por valor (<code>Add</code>, <code>Sub</code>, <code>Mul</code>, <code>Neg</code>, <code>AddAssign</code>, <code>Index</code>), multiplicación conmutativa (<code>Vec2D <em> f64</code> y <code>f64 </em> Vec2D</code>) y análisis real de <code>error[E0277]</code> explicando por qué los flotantes IEEE 754 no implementan <code>Eq</code>.</li>
+<li><strong>Desafío Práctico 050 resuelto y verificado:</strong> implementación del tipo matemático <code>Vec2D</code> de 16 bytes contiguos en pila, integración ergonómica con <code>Into&lt;Vec2D&gt;</code> (<code>integrar_movimiento</code>), <strong>8/8 tests de integración en verde</strong> (<code>assert_ne!(nan, nan)</code> y <code>#[should_panic]</code>) y <strong>0 avisos en <code>cargo clippy --all-targets -- -D warnings</code></strong>, disponible íntegro en <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep050_utility_traits_y_operadores" target="_blank" rel="noopener noreferrer"><code>proyectos/ep050_utility_traits_y_operadores/</code></a>.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/E4MbQ2-duRg" title="Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now live in open access on <strong><a href="https://youtu.be/E4MbQ2-duRg" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>27:24</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, paired with verified Rust 2024 source code and English/Spanish documentation on GitHub)</em> is <strong>Episode 50</strong> of the <strong>Rust Course for C and C++ developers</strong>, diving into Rust&#x27;s standard <strong>Utility Traits</strong> and zero-cost <strong>operator overloading with <code>std::ops</code></strong>, directly contrasted against C++ destructors, implicit constructors, inheritance, and free-function operators.</p>
+<h3>Technical Breakdown, Compiler Diagnostics &amp; Challenge 050</h3>
+<ul>
+<li><strong><code>where</code> Clauses, Blanket Implementations &amp; Coherence:</strong> giving every <code>Display + Debug</code> type <code>ResumenTecnico</code> through one generic <code>impl</code> block while preventing downstream crate conflicts via the Orphan Rule and upfront type checking instead of SFINAE surprises.</li>
+<li><strong>Deterministic <code>Drop</code> &amp; LIFO RAII vs. C++ <code>~T()</code> Destructors:</strong> why <code>Drop</code> and <code>Copy</code> are mutually exclusive to eliminate double-free hazards, live LIFO drop verification with <code>GuardiaRecurso</code> and <code>GuardiaContador&lt;&#x27;a&gt;</code>, move-based <code>std::mem::drop</code>, and real <code>rustc</code> error <code>E0040</code> on <code>g.drop()</code>.</li>
+<li><strong><code>Deref</code> &amp; Deref Coercion Without C++ Inheritance:</strong> zero-cost compiler reference adaptation (<code>&amp;TextoSeguro</code> to <code>&amp;String</code> to <code>&amp;str</code> via <code>Deref&lt;Target = str&gt;</code>) alongside the core architectural guideline against abusing <code>Deref</code> to mimic OOP inheritance.</li>
+<li><strong>Explicit Safe Conversions (<code>From</code> / <code>Into</code> &amp; <code>TryFrom</code> / <code>TryInto</code>):</strong> replacing silent C++ implicit constructors and narrowing conversions with infallible <code>From</code> implementations and fallible <code>TryFrom</code> parsing returning typed errors (<code>ErrorPuerto</code>) cleanly through <code>?</code>.</li>
+<li><strong><code>AsRef</code> vs. <code>Borrow</code> in <code>HashMap</code> Lookups:</strong> separating generic parameter flexibility (<code>AsRef&lt;str&gt;</code>) from strict hash, equality, and ordering invariants (<code>Borrow&lt;str&gt;</code>) enabling zero-allocation lookups with <code>&amp;str</code> keys.</li>
+<li><strong><code>std::ops</code> Operator Overloading, <code>PartialEq</code> vs. <code>Eq</code> &amp; the IEEE 754 <code>NaN</code> Trap (<code>E0277</code>):</strong> value-based arithmetic traits (<code>Add</code>, <code>Sub</code>, <code>Mul</code>, <code>Neg</code>, <code>AddAssign</code>, <code>Index</code>), commutative scalar multiplication (<code>Vec2D <em> f64</code> and <code>f64 </em> Vec2D</code>), and inspecting real compiler output (<code>E0277</code>) showing why <code>f64</code> refuses <code>Eq</code>.</li>
+<li><strong>Verified Challenge 050 (<code>Vec2D</code> on the Stack):</strong> full walkthrough of a contiguous 16-byte stack vector type with generic <code>Into&lt;Vec2D&gt;</code> physics integration (<code>integrar_movimiento</code>), backed by <strong>8/8 passing integration tests</strong> (<code>assert_ne!(nan, nan)</code> and <code>#[should_panic]</code>) and <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code> in <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep050_utility_traits_y_operadores" target="_blank" rel="noopener noreferrer"><code>proyectos/ep050_utility_traits_y_operadores/</code></a>.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="curso-rust-ep049-lifetimes-rust-2024.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition</strong><strong class="lang-en" hidden>Rust Course Relaunch (Ep. 49): Deep Dive into Lifetimes &amp; Rust 2024 Edition</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:curso-rust-ep050-utility-traits-operadores" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>

@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++</title>
+      <link>https://videotutoriales.com/posts/curso-rust-ep050-utility-traits-operadores.html</link>
+      <guid>https://videotutoriales.com/posts/curso-rust-ep050-utility-traits-operadores.html</guid>
+      <pubDate>Fri, 18 Dec 2026 14:07:00 +0000</pubDate>
+      <description>Ya publicado en YouTube en 4K a 60 fps (27:24, narración en español) el Episodio 50 del Curso de Rust: analizamos los Utility Traits esenciales en producción (cláusulas where y Blanket Impls, Drop y RAII en orden LIFO + error E0040, Deref sin herencia C++, From/Into y TryFrom/TryInto, AsRef frente a Borrow) y la sobrecarga de operadores con std::ops, PartialEq vs. Eq/NaN (E0277), cerrando con el Desafío 050 (tipo matemático Vec2D con 8/8 tests en verde y 0 avisos en cargo clippy).</description>
+    </item>
+    <item>
       <title>Relanzamiento del Curso de Rust (Ep. 49): Lifetimes en Profundidad y Rust 2024 Edition</title>
       <link>https://videotutoriales.com/posts/curso-rust-ep049-lifetimes-rust-2024.html</link>
       <guid>https://videotutoriales.com/posts/curso-rust-ep049-lifetimes-rust-2024.html</guid>
