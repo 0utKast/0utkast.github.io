@@ -11,5 +11,18 @@ routes = [
 binding = "BUCKET"
 bucket_name = "videotutoriales-games"
 
+[[d1_databases]]
+binding = "CIV2_DB"
+database_name = "civ2web-db"
+database_id = "10feec90-d80c-4b66-97db-c20243025103"
+
 [vars]
-GAMES_JSON = "{\"puesto-avanzado-13\":\"puesto-avanzado-13-v2\"}"
+GAMES_JSON = "{\"puesto-avanzado-13\":\"puesto-avanzado-13-v2\",\"civ2web\":\"civ2web-v1\"}"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 0.2

@@ -1,6 +1,8 @@
 // Multi-game Cloudflare Worker in front of a shared R2 bucket (`videotutoriales-games`)
-// serving Unreal Engine Wasm/WebGPU stages under `/<game-slug>/...` with cross-origin isolation.
-// Bindings: BUCKET (R2), env.GAMES_JSON (JSON map: slug -> R2 key prefix), env.DEFAULT_ARGS (optional).
+// serving games under `/<game-slug>/...` with cross-origin isolation + Civ2Web Online API (`/civ2web/api/*`).
+// Bindings: BUCKET (R2), CIV2_DB (D1), IP_SALT (Secret), env.GAMES_JSON (JSON map: slug -> R2 key prefix), env.DEFAULT_ARGS (optional).
+
+import { handleCiv2WebApi } from './civ2webApi.js';
 
 const TYPES = {
   wasm: 'application/wasm',
@@ -16,7 +18,32 @@ const TYPES = {
   txt: 'text/plain; charset=utf-8',
   svg: 'image/svg+xml',
   ico: 'image/x-icon',
+  mp4: 'video/mp4',
+  mp3: 'audio/mpeg',
+  wav: 'audio/wav',
+  ogg: 'audio/ogg',
+  glb: 'model/gltf-binary',
+  gltf: 'model/gltf+json',
+  bin: 'application/octet-stream',
+  mp: 'application/octet-stream',
+  woff2: 'font/woff2',
 };
+
+const LONG_MEDIA_EXTS = new Set([
+  'mp4',
+  'mp3',
+  'wav',
+  'ogg',
+  'webp',
+  'png',
+  'jpg',
+  'glb',
+  'gltf',
+  'bin',
+  'mp',
+  'woff2',
+]);
+const HASHED_ASSET_RE = /^assets\/[^/]+-[A-Za-z0-9_-]{8,}\.(js|css)$/;
 
 const DEFAULT_GAMES = {
   'puesto-avanzado-13': 'puesto-avanzado-13-v1',
@@ -40,7 +67,13 @@ function baseHeaders(path) {
   h.set('Cross-Origin-Opener-Policy', 'same-origin');
   h.set('Cross-Origin-Embedder-Policy', 'require-corp');
   h.set('Cross-Origin-Resource-Policy', 'cross-origin');
-  h.set('Cache-Control', 'no-cache, no-transform');
+  if (HASHED_ASSET_RE.test(path)) {
+    h.set('Cache-Control', 'public, max-age=31536000, immutable');
+  } else if (LONG_MEDIA_EXTS.has(ext)) {
+    h.set('Cache-Control', 'public, max-age=604800, no-transform');
+  } else {
+    h.set('Cache-Control', 'no-cache, no-transform');
+  }
   h.set('X-Content-Type-Options', 'nosniff');
   h.set('Accept-Ranges', 'bytes');
   return h;
@@ -69,13 +102,17 @@ function acceptsBrotli(header) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    const rawPathname = decodeURIComponent(url.pathname).replace(/\/{2,}/g, '/');
+
+    if (rawPathname === '/civ2web/api' || rawPathname.startsWith('/civ2web/api/')) {
+      return handleCiv2WebApi(request, env, ctx);
+    }
+
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return new Response(null, { status: 405 });
     }
-
-    const url = new URL(request.url);
-    const rawPathname = decodeURIComponent(url.pathname).replace(/\/{2,}/g, '/');
 
     if (rawPathname === '/' || rawPathname === '') {
       return Response.redirect('https://videotutoriales.com/games/', 302);
