@@ -40,7 +40,6 @@ const LONG_MEDIA_EXTS = new Set([
   'glb',
   'gltf',
   'bin',
-  'mp',
   'woff2',
 ]);
 const HASHED_ASSET_RE = /^assets\/[^/]+-[A-Za-z0-9_-]{8,}\.(js|css)$/;
