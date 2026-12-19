@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>ComfyUI: De Repo Open Source a $500M · Cómo Destruye el Mito de la IA y el Empleo</title>
+      <link>https://videotutoriales.com/posts/comfyui-control-creativo-startup-500m-ia.html</link>
+      <guid>https://videotutoriales.com/posts/comfyui-control-creativo-startup-500m-ia.html</guid>
+      <pubDate>Sat, 19 Dec 2026 16:35:00 +0000</pubDate>
+      <description>Ya público en YouTube en 4K a 60 fps (14:05, en español): analizamos cómo Comfy Org (ComfyUI) pasó de un repositorio abierto a superar los 4 millones de usuarios, acumular más de 60.000 nodos comunitarios y alcanzar una valoración de $500M resolviendo el mayor cuello de botella de la IA generativa: la edición precisa de imagen y vídeo. Incluye comparativa lado a lado del mismo plano de París Enigma, disección del grafo real Wan 2.2 I2V 14B (15 nodos + JSON API) e integración 3D con Blender y Unreal Engine.</description>
+    </item>
+    <item>
       <title>Civ2Web (Beta): estrategia histórica 4K en el navegador con WebGPU y consejeros con IA generativa local</title>
       <link>https://videotutoriales.com/posts/civ2web-beta-webgpu-ia-navegador.html</link>
       <guid>https://videotutoriales.com/posts/civ2web-beta-webgpu-ia-navegador.html</guid>

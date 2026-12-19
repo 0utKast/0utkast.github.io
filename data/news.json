@@ -1,7 +1,96 @@
 {
-  "updatedAt": "2026-12-19T12:55:00Z",
-  "count": 25,
+  "updatedAt": "2026-12-19T17:23:02Z",
+  "count": 26,
   "posts": [
+    {
+      "slug": "comfyui-control-creativo-startup-500m-ia",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T16:35:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/comfyui-control-creativo-startup-500m-ia.webp",
+      "youtube_es": "_KL6PYJBizs",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "ComfyUI: De Repo Open Source a $500M · Cómo Destruye el Mito de la IA y el Empleo",
+        "summary": "Ya público en YouTube en 4K a 60 fps (14:05, en español): analizamos cómo Comfy Org (ComfyUI) pasó de un repositorio abierto a superar los 4 millones de usuarios, acumular más de 60.000 nodos comunitarios y alcanzar una valoración de $500M resolviendo el mayor cuello de botella de la IA generativa: la edición precisa de imagen y vídeo. Incluye comparativa lado a lado del mismo plano de París Enigma, disección del grafo real Wan 2.2 I2V 14B (15 nodos + JSON API) e integración 3D con Blender y Unreal Engine.",
+        "tags": [
+          "ComfyUI",
+          "Comfy Org",
+          "IA Generativa",
+          "Emprendedores IA",
+          "Startups IA",
+          "Wan 2.2",
+          "Grafo Nodal",
+          "DAG",
+          "Blender",
+          "Unreal Engine",
+          "Open Source",
+          "O'Reilly Learning",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "ComfyUI: From Open-Source Repo to $500M · Breaking the AI Job-Loss Myth",
+        "summary": "Now public on YouTube in 4K at 60 fps (14:05, Spanish narration, paired with verified industry milestones and 4 O'Reilly Learning references): a deep dive into how Comfy Org (ComfyUI) grew from an open-source repository to over 4 million users, 60,000+ community nodes, and a $500M valuation by solving generative AI's hardest bottleneck—surgical editing for images and video. Features a live same-shot comparison from París Enigma, a walkthrough of a real 15-node Wan 2.2 I2V 14B DAG with JSON API Code Spotlight, and 3D integration with Blender and Unreal Engine.",
+        "tags": [
+          "ComfyUI",
+          "Comfy Org",
+          "Generative AI",
+          "AI Startups",
+          "Entrepreneurship",
+          "Wan 2.2",
+          "Node Graph",
+          "DAG",
+          "Blender",
+          "Unreal Engine",
+          "Open Source",
+          "O'Reilly Learning",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Videotutorial 4K60 (YouTube ES)",
+          "label_en": "Watch 4K60 Video Tutorial (YouTube ES)",
+          "url": "https://youtu.be/_KL6PYJBizs",
+          "primary": true
+        },
+        {
+          "label_es": "Repositorio Oficial de ComfyUI (GitHub)",
+          "label_en": "Official ComfyUI Repository (GitHub)",
+          "url": "https://github.com/comfyanonymous/ComfyUI"
+        },
+        {
+          "label_es": "O'Reilly: Video Generation with AI (Joseph Enochs)",
+          "label_en": "O'Reilly: Video Generation with AI (Joseph Enochs)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341653337/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Generative AI Design Patterns (Lakshmanan & Hapke)",
+          "label_en": "O'Reilly: Generative AI Design Patterns (Lakshmanan & Hapke)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341622654/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: AI Engineering (Chip Huyen)",
+          "label_en": "O'Reilly: AI Engineering (Chip Huyen)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098166298/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Prompt Engineering for Generative AI (Phoenix & Taylor)",
+          "label_en": "O'Reilly: Prompt Engineering for Generative AI (Phoenix & Taylor)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098153427/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/comfyui-control-creativo-startup-500m-ia.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/_KL6PYJBizs\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>14:05</code>)</a></strong> el nuevo videotutorial donde desmontamos el discurso catastrofista que reduce la inteligencia artificial generativa a la pérdida de empleo a través de un caso real y reciente: <strong>Comfy Org / ComfyUI</strong>, un repositorio abierto convertido en infraestructura esencial valorada en <strong>$500 millones</strong>.</p>\n<h3>Qué analizamos en el vídeo y referencias técnicas</h3>\n<ul>\n<li><strong>De repositorio abierto a valoración de $500M:</strong> recorremos la evolución de <strong>ComfyUI</strong> —lanzado en GitHub por <strong>Yannik Marek (<code>comfyanonymous</code>)</strong> y consolidado en <strong>Comfy Org</strong> junto a <strong>Yoland Yan</strong> (CEO) y <strong>Robin Huang</strong>— desde su Serie A de <code>$19M</code> a finales de 2024 hasta la ronda de <code>$30M</code> liderada por <strong>Craft Ventures</strong> (con <strong>Pace Capital</strong>, <strong>Chemistry Ventures</strong> y <strong>TruArrow</strong>) que sitúa la compañía en <code>~$48M</code> captados, <strong>más de 4 millones de usuarios</strong> y <strong>más de 60.000 nodos comunitarios</strong>.</li>\n<li><strong>El problema real de la «máquina tragaperras» y el último <code>20 %</code>:</strong> explicamos por qué las cajas de texto cerradas permiten llegar rápido al <code>70 %–80 %</code> de una idea, pero colapsan en producción al intentar retocar un único detalle sin reiniciar el ruido entero ni romper iluminación, rostro o coherencia temporal en vídeo (<em>Video Generation with AI</em> y <em>Prompt Engineering for Generative AI</em>).</li>\n<li><strong>Demo interactiva 4K — mismo plano lado a lado y grafo real <code>Wan 2.2 I2V 14B</code>:</strong> primero comparamos sobre *<em>exactamente el mismo plano de </em>París Enigma<em><strong> (Philippe Delancourt ante la Conciergerie) la toma fallida donde las gafas desaparecen y la torre muta frente a la toma estable anclada a su imagen de referencia (<code>START_IMAGE</code>). Después diseccionamos nuestro grafo real de </strong>15 nodos</em><em> (<code>Wan 2.2 I2V 14B</code> en doble muestreo <code>KSamplerAdvanced</code> de alto y bajo ruido, caché parcial en VRAM a <code>0 ms</code> y </em>Code Spotlight* del <strong>JSON API</strong> reproducible).</li>\n<li>*<em>Puente industrial con Blender y Unreal Engine + estrategia </em>Open Source<em> Día 0:</em><em> mostramos cómo separar nodos permite inyectar pases <code>Depth</code> y <code>Normal</code> renderizados gratis desde motores 3D (</em>Generative AI Design Patterns<em>) y cómo la arquitectura abierta garantiza soporte Día 0 e independencia total de proveedor combinando GPU local y APIs remotas en un mismo flujo (</em>AI Engineering*).</li>\n<li><strong>Nuevos oficios y receta emprendedora en 3 pasos:</strong> frente al mito de la automatización total, proliferan diseñadores de flujos nodales, integradores 3D, desarrolladores de nodos a medida y directores técnicos de <em>pipeline</em>. La lección práctica es directa: detectar dónde la IA falla en el último <code>20 %</code>, devolver control determinista en abierto y convertir esa fricción en ventaja competitiva.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/_KL6PYJBizs\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>14:05</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, backed by verified milestones and 4 O&#x27;Reilly Learning references)</em> is our new deep-dive tutorial challenging the social-media narrative that generative AI only destroys jobs—through the real-world rise of <strong>Comfy Org / ComfyUI</strong>, an open-source repository turned <strong>$500M</strong> production standard.</p>\n<h3>Technical Breakdown &amp; Key Takeaways</h3>\n<ul>\n<li><strong>From Open-Source Repo to a $500M Valuation:</strong> tracing <strong>ComfyUI</strong>—originally released on GitHub by <strong>Yannik Marek (<code>comfyanonymous</code>)</strong> and expanded into <strong>Comfy Org</strong> alongside CEO <strong>Yoland Yan</strong> and <strong>Robin Huang</strong>—from its <code>$19M</code> Series A in late 2024 to its <code>$30M</code> round led by <strong>Craft Ventures</strong> (with <strong>Pace Capital</strong>, <strong>Chemistry Ventures</strong>, and <strong>TruArrow</strong>), totaling <code>~$48M</code> raised, <strong>4M+ users</strong>, and <strong>60,000+ community-built nodes</strong>.</li>\n<li><strong>The &quot;Slot Machine&quot; Bottleneck &amp; the Critical Last <code>20%</code>:</strong> examining why monolithic prompt boxes reach <code>70%–80%</code> of an idea quickly yet break down in production whenever you need to fix a single detail without re-rolling the entire noise field or losing temporal consistency across video frames (<em>Video Generation with AI</em> and <em>Prompt Engineering for Generative AI</em>).</li>\n<li><strong>Interactive 4K Demo — Same-Shot Comparison &amp; Real 15-Node <code>Wan 2.2 I2V 14B</code> DAG:</strong> we place *<em>the exact same </em>París Enigma<em> shot<strong> (Philippe Delancourt in front of the Conciergerie) side by side—defective clip with vanishing glasses and morphing background vs. locked deterministic take anchored to <code>START_IMAGE</code>. Then we step through a real </strong>15-node <code>Wan 2.2 I2V 14B</code><strong> dual-<code>KSamplerAdvanced</code> workflow featuring <code>0 ms</code> partial VRAM caching and a </strong>JSON API</em><em> </em>Code Spotlight*.</li>\n<li><strong>Blender &amp; Unreal Engine 3D Control + Day-0 Open-Source Flywheel:</strong> showing how decoupled nodes ingest free <code>Depth</code> and <code>Normal</code> passes from 3D engines (<em>Generative AI Design Patterns</em>), while an open node ecosystem delivers Day-0 model support and full vendor independence by mixing local GPU steps with cloud APIs in one graph (<em>AI Engineering</em>).</li>\n<li><strong>New Technical Roles &amp; the 3-Step Playbook:</strong> rather than eliminating technical craft, generative AI shifts value toward nodal workflow designers, 3D pipeline integrators, custom node engineers, and technical directors—offering entrepreneurs a clear recipe: spot the last-<code>20%</code> bottleneck, restore deterministic open control, and build durable value around it.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "civ2web-beta-webgpu-ia-navegador",
       "date": "2026-12-19",
