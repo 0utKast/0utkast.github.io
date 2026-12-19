@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-18T14:10:21Z",
+  "updatedAt": "2026-12-19T00:14:03Z",
   "count": 29,
   "repos": [
+    {
+      "name": "starfield-vascos-secret",
+      "url": "https://github.com/0utKast/starfield-vascos-secret",
+      "homepage": "",
+      "description": "Vasco's Secret / El Secreto de Vasco (v1.0.0) - 3-Act Starfield Base-Game Campaign & Outpost Engineering Academy Mod (260 EN/ES Voices, Galileo III Corvette, Zero SFSE, 36p Graphic Novel & 4K Animated Short)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-19",
+      "topics": [
+        "graphic-novel",
+        "open-permissions",
+        "outpost",
+        "papyrus",
+        "spriggit",
+        "starfield",
+        "starfield-mod",
+        "vasco"
+      ]
+    },
     {
       "name": "curso-rust",
       "url": "https://github.com/0utKast/curso-rust",
@@ -115,25 +134,6 @@
         "qwen4",
         "react",
         "windows"
-      ]
-    },
-    {
-      "name": "starfield-vascos-secret",
-      "url": "https://github.com/0utKast/starfield-vascos-secret",
-      "homepage": "",
-      "description": "Vasco's Secret / El Secreto de Vasco (v1.0.0) - 3-Act Starfield Base-Game Campaign & Outpost Engineering Academy Mod (260 EN/ES Voices, Galileo III Corvette, Zero SFSE, 36p Graphic Novel & 4K Animated Short)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-11",
-      "topics": [
-        "graphic-novel",
-        "open-permissions",
-        "outpost",
-        "papyrus",
-        "spriggit",
-        "starfield",
-        "starfield-mod",
-        "vasco"
       ]
     },
     {

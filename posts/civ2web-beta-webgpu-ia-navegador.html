@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Civ2Web (Beta): estrategia histórica 4K en el navegador con WebGPU y consejeros con IA generativa local — 0utKast Dispatch</title>
+  <meta name="description" content="Publicamos en fase beta Civ2Web, un juego de estrategia histórica por turnos inspirado en los clásicos de civilizaciones y adaptado a las capacidades actuales del navegador: renderizado WebGPU 2D/3D, 7 mapas propios, guardado en la nube, soporte completo español/inglés y un Alto Consejo con Cronista Histórico impulsado por IA generativa local (Gemma) dentro del propio navegador." />
+  <meta property="og:title" content="Civ2Web (Beta): estrategia histórica 4K en el navegador con WebGPU y consejeros con IA generativa local" />
+  <meta property="og:description" content="Publicamos en fase beta Civ2Web, un juego de estrategia histórica por turnos inspirado en los clásicos de civilizaciones y adaptado a las capacidades actuales del navegador: renderizado WebGPU 2D/3D, 7 mapas propios, guardado en la nube, soporte completo español/inglés y un Alto Consejo con Cronista Histórico impulsado por IA generativa local (Gemma) dentro del propio navegador." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/civ2web-beta-webgpu.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-juegos lang-es">Juegos</span>
+        <span class="cat-badge cat-juegos lang-en" hidden>Games</span>
+        <time datetime="2026-12-19" data-es="19/12/2026" data-en="Dec 19, 2026">19/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Civ2Web (Beta): estrategia histórica 4K en el navegador con WebGPU y consejeros con IA generativa local</h1>
+      <h1 class="article-headline lang-en" hidden>Civ2Web (Beta): 4K Historical Strategy in the Browser with WebGPU and Local Generative AI Advisors</h1>
+
+      <p class="article-deck lang-es">Publicamos en fase beta Civ2Web, un juego de estrategia histórica por turnos inspirado en los clásicos de civilizaciones y adaptado a las capacidades actuales del navegador: renderizado WebGPU 2D/3D, 7 mapas propios, guardado en la nube, soporte completo español/inglés y un Alto Consejo con Cronista Histórico impulsado por IA generativa local (Gemma) dentro del propio navegador.</p>
+      <p class="article-deck lang-en" hidden>Introducing the playable beta of Civ2Web, a turn-based historical strategy game inspired by classic civilization builders and engineered for modern browser capabilities: WebGPU 2D/3D rendering, 7 custom maps, cloud saves, full Spanish/English support, and a High Council plus Historical Chronicler powered by local generative AI (Gemma) right inside your browser.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/civ2web-beta-webgpu.webp" alt="Civ2Web (Beta): estrategia histórica 4K en el navegador con WebGPU y consejeros con IA generativa local" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://juegos.videotutoriales.com/civ2web/" target="_blank" rel="noopener noreferrer">Jugar Civ2Web (Beta) ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/games/">Sección de Juegos ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/">Outkast Dispatch (La Central) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://juegos.videotutoriales.com/civ2web/" target="_blank" rel="noopener noreferrer">Play Civ2Web (Beta) ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/games/">Games Section ↗</a><a class="btn btn-secondary" href="https://videotutoriales.com/">Outkast Dispatch (Central Hub) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya puedes probar en fase <strong>beta</strong> <strong><a href="https://juegos.videotutoriales.com/civ2web/" target="_blank" rel="noopener noreferrer">Civ2Web</a></strong>, un nuevo título de la sección de <strong><a href="https://videotutoriales.com/games/">Juegos de videotutoriales.com</a></strong>: un juego de estrategia histórica por turnos en resolución <strong>4K</strong>, con mecánicas inspiradas en los grandes clásicos de construcción de civilizaciones, diseñado para demostrar hasta dónde llegan los navegadores actuales con <strong>WebGPU</strong> e <strong>inteligencia artificial generativa local</strong> ejecutada sin servidores externos de IA.</p>
+<h3>Estrategia clásica adaptada al navegador moderno</h3>
+<ul>
+<li><strong>Motor visual WebGPU 2D/3D:</strong> renderizado fluido en <strong>Chrome</strong> o <strong>Edge</strong> de escritorio sin descargas ni instaladores, con vista aérea de ciudad, modo mapa personalizado, rejilla adaptable y diseño responsivo para distintas resoluciones.</li>
+<li><strong>Sistemas profundos de civilización:</strong> <strong>7 mapas propios</strong> (incluida una Tierra grande esférica con barreras geográficas fieles), diferenciación entre colonos y trabajadores, árbol tecnológico interactivo con rutas hacia tecnologías clave, cambios de gobierno con efectos reales en felicidad y desorden civil, diplomacia, maravillas con efectos globales, polución, aeropuertos y carrera espacial.</li>
+<li><strong>Bilingüe desde el primer clic:</strong> selector completo <strong>Español / English</strong> en la pantalla inicial, menú reorganizado, sección separada de <strong>Trucos</strong> (revelar niebla de guerra con marca de partida) y gestor de <strong>Guardar/Cargar</strong> en pestañas (ranuras, autoguardados y archivo JSON).</li>
+<li><strong>Funciones online opcionales:</strong> cuentas de jugador con partidas guardadas en la nube y Salón de la Fama global servidos desde la infraestructura de <code>juegos.videotutoriales.com</code> (Cloudflare Workers, D1 y R2).</li>
+</ul>
+<h3>Consejeros clásicos reinventados con IA generativa en el navegador</h3>
+<p>El punto diferencial de <strong>Civ2Web</strong> es la integración opcional de <strong>Gemma</strong> en un <em>WebGPU Worker</em> 100% local en el navegador —complementada por un modo instantáneo determinista si no deseas descargar el modelo en caché— para transformar los antiguos consejeros estáticos en auténticas herramientas interactivas de estrategia:</p>
+<ul>
+<li><strong>Reunión del Alto Consejo (5 Ministros):</strong> los ministros de Defensa, Economía, Ciencia, Diplomacia e Interior debaten con datos reales y verificados de tu partida (ciudades propias, tesorería, riesgos de desorden, amenazas, tecnologías y mejores emplazamientos explorados para fundar nuevas ciudades respetando la niebla de guerra).</li>
+<li><strong>Cronista Histórico interactivo:</strong> analiza la evolución de todas las civilizaciones en cualquier turno, identifica fortalezas y puntos débiles del líder mundial y responde preguntas concretas sobre cómo mejorar tu posición hacia la victoria.</li>
+</ul>
+<h3>Un proyecto en fase beta y próximo vídeo explicativo 4K</h3>
+<p><strong>Civ2Web</strong> se publica abiertamente en <strong>fase beta</strong> con un doble objetivo: ofrecer una experiencia jugable real desde el navegador y mostrar en la práctica las capacidades actuales de la plataforma web y el potencial de la IA generativa local para revitalizar incluso géneros clásicos de estrategia. El enlace directo al portal central permanece disponible en <strong><a href="https://videotutoriales.com/"><code>https://videotutoriales.com/</code></a></strong>.</p>
+<p>Próximamente publicaremos un <strong>vídeo explicativo en 4K</strong> centrado en cómo hemos desarrollado <strong>Civ2Web</strong>: su arquitectura WebGPU, la adaptación de mecánicas clásicas al navegador moderno y la integración de la IA generativa local en el Alto Consejo y el Cronista Histórico.</p></div>
+      <div class="article-body lang-en" hidden><p>You can now play the <strong>beta</strong> of <strong><a href="https://juegos.videotutoriales.com/civ2web/" target="_blank" rel="noopener noreferrer">Civ2Web</a></strong>, the newest addition to the <strong><a href="https://videotutoriales.com/games/">videotutoriales.com Games hub</a></strong>: a <strong>4K</strong> turn-based historical strategy game with mechanics inspired by classic civilization builders, designed to showcase what modern browsers can deliver with <strong>WebGPU</strong> and <strong>local generative AI</strong> running directly on the client with no external AI servers required.</p>
+<h3>Classic Strategy Rebuilt for the Modern Browser</h3>
+<ul>
+<li><strong>WebGPU 2D/3D Rendering:</strong> smooth execution in desktop <strong>Chrome</strong> or <strong>Edge</strong> with zero installation, featuring an aerial city view, custom 2D map readability, toggleable grid, and an adaptive interface across screen resolutions.</li>
+<li><strong>Deep Civilization Mechanics:</strong> <strong>7 custom maps</strong> (including a large spherical Earth respecting real geographic barriers), separate Settlers and Workers, an interactive technology tree with path guidance, government regimes with real happiness and civil disorder rules, diplomacy, global wonder effects, pollution, airlifts, and a full space race.</li>
+<li><strong>Full Bilingual Support from Launch:</strong> instant <strong>Español / English</strong> switcher on the title screen, a reorganized main menu, a dedicated <strong>Cheats</strong> submenu (moving fog-of-war reveal out of View and flagging modified saves), and a tabbed <strong>Save/Load Manager</strong> (slots, autosaves, and JSON file export/import).</li>
+<li><strong>Optional Online Persistence:</strong> player accounts with cloud save slots and a global Hall of Fame hosted on <code>juegos.videotutoriales.com</code> (Cloudflare Workers, D1, and R2).</li>
+</ul>
+<h3>Classic Advisors Transformed by In-Browser Generative AI</h3>
+<p>The signature feature of <strong>Civ2Web</strong> is its optional <strong>Gemma</strong> integration running 100% locally inside a WebGPU Worker—paired with a fast deterministic instant mode when you prefer not to cache the local model—turning classic static advisor screens into genuinely interactive strategic partners:</p>
+<ul>
+<li><strong>High Council Meeting (5 Ministers):</strong> Defense, Economy, Science, Diplomacy, and Interior ministers debate your real, live empire telemetry (cities, treasury, disorder risks, threats, research, and explored expansion sites with real resources while strictly respecting fog of war).</li>
+<li><strong>Interactive Historical Chronicler:</strong> tracks the trajectory of every civilization at any turn, pinpoints strengths and weaknesses of the world leader, and answers direct questions on how to close the gap and win.</li>
+</ul>
+<h3>Open Beta Status &amp; Upcoming 4K Explainer Video</h3>
+<p><strong>Civ2Web</strong> launches transparently as a <strong>playable beta</strong> to prove both how far modern web browsers have come and how local generative AI can meaningfully enhance even classic turn-based strategy games. You can always find every release and update at our central hub: <strong><a href="https://videotutoriales.com/"><code>https://videotutoriales.com/</code></a></strong>.</p>
+<p>A <strong>4K explainer video</strong> is coming up next, walking through how <strong>Civ2Web</strong> was developed: the WebGPU architecture, adapting classic strategy mechanics to today&#x27;s browsers, and integrating local generative AI inside the High Council and Historical Chronicler.</p></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="curso-rust-ep050-utility-traits-operadores.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++</strong><strong class="lang-en" hidden>Rust Course (Ep. 50): Utility Traits &amp; std::ops Operator Overloading vs. C++</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:civ2web-beta-webgpu-ia-navegador" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>

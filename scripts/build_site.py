@@ -1399,8 +1399,8 @@ def render_games_hub(css_v: str, games_v: str, webmcp_v: str) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Juegos 3D WebGPU en el Navegador — 0utKast Dispatch</title>
-  <meta name="description" content="Sección de juegos web 3D creados por 0utKast con Unreal Engine 5.9 y WebGPU: juega en Chrome o Edge sin descargas ni instalación." />
+  <title>Juegos WebGPU e IA Local en el Navegador — 0utKast Dispatch</title>
+  <meta name="description" content="Sección de juegos web creados por 0utKast con WebGPU, IA generativa local en el navegador y Unreal Engine 5.9: juega en Chrome o Edge sin descargas ni instalación." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
   <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
@@ -1454,14 +1454,15 @@ def render_games_hub(css_v: str, games_v: str, webmcp_v: str) -> str:
     <section class="news-section" aria-labelledby="gamesCatalogHeading">
       <div class="section-head">
         <div>
-          <span class="section-kicker" data-es="CATÁLOGO INTERACTIVO · UNREAL ENGINE + WEBGPU" data-en="INTERACTIVE CATALOG · UNREAL ENGINE + WEBGPU">CATÁLOGO INTERACTIVO · UNREAL ENGINE + WEBGPU</span>
+          <span class="section-kicker" data-es="CATÁLOGO INTERACTIVO · WEBGPU + IA LOCAL + UNREAL ENGINE" data-en="INTERACTIVE CATALOG · WEBGPU + LOCAL AI + UNREAL ENGINE">CATÁLOGO INTERACTIVO · WEBGPU + IA LOCAL + UNREAL ENGINE</span>
           <h2 class="section-title" id="gamesCatalogHeading" data-es="Juegos Disponibles en el Navegador" data-en="Playable Browser Games Catalog">Juegos Disponibles en el Navegador</h2>
         </div>
 
         <div class="filter-bar" id="gamesFilterBar" role="group" aria-label="Game technology filter">
-          <button type="button" class="filter-chip is-active" data-filter="all">Todos (1)</button>
-          <button type="button" class="filter-chip" data-filter="webgpu">WebGPU (1)</button>
-          <button type="button" class="filter-chip" data-filter="ue5">Unreal Engine 5.9 (1)</button>
+          <button type="button" class="filter-chip is-active" data-filter="all">Todos</button>
+          <button type="button" class="filter-chip" data-filter="webgpu">WebGPU</button>
+          <button type="button" class="filter-chip" data-filter="webgpu-ai">IA Local (WebGPU)</button>
+          <button type="button" class="filter-chip" data-filter="ue5">Unreal Engine 5.9</button>
         </div>
       </div>
 
@@ -1542,7 +1543,7 @@ def write_llms_txt(
         f"- [Destacadas / Curated Highlights]({SITE_URL}/highlights/): External AI/O'Reilly/dev picks with curator commentary.",
         f"- [Sala de Cortos 4K / 4K Animated Shorts Theater]({SITE_URL}/shorts/): Free bilingual 4K UHD animated films.",
         f"- [0utKast Comics]({SITE_URL}/comics/): Free bilingual graphic novel reader + PDF/CBZ releases.",
-        f"- [Juegos WebGPU / Browser 3D Games]({SITE_URL}/games/): Unreal Engine 5.9 WebGPU titles playable in desktop Chrome/Edge.",
+        f"- [Juegos WebGPU / Browser Games]({SITE_URL}/games/): WebGPU + local generative AI strategy games (Civ2Web Beta) and Unreal Engine 5.9 WebGPU titles playable in desktop Chrome/Edge.",
         f"- [Libros de París / Illustrated Paris Guides]({SITE_URL}/books/): 6-volume series in ES/FR/EN on Amazon Kindle.",
         f"- [Comunidad / Open Community Forum]({SITE_URL}/community/): Open discussion threads without registration.",
         "",

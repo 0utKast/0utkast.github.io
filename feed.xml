@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Civ2Web (Beta): estrategia histórica 4K en el navegador con WebGPU y consejeros con IA generativa local</title>
+      <link>https://videotutoriales.com/posts/civ2web-beta-webgpu-ia-navegador.html</link>
+      <guid>https://videotutoriales.com/posts/civ2web-beta-webgpu-ia-navegador.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:15:00 +0000</pubDate>
+      <description>Publicamos en fase beta Civ2Web, un juego de estrategia histórica por turnos inspirado en los clásicos de civilizaciones y adaptado a las capacidades actuales del navegador: renderizado WebGPU 2D/3D, 7 mapas propios, guardado en la nube, soporte completo español/inglés y un Alto Consejo con Cronista Histórico impulsado por IA generativa local (Gemma) dentro del propio navegador.</description>
+    </item>
+    <item>
       <title>Curso de Rust (Ep. 50): Utility Traits y Sobrecarga de Operadores std::ops frente a C++</title>
       <link>https://videotutoriales.com/posts/curso-rust-ep050-utility-traits-operadores.html</link>
       <guid>https://videotutoriales.com/posts/curso-rust-ep050-utility-traits-operadores.html</guid>

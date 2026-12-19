@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Juegos 3D WebGPU en el Navegador — 0utKast Dispatch</title>
-  <meta name="description" content="Sección de juegos web 3D creados por 0utKast con Unreal Engine 5.9 y WebGPU: juega en Chrome o Edge sin descargas ni instalación." />
+  <title>Juegos WebGPU e IA Local en el Navegador — 0utKast Dispatch</title>
+  <meta name="description" content="Sección de juegos web creados por 0utKast con WebGPU, IA generativa local en el navegador y Unreal Engine 5.9: juega en Chrome o Edge sin descargas ni instalación." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
   <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
@@ -58,14 +58,15 @@
     <section class="news-section" aria-labelledby="gamesCatalogHeading">
       <div class="section-head">
         <div>
-          <span class="section-kicker" data-es="CATÁLOGO INTERACTIVO · UNREAL ENGINE + WEBGPU" data-en="INTERACTIVE CATALOG · UNREAL ENGINE + WEBGPU">CATÁLOGO INTERACTIVO · UNREAL ENGINE + WEBGPU</span>
+          <span class="section-kicker" data-es="CATÁLOGO INTERACTIVO · WEBGPU + IA LOCAL + UNREAL ENGINE" data-en="INTERACTIVE CATALOG · WEBGPU + LOCAL AI + UNREAL ENGINE">CATÁLOGO INTERACTIVO · WEBGPU + IA LOCAL + UNREAL ENGINE</span>
           <h2 class="section-title" id="gamesCatalogHeading" data-es="Juegos Disponibles en el Navegador" data-en="Playable Browser Games Catalog">Juegos Disponibles en el Navegador</h2>
         </div>
 
         <div class="filter-bar" id="gamesFilterBar" role="group" aria-label="Game technology filter">
-          <button type="button" class="filter-chip is-active" data-filter="all">Todos (1)</button>
-          <button type="button" class="filter-chip" data-filter="webgpu">WebGPU (1)</button>
-          <button type="button" class="filter-chip" data-filter="ue5">Unreal Engine 5.9 (1)</button>
+          <button type="button" class="filter-chip is-active" data-filter="all">Todos</button>
+          <button type="button" class="filter-chip" data-filter="webgpu">WebGPU</button>
+          <button type="button" class="filter-chip" data-filter="webgpu-ai">IA Local (WebGPU)</button>
+          <button type="button" class="filter-chip" data-filter="ue5">Unreal Engine 5.9</button>
         </div>
       </div>
 
@@ -102,7 +103,7 @@
       document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
     })();
   </script>
-  <script src="../js/games.js?v=2fa81dc4"></script>
+  <script src="../js/games.js?v=b1eeec02"></script>
   <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
 </body>
 </html>

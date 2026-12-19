@@ -3,12 +3,63 @@
   "portalUrl": "https://videotutoriales.com/games/",
   "games": [
     {
+      "id": "civ2web",
+      "slug": "civ2web",
+      "date": "2026-12-19",
+      "featured": true,
+      "status": "beta",
+      "engine": "WebGPU + IA Local",
+      "engineShort": "WebGPU + IA",
+      "engineKey": "webgpu-ai",
+      "runtime": "WebGPU + Gemma 4",
+      "runtimeKey": "webgpu",
+      "playUrl": "https://juegos.videotutoriales.com/civ2web/",
+      "dispatchUrl": "../posts/civ2web-beta-webgpu-ia-navegador.html",
+      "image": "assets/img/civ2web-beta-webgpu.webp",
+      "downloadSize": "~15 MB",
+      "es": {
+        "title": "Civ2Web (Beta)",
+        "subtitle": "Estrategia histórica 4K por turnos en el navegador · WebGPU + IA generativa local",
+        "summary": "Un juego de estrategia histórica inspirado en los clásicos por turnos, adaptado a las capacidades actuales del navegador con gráficos WebGPU 2D/3D, 7 mapas propios, árbol tecnológico interactivo, vista aérea de ciudad, guardado en la nube y un Alto Consejo con Cronista Histórico impulsado por IA generativa local (Gemma) dentro del propio navegador.",
+        "statusLabel": "Beta jugable en navegador",
+        "genre": "Estrategia histórica 4K",
+        "controls": "Ratón + Teclado (B fundar, O gobierno, D diplomacia, F6 árbol tech, F2 Consejo, F4 Cronista, Ctrl+S guardar)",
+        "requirements": "Chrome o Edge de escritorio con WebGPU · Sin instalación · IA local Gemma opcional (~1,5 GB en caché) y modo instantáneo integrado",
+        "tags": [
+          "WebGPU",
+          "IA Local",
+          "Gemma 4",
+          "Estrategia 4K",
+          "Beta",
+          "ES/EN"
+        ]
+      },
+      "en": {
+        "title": "Civ2Web (Beta)",
+        "subtitle": "4K turn-based historical strategy in your browser · WebGPU + local generative AI",
+        "summary": "A historical strategy game inspired by classic turn-based civilization builders, engineered for modern browser capabilities with WebGPU 2D/3D rendering, 7 custom maps, an interactive tech tree, aerial city view, cloud saves, and a local generative AI High Council & Historical Chronicler (Gemma) running directly inside the browser.",
+        "statusLabel": "Playable Beta in browser",
+        "genre": "4K Historical Strategy",
+        "controls": "Mouse + Keyboard (B found city, O government, D diplomacy, F6 tech tree, F2 Council, F4 Chronicler, Ctrl+S quick save)",
+        "requirements": "Desktop Chrome or Edge with WebGPU · Zero install · Optional local Gemma AI (~1.5 GB cached) plus built-in instant mode",
+        "tags": [
+          "WebGPU",
+          "Local AI",
+          "Gemma 4",
+          "4K Strategy",
+          "Beta",
+          "ES/EN"
+        ]
+      }
+    },
+    {
       "id": "puesto-avanzado-13",
       "slug": "puesto-avanzado-13",
       "date": "2026-12-12",
-      "featured": true,
+      "featured": false,
       "status": "playable",
       "engine": "Unreal Engine 5.9",
+      "engineShort": "UE 5.9",
       "engineKey": "ue5",
       "runtime": "WebGPU + Wasm",
       "runtimeKey": "webgpu",
@@ -50,5 +101,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T14:10:21Z"
+  "updatedAt": "2026-12-19T00:14:03Z"
 }

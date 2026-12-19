@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-18T14:10:21Z",
-  "count": 24,
+  "updatedAt": "2026-12-19T00:14:03Z",
+  "count": 25,
   "posts": [
+    {
+      "slug": "civ2web-beta-webgpu-ia-navegador",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T00:15:00Z",
+      "category": "juegos",
+      "featured": true,
+      "image": "assets/img/civ2web-beta-webgpu.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Civ2Web (Beta): estrategia histórica 4K en el navegador con WebGPU y consejeros con IA generativa local",
+        "summary": "Publicamos en fase beta Civ2Web, un juego de estrategia histórica por turnos inspirado en los clásicos de civilizaciones y adaptado a las capacidades actuales del navegador: renderizado WebGPU 2D/3D, 7 mapas propios, guardado en la nube, soporte completo español/inglés y un Alto Consejo con Cronista Histórico impulsado por IA generativa local (Gemma) dentro del propio navegador.",
+        "tags": [
+          "WebGPU",
+          "IA Local",
+          "Gemma 4",
+          "Estrategia 4K",
+          "Juegos Web",
+          "Beta"
+        ]
+      },
+      "en": {
+        "title": "Civ2Web (Beta): 4K Historical Strategy in the Browser with WebGPU and Local Generative AI Advisors",
+        "summary": "Introducing the playable beta of Civ2Web, a turn-based historical strategy game inspired by classic civilization builders and engineered for modern browser capabilities: WebGPU 2D/3D rendering, 7 custom maps, cloud saves, full Spanish/English support, and a High Council plus Historical Chronicler powered by local generative AI (Gemma) right inside your browser.",
+        "tags": [
+          "WebGPU",
+          "Local AI",
+          "Gemma 4",
+          "4K Strategy",
+          "Web Games",
+          "Beta"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Jugar Civ2Web (Beta)",
+          "label_en": "Play Civ2Web (Beta)",
+          "url": "https://juegos.videotutoriales.com/civ2web/",
+          "primary": true
+        },
+        {
+          "label_es": "Sección de Juegos",
+          "label_en": "Games Section",
+          "url": "https://videotutoriales.com/games/"
+        },
+        {
+          "label_es": "Outkast Dispatch (La Central)",
+          "label_en": "Outkast Dispatch (Central Hub)",
+          "url": "https://videotutoriales.com/"
+        }
+      ],
+      "url": "posts/civ2web-beta-webgpu-ia-navegador.html",
+      "body_es_html": "<p>Ya puedes probar en fase <strong>beta</strong> <strong><a href=\"https://juegos.videotutoriales.com/civ2web/\" target=\"_blank\" rel=\"noopener noreferrer\">Civ2Web</a></strong>, un nuevo título de la sección de <strong><a href=\"https://videotutoriales.com/games/\">Juegos de videotutoriales.com</a></strong>: un juego de estrategia histórica por turnos en resolución <strong>4K</strong>, con mecánicas inspiradas en los grandes clásicos de construcción de civilizaciones, diseñado para demostrar hasta dónde llegan los navegadores actuales con <strong>WebGPU</strong> e <strong>inteligencia artificial generativa local</strong> ejecutada sin servidores externos de IA.</p>\n<h3>Estrategia clásica adaptada al navegador moderno</h3>\n<ul>\n<li><strong>Motor visual WebGPU 2D/3D:</strong> renderizado fluido en <strong>Chrome</strong> o <strong>Edge</strong> de escritorio sin descargas ni instaladores, con vista aérea de ciudad, modo mapa personalizado, rejilla adaptable y diseño responsivo para distintas resoluciones.</li>\n<li><strong>Sistemas profundos de civilización:</strong> <strong>7 mapas propios</strong> (incluida una Tierra grande esférica con barreras geográficas fieles), diferenciación entre colonos y trabajadores, árbol tecnológico interactivo con rutas hacia tecnologías clave, cambios de gobierno con efectos reales en felicidad y desorden civil, diplomacia, maravillas con efectos globales, polución, aeropuertos y carrera espacial.</li>\n<li><strong>Bilingüe desde el primer clic:</strong> selector completo <strong>Español / English</strong> en la pantalla inicial, menú reorganizado, sección separada de <strong>Trucos</strong> (revelar niebla de guerra con marca de partida) y gestor de <strong>Guardar/Cargar</strong> en pestañas (ranuras, autoguardados y archivo JSON).</li>\n<li><strong>Funciones online opcionales:</strong> cuentas de jugador con partidas guardadas en la nube y Salón de la Fama global servidos desde la infraestructura de <code>juegos.videotutoriales.com</code> (Cloudflare Workers, D1 y R2).</li>\n</ul>\n<h3>Consejeros clásicos reinventados con IA generativa en el navegador</h3>\n<p>El punto diferencial de <strong>Civ2Web</strong> es la integración opcional de <strong>Gemma</strong> en un <em>WebGPU Worker</em> 100% local en el navegador —complementada por un modo instantáneo determinista si no deseas descargar el modelo en caché— para transformar los antiguos consejeros estáticos en auténticas herramientas interactivas de estrategia:</p>\n<ul>\n<li><strong>Reunión del Alto Consejo (5 Ministros):</strong> los ministros de Defensa, Economía, Ciencia, Diplomacia e Interior debaten con datos reales y verificados de tu partida (ciudades propias, tesorería, riesgos de desorden, amenazas, tecnologías y mejores emplazamientos explorados para fundar nuevas ciudades respetando la niebla de guerra).</li>\n<li><strong>Cronista Histórico interactivo:</strong> analiza la evolución de todas las civilizaciones en cualquier turno, identifica fortalezas y puntos débiles del líder mundial y responde preguntas concretas sobre cómo mejorar tu posición hacia la victoria.</li>\n</ul>\n<h3>Un proyecto en fase beta y próximo vídeo explicativo 4K</h3>\n<p><strong>Civ2Web</strong> se publica abiertamente en <strong>fase beta</strong> con un doble objetivo: ofrecer una experiencia jugable real desde el navegador y mostrar en la práctica las capacidades actuales de la plataforma web y el potencial de la IA generativa local para revitalizar incluso géneros clásicos de estrategia. El enlace directo al portal central permanece disponible en <strong><a href=\"https://videotutoriales.com/\"><code>https://videotutoriales.com/</code></a></strong>.</p>\n<p>Próximamente publicaremos un <strong>vídeo explicativo en 4K</strong> centrado en cómo hemos desarrollado <strong>Civ2Web</strong>: su arquitectura WebGPU, la adaptación de mecánicas clásicas al navegador moderno y la integración de la IA generativa local en el Alto Consejo y el Cronista Histórico.</p>",
+      "body_en_html": "<p>You can now play the <strong>beta</strong> of <strong><a href=\"https://juegos.videotutoriales.com/civ2web/\" target=\"_blank\" rel=\"noopener noreferrer\">Civ2Web</a></strong>, the newest addition to the <strong><a href=\"https://videotutoriales.com/games/\">videotutoriales.com Games hub</a></strong>: a <strong>4K</strong> turn-based historical strategy game with mechanics inspired by classic civilization builders, designed to showcase what modern browsers can deliver with <strong>WebGPU</strong> and <strong>local generative AI</strong> running directly on the client with no external AI servers required.</p>\n<h3>Classic Strategy Rebuilt for the Modern Browser</h3>\n<ul>\n<li><strong>WebGPU 2D/3D Rendering:</strong> smooth execution in desktop <strong>Chrome</strong> or <strong>Edge</strong> with zero installation, featuring an aerial city view, custom 2D map readability, toggleable grid, and an adaptive interface across screen resolutions.</li>\n<li><strong>Deep Civilization Mechanics:</strong> <strong>7 custom maps</strong> (including a large spherical Earth respecting real geographic barriers), separate Settlers and Workers, an interactive technology tree with path guidance, government regimes with real happiness and civil disorder rules, diplomacy, global wonder effects, pollution, airlifts, and a full space race.</li>\n<li><strong>Full Bilingual Support from Launch:</strong> instant <strong>Español / English</strong> switcher on the title screen, a reorganized main menu, a dedicated <strong>Cheats</strong> submenu (moving fog-of-war reveal out of View and flagging modified saves), and a tabbed <strong>Save/Load Manager</strong> (slots, autosaves, and JSON file export/import).</li>\n<li><strong>Optional Online Persistence:</strong> player accounts with cloud save slots and a global Hall of Fame hosted on <code>juegos.videotutoriales.com</code> (Cloudflare Workers, D1, and R2).</li>\n</ul>\n<h3>Classic Advisors Transformed by In-Browser Generative AI</h3>\n<p>The signature feature of <strong>Civ2Web</strong> is its optional <strong>Gemma</strong> integration running 100% locally inside a WebGPU Worker—paired with a fast deterministic instant mode when you prefer not to cache the local model—turning classic static advisor screens into genuinely interactive strategic partners:</p>\n<ul>\n<li><strong>High Council Meeting (5 Ministers):</strong> Defense, Economy, Science, Diplomacy, and Interior ministers debate your real, live empire telemetry (cities, treasury, disorder risks, threats, research, and explored expansion sites with real resources while strictly respecting fog of war).</li>\n<li><strong>Interactive Historical Chronicler:</strong> tracks the trajectory of every civilization at any turn, pinpoints strengths and weaknesses of the world leader, and answers direct questions on how to close the gap and win.</li>\n</ul>\n<h3>Open Beta Status &amp; Upcoming 4K Explainer Video</h3>\n<p><strong>Civ2Web</strong> launches transparently as a <strong>playable beta</strong> to prove both how far modern web browsers have come and how local generative AI can meaningfully enhance even classic turn-based strategy games. You can always find every release and update at our central hub: <strong><a href=\"https://videotutoriales.com/\"><code>https://videotutoriales.com/</code></a></strong>.</p>\n<p>A <strong>4K explainer video</strong> is coming up next, walking through how <strong>Civ2Web</strong> was developed: the WebGPU architecture, adapting classic strategy mechanics to today&#x27;s browsers, and integrating local generative AI inside the High Council and Historical Chronicler.</p>",
+      "categoryLabel": {
+        "es": "Juegos",
+        "en": "Games"
+      }
+    },
     {
       "slug": "curso-rust-ep050-utility-traits-operadores",
       "date": "2026-12-18",

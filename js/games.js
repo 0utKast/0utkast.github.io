@@ -5,7 +5,7 @@
 
   const I18N = {
     es: {
-      kicker: "JUEGOS WEB 3D · WEBGPU + UNREAL ENGINE",
+      kicker: "JUEGOS WEB · WEBGPU + IA LOCAL + UNREAL ENGINE",
       playNow: "Jugar ahora en navegador (WebGPU)",
       readDispatch: "Leer noticia de lanzamiento",
       noteLabel: "Nota técnica:",
@@ -17,6 +17,7 @@
       installZero: "0 MB",
       filterAll: "Todos",
       filterWebgpu: "WebGPU",
+      filterAi: "IA Local (WebGPU)",
       filterUe5: "Unreal Engine 5.9",
       controlsLbl: "Controles",
       requirementsLbl: "Requisitos",
@@ -25,7 +26,7 @@
       loadErr: "No se pudo cargar el catálogo de juegos en este momento.",
     },
     en: {
-      kicker: "3D WEB GAMES · WEBGPU + UNREAL ENGINE",
+      kicker: "WEB GAMES · WEBGPU + LOCAL AI + UNREAL ENGINE",
       playNow: "Play now in browser (WebGPU)",
       readDispatch: "Read launch dispatch",
       noteLabel: "Technical note:",
@@ -37,6 +38,7 @@
       installZero: "0 MB",
       filterAll: "All",
       filterWebgpu: "WebGPU",
+      filterAi: "Local AI (WebGPU)",
       filterUe5: "Unreal Engine 5.9",
       controlsLbl: "Controls",
       requirementsLbl: "Requirements",
@@ -105,7 +107,7 @@
           </div>
           <div class="cinema-stats">
             <div class="cinema-stat"><strong>${games.length}</strong><span>${esc(t("statGames"))}</span></div>
-            <div class="cinema-stat"><strong>UE 5.9</strong><span>${esc(t("statEngine"))}</span></div>
+            <div class="cinema-stat"><strong>${esc(feat.engineShort || feat.engine)}</strong><span>${esc(t("statEngine"))}</span></div>
             <div class="cinema-stat"><strong>WebGPU</strong><span>${esc(t("statRuntime"))}</span></div>
             <div class="cinema-stat"><strong>${esc(t("installZero"))}</strong><span>${esc(t("statInstall"))}</span></div>
           </div>
@@ -124,12 +126,14 @@
     if (!state.catalog) return;
     const games = state.catalog.games;
     const webgpuCount = games.filter((g) => g.runtimeKey === "webgpu").length;
+    const aiCount = games.filter((g) => g.engineKey === "webgpu-ai").length;
     const ue5Count = games.filter((g) => g.engineKey === "ue5").length;
 
     document.querySelectorAll("#gamesFilterBar .filter-chip").forEach((chip) => {
       const f = chip.dataset.filter;
       if (f === "all") chip.textContent = `${t("filterAll")} (${games.length})`;
       if (f === "webgpu") chip.textContent = `${t("filterWebgpu")} (${webgpuCount})`;
+      if (f === "webgpu-ai") chip.textContent = `${t("filterAi")} (${aiCount})`;
       if (f === "ue5") chip.textContent = `${t("filterUe5")} (${ue5Count})`;
       chip.classList.toggle("is-active", f === state.filter);
     });
