@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-19T00:14:52Z",
+  "updatedAt": "2026-12-19T12:55:00Z",
   "count": 29,
   "repos": [
+    {
+      "name": "curso-rust",
+      "url": "https://github.com/0utKast/curso-rust",
+      "homepage": "",
+      "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
+      "language": "Rust",
+      "stars": 0,
+      "pushedAt": "2026-12-19",
+      "topics": []
+    },
     {
       "name": "starfield-vascos-secret",
       "url": "https://github.com/0utKast/starfield-vascos-secret",
@@ -20,16 +30,6 @@
         "starfield-mod",
         "vasco"
       ]
-    },
-    {
-      "name": "curso-rust",
-      "url": "https://github.com/0utKast/curso-rust",
-      "homepage": "",
-      "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
-      "language": "Rust",
-      "stars": 0,
-      "pushedAt": "2026-12-18",
-      "topics": []
     },
     {
       "name": "cyberpunk2077-project-icarus",
