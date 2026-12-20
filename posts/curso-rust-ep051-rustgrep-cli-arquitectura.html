@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Rust (Ep. 51): Proyecto CLI Real rustgrep (Parte 1) — main.rs, lib.rs, I/O y Errores frente a C++ — 0utKast Dispatch</title>
+  <meta name="description" content="Ya publicado en YouTube en 4K a 60 fps (29:34, narración en español) el Episodio 51 del Curso de Rust: construimos desde cero nuestra herramienta CLI real rustgrep analizando std::env::args, lectura segura con std::fs::read_to_string, arquitectura main.rs delgado frente a lib.rs comprobable, Config::build con ErrorCli, Box dyn Error, stderr frente a stdout y #[must_use], cerrando con el Desafío 051 (flags -i, -n, -c, separador --, búsqueda zero-copy, 8/8 tests en verde y 0 avisos en cargo clippy)." />
+  <meta property="og:title" content="Curso de Rust (Ep. 51): Proyecto CLI Real rustgrep (Parte 1) — main.rs, lib.rs, I/O y Errores frente a C++" />
+  <meta property="og:description" content="Ya publicado en YouTube en 4K a 60 fps (29:34, narración en español) el Episodio 51 del Curso de Rust: construimos desde cero nuestra herramienta CLI real rustgrep analizando std::env::args, lectura segura con std::fs::read_to_string, arquitectura main.rs delgado frente a lib.rs comprobable, Config::build con ErrorCli, Box dyn Error, stderr frente a stdout y #[must_use], cerrando con el Desafío 051 (flags -i, -n, -c, separador --, búsqueda zero-copy, 8/8 tests en verde y 0 avisos en cargo clippy)." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/curso-rust-ep051-rustgrep-cli-arquitectura.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-20" data-es="20/12/2026" data-en="Dec 20, 2026">20/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Curso de Rust (Ep. 51): Proyecto CLI Real rustgrep (Parte 1) — main.rs, lib.rs, I/O y Errores frente a C++</h1>
+      <h1 class="article-headline lang-en" hidden>Rust Course (Ep. 51): Building Real CLI Tool rustgrep (Part 1) — main.rs, lib.rs, I/O &amp; Errors vs. C++</h1>
+
+      <p class="article-deck lang-es">Ya publicado en YouTube en 4K a 60 fps (29:34, narración en español) el Episodio 51 del Curso de Rust: construimos desde cero nuestra herramienta CLI real rustgrep analizando std::env::args, lectura segura con std::fs::read_to_string, arquitectura main.rs delgado frente a lib.rs comprobable, Config::build con ErrorCli, Box dyn Error, stderr frente a stdout y #[must_use], cerrando con el Desafío 051 (flags -i, -n, -c, separador --, búsqueda zero-copy, 8/8 tests en verde y 0 avisos en cargo clippy).</p>
+      <p class="article-deck lang-en" hidden>Now live on YouTube in 4K at 60 fps (29:34, Spanish narration with verified Rust 2024 source code on GitHub): Episode 51 builds our real CLI tool rustgrep from scratch, covering std::env::args, RAII file reads with std::fs::read_to_string, thin main.rs vs. testable lib.rs, Config::build with typed ErrorCli, Box dyn Error, stderr vs. stdout, #[must_use], and Challenge 051 (-i, -n, -c flags, -- separator, zero-copy search, 8/8 passing tests and 0 clippy warnings).</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/curso-rust-ep051-rustgrep-cli-arquitectura.webp" alt="Curso de Rust (Ep. 51): Proyecto CLI Real rustgrep (Parte 1) — main.rs, lib.rs, I/O y Errores frente a C++" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/uDYXHERn10c" target="_blank" rel="noopener noreferrer">Ver Episodio 51 en YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Lista completa del Curso de Rust (Ep. 001–051) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep051_rustgrep_cli_arquitectura" target="_blank" rel="noopener noreferrer">Código fuente y Desafío 051 en GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Repositorio Oficial en GitHub (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">NotebookLM del Curso de Rust ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/std/env/fn.args.html" target="_blank" rel="noopener noreferrer">Documentación oficial std::env::args (Rust) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/uDYXHERn10c" target="_blank" rel="noopener noreferrer">Watch Episode 51 on YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Full Rust Course Playlist (Ep. 001–051) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep051_rustgrep_cli_arquitectura" target="_blank" rel="noopener noreferrer">Episode 51 Source &amp; Challenge on GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Official GitHub Repository (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">Rust Course NotebookLM Companion ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/std/env/fn.args.html" target="_blank" rel="noopener noreferrer">Official std::env::args Documentation (Rust) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está publicado en abierto en <strong><a href="https://youtu.be/uDYXHERn10c" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>29:34</code>)</a></strong> el <strong>Episodio 51</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, con el que arrancamos la construcción real de <strong><code>rustgrep</code></strong>, una herramienta de consola minimalista y verificada bajo <strong>Rust 2024 Edition</strong>, apoyada en <em>The Rust Programming Language (3.ª Edición)</em>, <em>Command-Line Rust</em>, <em>Programming Rust (3.ª Edición)</em>, <em>Effective Rust</em> y <em>Rust for C++ Developers</em>.</p>
+<h3>Arquitectura, diagnósticos reales y Desafío Práctico 051</h3>
+<ul>
+<li><strong>Argumentos CLI seguros frente a <code>argc</code>/<code>argv</code> de C y C++:</strong> captura con <code>std::env::args()</code> garantizando UTF-8, alternativa <code>args_os()</code> para rutas arbitrarias, papel de <code>args[0]</code> y uso del separador <code>--</code> en <code>cargo run --</code>.</li>
+<li><strong>Lectura de archivos con RAII determinista e I/O explícito:</strong> <code>std::fs::read_to_string()</code> frente a <code>FILE<em></code>/<code>fopen</code> y <code>std::ifstream</code>, cierre automático mediante <code>Drop</code>, propagación con <code>?</code> y contraste directo contra el anti-patrón <code>.expect()</code> (mostrando el </em>panic* real con <code>exit code: 101</code>).</li>
+<li><strong>Separación profesional <code>main.rs</code> vs. <code>lib.rs</code>:</strong> mantener <code>src/main.rs</code> reducido a apenas 19 líneas como adaptador CLI delgado y aislar la lógica pura y comprobable en <code>src/lib.rs</code>, permitiendo pruebas de integración reales sin acoplarse a <code>process::exit(1)</code>.</li>
+<li><strong><code>Config::build</code>, <code>ErrorCli</code> y canales <code>stdout</code> / <code>stderr</code>:</strong> por qué renunciar a <code>Config::new</code> con pánico en favor de <code>Config::build(&amp;args)</code> devolviendo <code>Result&lt;Self, ErrorCli&gt;</code> (<code>FaltanArgumentos</code>, <code>FlagDesconocido</code>, <code>ArgumentosSobrantes</code>, <code>PatronVacio</code> con <code>Display</code> y <code>std::error::Error</code>), enviando datos a <code>stdout</code> y errores a <code>stderr</code> mediante <code>eprintln!</code>.</li>
+<li><strong><code>Box&lt;dyn Error&gt;</code> y protección <code>#[must_use]</code> frente a C:</strong> coordinación de errores heterogéneos con <code>?</code> en <code>run()</code>, y diagnóstico real de <code>rustc</code> (<code>warning: unused Result that must be used</code>) que impide ignorar silenciosamente fallos de disco como ocurre con <code>fclose</code> o <code>write</code> en C.</li>
+<li><strong>Desafío Práctico 051 resuelto y verificado:</strong> endurecimiento de <code>rustgrep</code> con flags cortos y largos (<code>-i</code>/<code>--ignore-case</code>, <code>-n</code>/<code>--line-number</code>, <code>-c</code>/<code>--count</code>), separador explícito <code>--</code> para patrones que empiezan por guion (como <code>-WARN</code>), búsqueda <em>zero-copy</em> (<code>Coincidencia&lt;&#x27;a&gt;</code>), <strong>8/8 tests de integración en verde</strong> y <strong>0 avisos en <code>cargo clippy --all-targets -- -D warnings</code></strong>, disponible en <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep051_rustgrep_cli_arquitectura" target="_blank" rel="noopener noreferrer"><code>proyectos/ep051_rustgrep_cli_arquitectura/</code></a>.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/uDYXHERn10c" title="Curso de Rust (Ep. 51): Proyecto CLI Real rustgrep (Parte 1) — main.rs, lib.rs, I/O y Errores frente a C++" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now live in open access on <strong><a href="https://youtu.be/uDYXHERn10c" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>29:34</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and English/Spanish docs on GitHub)</em> is <strong>Episode 51</strong> of the <strong>Rust Course for C and C++ developers</strong>, kicking off our real command-line search tool <strong><code>rustgrep</code></strong> under <strong>Rust 2024 Edition</strong>, grounded in <em>The Rust Programming Language (3rd Edition)</em>, <em>Command-Line Rust</em>, <em>Programming Rust (3rd Edition)</em>, <em>Effective Rust</em>, and <em>Rust for C++ Developers</em>.</p>
+<h3>Architecture, Compiler Diagnostics &amp; Challenge 051</h3>
+<ul>
+<li><strong>Safe CLI Arguments vs. C/C++ <code>argc</code>/<code>argv</code>:</strong> iterating <code>std::env::args()</code> with strict UTF-8 validation, <code>args_os()</code> for arbitrary OS paths, understanding <code>args[0]</code>, and separating Cargo options via <code>cargo run --</code>.</li>
+<li><strong>Deterministic RAII File I/O &amp; Avoiding <code>.expect()</code> Panics:</strong> <code>std::fs::read_to_string()</code> vs. <code>FILE*</code>/<code>fopen</code> and <code>std::ifstream</code>, guaranteed <code>Drop</code> cleanup, <code>?</code> error propagation, and contrasting clean <code>exit code: 1</code> messages against raw <code>.expect()</code> panics (<code>exit code: 101</code>).</li>
+<li><strong>Thin <code>main.rs</code> vs. Testable <code>lib.rs</code> Architecture:</strong> keeping <code>src/main.rs</code> at just 19 lines as a thin CLI adapter while isolating all reusable, testable domain logic inside <code>src/lib.rs</code> free from <code>process::exit(1)</code>.</li>
+<li><strong><code>Config::build</code>, Typed <code>ErrorCli</code> &amp; <code>stdout</code> vs. <code>stderr</code>:</strong> choosing fallible <code>Config::build(&amp;args)</code> returning <code>Result&lt;Self, ErrorCli&gt;</code> (<code>FaltanArgumentos</code>, <code>FlagDesconocido</code>, <code>ArgumentosSobrantes</code>, <code>PatronVacio</code> implementing <code>Display</code> and <code>std::error::Error</code>) instead of panicking <code>new</code>, routing search data to <code>stdout</code> and errors to <code>stderr</code> via <code>eprintln!</code>.</li>
+<li><strong><code>Box&lt;dyn Error&gt;</code> &amp; <code>#[must_use]</code> vs. Ignored C Return Codes:</strong> propagating heterogeneous errors cleanly through <code>?</code> in <code>run()</code>, plus real <code>rustc</code> warning output (<code>warning: unused Result that must be used</code>) preventing silent I/O failures.</li>
+<li><strong>Verified Challenge 051 Solution:</strong> extending <code>rustgrep</code> with short/long flags (<code>-i</code>/<code>--ignore-case</code>, <code>-n</code>/<code>--line-number</code>, <code>-c</code>/<code>--count</code>), explicit <code>--</code> separator for dash-prefixed patterns (<code>-WARN</code>), zero-copy borrowed matches (<code>Coincidencia&lt;&#x27;a&gt;</code>), <strong>8/8 passing integration tests</strong>, and <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code> in <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep051_rustgrep_cli_arquitectura" target="_blank" rel="noopener noreferrer"><code>proyectos/ep051_rustgrep_cli_arquitectura/</code></a>.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <a class="post-nav-card" href="santa-v2077-novela-grafica-24p.html"><span class="post-nav-kicker" data-es="← Anterior" data-en="← Previous">← Anterior</span><strong class="lang-es">Nueva Novela Gráfica en 0utKast Comics (#07): «S.A.N.T.A. v2.077» — 24 Páginas a Todo Color (ES y EN)</strong><strong class="lang-en" hidden>New on 0utKast Comics (#07): «S.A.N.T.A. v2.077» — 24-Page Full-Color Graphic Novel (EN &amp; ES)</strong></a>
+      <a class="post-nav-card align-right" href="comfyui-control-creativo-startup-500m-ia.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">ComfyUI: De Repo Open Source a $500M · Cómo Destruye el Mito de la IA y el Empleo</strong><strong class="lang-en" hidden>ComfyUI: From Open-Source Repo to $500M · Breaking the AI Job-Loss Myth</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:curso-rust-ep051-rustgrep-cli-arquitectura" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>

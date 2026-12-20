@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-20T10:34:27Z",
+  "updatedAt": "2026-12-20T10:38:51Z",
   "count": 29,
   "repos": [
+    {
+      "name": "curso-rust",
+      "url": "https://github.com/0utKast/curso-rust",
+      "homepage": "",
+      "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
+      "language": "Rust",
+      "stars": 0,
+      "pushedAt": "2026-12-20",
+      "topics": []
+    },
     {
       "name": "comics",
       "url": "https://github.com/0utKast/comics",
@@ -59,16 +69,6 @@
         "rpg",
         "worldspace"
       ]
-    },
-    {
-      "name": "curso-rust",
-      "url": "https://github.com/0utKast/curso-rust",
-      "homepage": "",
-      "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
-      "language": "Rust",
-      "stars": 0,
-      "pushedAt": "2026-12-19",
-      "topics": []
     },
     {
       "name": "starfield-vascos-secret",

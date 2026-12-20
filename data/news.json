@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T10:34:27Z",
-  "count": 28,
+  "updatedAt": "2026-12-20T10:38:51Z",
+  "count": 29,
   "posts": [
     {
       "slug": "santa-v2077-cyberpunk2077-v1",
@@ -128,6 +128,89 @@
       "categoryLabel": {
         "es": "Cómics",
         "en": "Comics"
+      }
+    },
+    {
+      "slug": "curso-rust-ep051-rustgrep-cli-arquitectura",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T10:37:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/curso-rust-ep051-rustgrep-cli-arquitectura.webp",
+      "youtube_es": "uDYXHERn10c",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Curso de Rust (Ep. 51): Proyecto CLI Real rustgrep (Parte 1) — main.rs, lib.rs, I/O y Errores frente a C++",
+        "summary": "Ya publicado en YouTube en 4K a 60 fps (29:34, narración en español) el Episodio 51 del Curso de Rust: construimos desde cero nuestra herramienta CLI real rustgrep analizando std::env::args, lectura segura con std::fs::read_to_string, arquitectura main.rs delgado frente a lib.rs comprobable, Config::build con ErrorCli, Box dyn Error, stderr frente a stdout y #[must_use], cerrando con el Desafío 051 (flags -i, -n, -c, separador --, búsqueda zero-copy, 8/8 tests en verde y 0 avisos en cargo clippy).",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Curso de Rust",
+          "CLI",
+          "rustgrep",
+          "C++",
+          "Zero-Copy",
+          "Programación de Sistemas",
+          "O'Reilly Learning",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Rust Course (Ep. 51): Building Real CLI Tool rustgrep (Part 1) — main.rs, lib.rs, I/O & Errors vs. C++",
+        "summary": "Now live on YouTube in 4K at 60 fps (29:34, Spanish narration with verified Rust 2024 source code on GitHub): Episode 51 builds our real CLI tool rustgrep from scratch, covering std::env::args, RAII file reads with std::fs::read_to_string, thin main.rs vs. testable lib.rs, Config::build with typed ErrorCli, Box dyn Error, stderr vs. stdout, #[must_use], and Challenge 051 (-i, -n, -c flags, -- separator, zero-copy search, 8/8 passing tests and 0 clippy warnings).",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Rust Course",
+          "CLI",
+          "rustgrep",
+          "C++",
+          "Zero-Copy",
+          "Systems Programming",
+          "O'Reilly Learning",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Episodio 51 en YouTube (4K60 ES)",
+          "label_en": "Watch Episode 51 on YouTube (4K60 ES)",
+          "url": "https://youtu.be/uDYXHERn10c",
+          "primary": true
+        },
+        {
+          "label_es": "Lista completa del Curso de Rust (Ep. 001–051)",
+          "label_en": "Full Rust Course Playlist (Ep. 001–051)",
+          "url": "https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do"
+        },
+        {
+          "label_es": "Código fuente y Desafío 051 en GitHub",
+          "label_en": "Episode 51 Source & Challenge on GitHub",
+          "url": "https://github.com/0utKast/curso-rust/tree/main/proyectos/ep051_rustgrep_cli_arquitectura"
+        },
+        {
+          "label_es": "Repositorio Oficial en GitHub (0utKast/curso-rust)",
+          "label_en": "Official GitHub Repository (0utKast/curso-rust)",
+          "url": "https://github.com/0utKast/curso-rust"
+        },
+        {
+          "label_es": "NotebookLM del Curso de Rust",
+          "label_en": "Rust Course NotebookLM Companion",
+          "url": "https://tinyurl.com/enlacerust"
+        },
+        {
+          "label_es": "Documentación oficial std::env::args (Rust)",
+          "label_en": "Official std::env::args Documentation (Rust)",
+          "url": "https://doc.rust-lang.org/std/env/fn.args.html"
+        }
+      ],
+      "url": "posts/curso-rust-ep051-rustgrep-cli-arquitectura.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/uDYXHERn10c\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>29:34</code>)</a></strong> el <strong>Episodio 51</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, con el que arrancamos la construcción real de <strong><code>rustgrep</code></strong>, una herramienta de consola minimalista y verificada bajo <strong>Rust 2024 Edition</strong>, apoyada en <em>The Rust Programming Language (3.ª Edición)</em>, <em>Command-Line Rust</em>, <em>Programming Rust (3.ª Edición)</em>, <em>Effective Rust</em> y <em>Rust for C++ Developers</em>.</p>\n<h3>Arquitectura, diagnósticos reales y Desafío Práctico 051</h3>\n<ul>\n<li><strong>Argumentos CLI seguros frente a <code>argc</code>/<code>argv</code> de C y C++:</strong> captura con <code>std::env::args()</code> garantizando UTF-8, alternativa <code>args_os()</code> para rutas arbitrarias, papel de <code>args[0]</code> y uso del separador <code>--</code> en <code>cargo run --</code>.</li>\n<li><strong>Lectura de archivos con RAII determinista e I/O explícito:</strong> <code>std::fs::read_to_string()</code> frente a <code>FILE<em></code>/<code>fopen</code> y <code>std::ifstream</code>, cierre automático mediante <code>Drop</code>, propagación con <code>?</code> y contraste directo contra el anti-patrón <code>.expect()</code> (mostrando el </em>panic* real con <code>exit code: 101</code>).</li>\n<li><strong>Separación profesional <code>main.rs</code> vs. <code>lib.rs</code>:</strong> mantener <code>src/main.rs</code> reducido a apenas 19 líneas como adaptador CLI delgado y aislar la lógica pura y comprobable en <code>src/lib.rs</code>, permitiendo pruebas de integración reales sin acoplarse a <code>process::exit(1)</code>.</li>\n<li><strong><code>Config::build</code>, <code>ErrorCli</code> y canales <code>stdout</code> / <code>stderr</code>:</strong> por qué renunciar a <code>Config::new</code> con pánico en favor de <code>Config::build(&amp;args)</code> devolviendo <code>Result&lt;Self, ErrorCli&gt;</code> (<code>FaltanArgumentos</code>, <code>FlagDesconocido</code>, <code>ArgumentosSobrantes</code>, <code>PatronVacio</code> con <code>Display</code> y <code>std::error::Error</code>), enviando datos a <code>stdout</code> y errores a <code>stderr</code> mediante <code>eprintln!</code>.</li>\n<li><strong><code>Box&lt;dyn Error&gt;</code> y protección <code>#[must_use]</code> frente a C:</strong> coordinación de errores heterogéneos con <code>?</code> en <code>run()</code>, y diagnóstico real de <code>rustc</code> (<code>warning: unused Result that must be used</code>) que impide ignorar silenciosamente fallos de disco como ocurre con <code>fclose</code> o <code>write</code> en C.</li>\n<li><strong>Desafío Práctico 051 resuelto y verificado:</strong> endurecimiento de <code>rustgrep</code> con flags cortos y largos (<code>-i</code>/<code>--ignore-case</code>, <code>-n</code>/<code>--line-number</code>, <code>-c</code>/<code>--count</code>), separador explícito <code>--</code> para patrones que empiezan por guion (como <code>-WARN</code>), búsqueda <em>zero-copy</em> (<code>Coincidencia&lt;&#x27;a&gt;</code>), <strong>8/8 tests de integración en verde</strong> y <strong>0 avisos en <code>cargo clippy --all-targets -- -D warnings</code></strong>, disponible en <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep051_rustgrep_cli_arquitectura\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep051_rustgrep_cli_arquitectura/</code></a>.</li>\n</ul>",
+      "body_en_html": "<p>Now live in open access on <strong><a href=\"https://youtu.be/uDYXHERn10c\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>29:34</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and English/Spanish docs on GitHub)</em> is <strong>Episode 51</strong> of the <strong>Rust Course for C and C++ developers</strong>, kicking off our real command-line search tool <strong><code>rustgrep</code></strong> under <strong>Rust 2024 Edition</strong>, grounded in <em>The Rust Programming Language (3rd Edition)</em>, <em>Command-Line Rust</em>, <em>Programming Rust (3rd Edition)</em>, <em>Effective Rust</em>, and <em>Rust for C++ Developers</em>.</p>\n<h3>Architecture, Compiler Diagnostics &amp; Challenge 051</h3>\n<ul>\n<li><strong>Safe CLI Arguments vs. C/C++ <code>argc</code>/<code>argv</code>:</strong> iterating <code>std::env::args()</code> with strict UTF-8 validation, <code>args_os()</code> for arbitrary OS paths, understanding <code>args[0]</code>, and separating Cargo options via <code>cargo run --</code>.</li>\n<li><strong>Deterministic RAII File I/O &amp; Avoiding <code>.expect()</code> Panics:</strong> <code>std::fs::read_to_string()</code> vs. <code>FILE*</code>/<code>fopen</code> and <code>std::ifstream</code>, guaranteed <code>Drop</code> cleanup, <code>?</code> error propagation, and contrasting clean <code>exit code: 1</code> messages against raw <code>.expect()</code> panics (<code>exit code: 101</code>).</li>\n<li><strong>Thin <code>main.rs</code> vs. Testable <code>lib.rs</code> Architecture:</strong> keeping <code>src/main.rs</code> at just 19 lines as a thin CLI adapter while isolating all reusable, testable domain logic inside <code>src/lib.rs</code> free from <code>process::exit(1)</code>.</li>\n<li><strong><code>Config::build</code>, Typed <code>ErrorCli</code> &amp; <code>stdout</code> vs. <code>stderr</code>:</strong> choosing fallible <code>Config::build(&amp;args)</code> returning <code>Result&lt;Self, ErrorCli&gt;</code> (<code>FaltanArgumentos</code>, <code>FlagDesconocido</code>, <code>ArgumentosSobrantes</code>, <code>PatronVacio</code> implementing <code>Display</code> and <code>std::error::Error</code>) instead of panicking <code>new</code>, routing search data to <code>stdout</code> and errors to <code>stderr</code> via <code>eprintln!</code>.</li>\n<li><strong><code>Box&lt;dyn Error&gt;</code> &amp; <code>#[must_use]</code> vs. Ignored C Return Codes:</strong> propagating heterogeneous errors cleanly through <code>?</code> in <code>run()</code>, plus real <code>rustc</code> warning output (<code>warning: unused Result that must be used</code>) preventing silent I/O failures.</li>\n<li><strong>Verified Challenge 051 Solution:</strong> extending <code>rustgrep</code> with short/long flags (<code>-i</code>/<code>--ignore-case</code>, <code>-n</code>/<code>--line-number</code>, <code>-c</code>/<code>--count</code>), explicit <code>--</code> separator for dash-prefixed patterns (<code>-WARN</code>), zero-copy borrowed matches (<code>Coincidencia&lt;&#x27;a&gt;</code>), <strong>8/8 passing integration tests</strong>, and <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code> in <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep051_rustgrep_cli_arquitectura\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep051_rustgrep_cli_arquitectura/</code></a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
       }
     },
     {

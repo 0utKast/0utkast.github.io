@@ -21,6 +21,13 @@
       <description>Ya puedes leer online gratis en 0utKast Comics el número #07 (24 páginas, 87 viñetas con auditoría canónica de personajes) en español e inglés, además de descargar las ediciones completas en PDF y CBZ.</description>
     </item>
     <item>
+      <title>Curso de Rust (Ep. 51): Proyecto CLI Real rustgrep (Parte 1) — main.rs, lib.rs, I/O y Errores frente a C++</title>
+      <link>https://videotutoriales.com/posts/curso-rust-ep051-rustgrep-cli-arquitectura.html</link>
+      <guid>https://videotutoriales.com/posts/curso-rust-ep051-rustgrep-cli-arquitectura.html</guid>
+      <pubDate>Sun, 20 Dec 2026 10:37:00 +0000</pubDate>
+      <description>Ya publicado en YouTube en 4K a 60 fps (29:34, narración en español) el Episodio 51 del Curso de Rust: construimos desde cero nuestra herramienta CLI real rustgrep analizando std::env::args, lectura segura con std::fs::read_to_string, arquitectura main.rs delgado frente a lib.rs comprobable, Config::build con ErrorCli, Box dyn Error, stderr frente a stdout y #[must_use], cerrando con el Desafío 051 (flags -i, -n, -c, separador --, búsqueda zero-copy, 8/8 tests en verde y 0 avisos en cargo clippy).</description>
+    </item>
+    <item>
       <title>ComfyUI: De Repo Open Source a $500M · Cómo Destruye el Mito de la IA y el Empleo</title>
       <link>https://videotutoriales.com/posts/comfyui-control-creativo-startup-500m-ia.html</link>
       <guid>https://videotutoriales.com/posts/comfyui-control-creativo-startup-500m-ia.html</guid>
