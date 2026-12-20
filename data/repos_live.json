@@ -1,7 +1,65 @@
 {
-  "updatedAt": "2026-12-19T17:23:17Z",
+  "updatedAt": "2026-12-20T10:33:59Z",
   "count": 29,
   "repos": [
+    {
+      "name": "comics",
+      "url": "https://github.com/0utKast/comics",
+      "homepage": "",
+      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-20",
+      "topics": [
+        "bilingual",
+        "comic-reader",
+        "comics",
+        "cyberpunk2077",
+        "github-pages",
+        "graphic-novel",
+        "open-permissions"
+      ]
+    },
+    {
+      "name": "cyberpunk2077-santa-v2077",
+      "url": "https://github.com/0utKast/cyberpunk2077-santa-v2077",
+      "homepage": "",
+      "description": "Cyberpunk 2077 2.x humorous quest mod (EN/ES, 247 audio files, 4 original cyberpunk carols, 3 endings, 24-page bilingual Graphic Novel) — 100% Base Game & Open Permissions.",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-20",
+      "topics": [
+        "archivexl",
+        "audioware",
+        "cyberpunk2077",
+        "cyberpunk2077-mod",
+        "graphic-novel",
+        "open-source",
+        "quest-mod",
+        "redscript",
+        "tweakxl"
+      ]
+    },
+    {
+      "name": "fallout4-vault13-chronicles",
+      "url": "https://github.com/0utKast/fallout4-vault13-chronicles",
+      "homepage": "",
+      "description": "Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)",
+      "language": "Papyrus",
+      "stars": 1,
+      "pushedAt": "2026-12-19",
+      "topics": [
+        "creation-engine",
+        "fallout-1",
+        "fallout-4",
+        "fallout-mods",
+        "open-source-modding",
+        "papyrus",
+        "python",
+        "rpg",
+        "worldspace"
+      ]
+    },
     {
       "name": "curso-rust",
       "url": "https://github.com/0utKast/curso-rust",
@@ -89,24 +147,6 @@
       "stars": 1,
       "pushedAt": "2026-12-15",
       "topics": []
-    },
-    {
-      "name": "comics",
-      "url": "https://github.com/0utKast/comics",
-      "homepage": "",
-      "description": "0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-15",
-      "topics": [
-        "bilingual",
-        "comic-reader",
-        "comics",
-        "cyberpunk2077",
-        "github-pages",
-        "graphic-novel",
-        "open-permissions"
-      ]
     },
     {
       "name": "local-ai-video-studio-benchmark",
@@ -222,26 +262,6 @@
       "stars": 0,
       "pushedAt": "2026-12-09",
       "topics": []
-    },
-    {
-      "name": "fallout4-vault13-chronicles",
-      "url": "https://github.com/0utKast/fallout4-vault13-chronicles",
-      "homepage": "",
-      "description": "Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)",
-      "language": "Papyrus",
-      "stars": 1,
-      "pushedAt": "2026-12-09",
-      "topics": [
-        "creation-engine",
-        "fallout-1",
-        "fallout-4",
-        "fallout-mods",
-        "open-source-modding",
-        "papyrus",
-        "python",
-        "rpg",
-        "worldspace"
-      ]
     },
     {
       "name": "cyberpunk2077-dead-channel",
@@ -384,16 +404,6 @@
       "language": "JavaScript",
       "stars": 0,
       "pushedAt": "2026-09-07",
-      "topics": []
-    },
-    {
-      "name": "transparent-video-studio",
-      "url": "https://github.com/0utKast/transparent-video-studio",
-      "homepage": "",
-      "description": "Chrome Extension (Manifest V3) for Real-Time Video Background Removal, WebGPU Matting Shaders & Alpha WebM VP9 Export",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-09-05",
       "topics": []
     }
   ]

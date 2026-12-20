@@ -1,7 +1,135 @@
 {
-  "updatedAt": "2026-12-19T17:23:17Z",
-  "count": 26,
+  "updatedAt": "2026-12-20T10:33:59Z",
+  "count": 28,
   "posts": [
+    {
+      "slug": "santa-v2077-cyberpunk2077-v1",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T11:30:00Z",
+      "category": "mods",
+      "featured": true,
+      "image": "assets/img/santa-v2077.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": "KDrxvDVvqzY",
+      "es": {
+        "title": "Lanzamiento de «S.A.N.T.A. v2.077 v1.0.0»: Comedia Negra Navideña para Cyberpunk 2077 y Cómic de 24 Páginas",
+        "summary": "Ya disponible en Nexus Mods (#41793) y GitHub para el juego base de Cyberpunk 2077 2.x (0 ep1): NPC 3D propio con monóculo Kiroshi, 247 archivos de audio originales ES/EN, 4 villancicos ciberpunk, 3 finales y novela gráfica bilingüe de 24 páginas.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Mod",
+          "Comedia Negra",
+          "Cómic 24 pág.",
+          "Open Permissions"
+        ]
+      },
+      "en": {
+        "title": "Out Now: «S.A.N.T.A. v2.077 v1.0.0» — Holiday Dark-Comedy Quest Mod for Cyberpunk 2077 & 24-Page Graphic Novel",
+        "summary": "Live on Nexus Mods (#41793) and GitHub for Cyberpunk 2077 2.x Base Game (0 ep1): custom 3D Santa NPC with Kiroshi monocle, 247 original EN/ES audio files, 4 cyberpunk Christmas carols, 3 endings, and a free 24-page bilingual graphic novel.",
+        "tags": [
+          "Cyberpunk 2077",
+          "Quest Mod",
+          "Dark Comedy",
+          "24p Comic",
+          "Open Permissions"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Descargar en Nexus #41793",
+          "label_en": "Nexus Mods #41793",
+          "url": "https://www.nexusmods.com/cyberpunk2077/mods/41793",
+          "primary": true
+        },
+        {
+          "label_es": "Leer Cómic Online (24 p.)",
+          "label_en": "Read Comic Online (24p)",
+          "url": "https://videotutoriales.com/comics/#read/santa-v2077/es/1",
+          "url_en": "https://videotutoriales.com/comics/#read/santa-v2077/en/1"
+        },
+        {
+          "label_es": "Tráiler Oficial 4K",
+          "label_en": "Official 4K Trailer",
+          "url": "https://youtu.be/KDrxvDVvqzY"
+        },
+        {
+          "label_es": "Código y Releases en GitHub",
+          "label_en": "GitHub Repo & Releases",
+          "url": "https://github.com/0utKast/cyberpunk2077-santa-v2077"
+        }
+      ],
+      "url": "posts/santa-v2077-cyberpunk2077-v1.html",
+      "body_es_html": "<p>Ya está publicado <strong>S.A.N.T.A. v2.077 (<code>v1.0.0</code>)</strong> para el *<em>juego base de Cyberpunk 2077 (<code>2.x</code>, cero dependencias de </em>Phantom Liberty<em>)<strong>, lanzado bajo licencia MIT y </strong>Permisos 100 % Abiertos<strong>. Una sátira navideña de comedia negra donde el actor callejero </strong>Nicolás Noel</em><em> queda atrapado con un biochip promocional averiado de 2055 (</em>KringleOS v2.077<em>) que regala descuentos del cien por cien por todo </em>The Glen* mientras un filtro parental censura cada taco con cascabeles.</p>\n<h3>Qué incluye este lanzamiento</h3>\n<ul>\n<li>*<em>Misión completa en 7 ubicaciones de </em>The Glen<em> y </em>Heywood<em>:<strong> Videollamada inicial a doble capa (<code>.bk2</code>) con </strong>Ricky «Chollos» Goya<strong>, máquina expendedora de burritos poseída, cajero filántropo con carroñeros en Heywood, Quiosco de Confesiones, Repetidor de Villancicos, emboscada de embargo y patio del Relé frente a la implacable abogada de marcas </strong>Bárbara Cat</em>*.</li>\n<li><strong>NPC 3D personalizado y reparto completo:</strong> Modelo propio de <strong>Nicolás Noel / S.A.N.T.A. v2.077</strong> con abrigo rojo, barba blanca, <strong>monóculo Kiroshi cian</strong> y LED rojo en la sien, acompañado por aspectos diferenciados para Ricky Goya y Bárbara Cat.</li>\n<li><strong>247 archivos de audio originales (<code>Audioware</code>):</strong> <code>121</code> líneas dobladas al español + <code>121</code> al inglés con cambio automático según el idioma del juego, <strong><code>4</code> villancicos ciberpunk originales</strong> (suenan automáticamente desde la máquina de burritos hasta silenciar el repetidor) y <code>1</code> SFX de cascabel censor.</li>\n<li><strong>3 finales únicos y botín icónico:</strong> <em>Final A</em> (<code>8.000</code> edies, liberas a Nicolás), <em>Final B</em> (salvas a ambos enviando a S.A.N.T.A. al quiosco cuatro + <code>4.000</code> edies + <em>Certificado de Niño Moderadamente Bueno</em> + pistola legendaria icónica <strong>El Carbón Táctico</strong>) y <em>Final C</em> (<code>12.000</code> edies vendiendo los derechos a Bárbara Cat), además de <code>6</code> <em>shards</em> coleccionables.</li>\n<li><strong>Tráiler Oficial 4K y Novela Gráfica de 24 Páginas:</strong> Puedes ver el <a href=\"https://youtu.be/KDrxvDVvqzY\" target=\"_blank\" rel=\"noopener noreferrer\">Tráiler Oficial 4K</a> aquí mismo o leer gratis la novela gráfica bilingüe en <a href=\"https://videotutoriales.com/comics/#read/santa-v2077/es/1\">0utKast Comics</a> (también en <code>PDF</code> y <code>CBZ</code>).</li>\n</ul>",
+      "body_en_html": "<p><strong>S.A.N.T.A. v2.077 (<code>v1.0.0</code>)</strong> is now live for *<em>Cyberpunk 2077 (<code>2.x</code> Base Game — zero </em>Phantom Liberty<em> required)<strong> under the MIT License and </strong>100% Open Permissions<strong>. A dark-comedy holiday quest mod in which struggling street actor </strong>Nicholas Noel</em><em> gets stuck with a malfunctioning 2055 promo biochip (</em>KringleOS v2.077<em>) that hands out unauthorized 100% discounts across </em>The Glen* while a parental filter censors every swear word with sleigh bells.</p>\n<h3>What Is Included in v1.0.0</h3>\n<ul>\n<li>*<em>Full Questline Across 7 Locations in </em>The Glen<em> &amp; </em>Heywood<em>:<strong> Dual-layer live <code>.bk2</code> holocall intro from </strong>Ricky &quot;Bargains&quot; Goya<strong>, possessed Burrito XXL machine, Heywood Philanthropist ATM scav encounter, Confession Kiosk, Carol Repeater, repo package ambush, and Ad Relay Courtyard finale against razor-tongued IP lawyer </strong>Barbara Cat</em>*.</li>\n<li><strong>Custom 3D NPC &amp; Cast:</strong> Dedicated <strong>Nicholas Noel / S.A.N.T.A. v2.077</strong> model featuring red coat, white beard, glowing <strong>cyan Kiroshi monocle</strong>, and red temple LED, paired with custom appearances for Ricky Goya and Barbara Cat.</li>\n<li><strong>247 Original Audio Files (<code>Audioware</code>):</strong> <code>121</code> English + <code>121</code> Spanish voiced lines switching automatically with game language, <strong><code>4</code> original cyberpunk Christmas carols</strong> (playing from the Burrito machine until you silence the Carol Repeater), and <code>1</code> censor sleigh-bell SFX.</li>\n<li><strong>3 Unique Endings &amp; Iconic Loot:</strong> <em>Ending A</em> (<code>8,000</code> eddies, unplug Nicholas cleanly), <em>Ending B</em> (save both by moving S.A.N.T.A. to Kiosk Four + <code>4,000</code> eddies + <em>Moderately Nice Kid Certificate</em> + Legendary Iconic pistol <strong>Tactical Coal</strong>), and <em>Ending C</em> (<code>12,000</code> eddies selling the rights to Barbara Cat), plus <code>6</code> collectible lore shards.</li>\n<li><strong>Official 4K Trailer &amp; Free 24-Page Graphic Novel:</strong> Watch the <a href=\"https://youtu.be/KDrxvDVvqzY\" target=\"_blank\" rel=\"noopener noreferrer\">Official 4K Trailer</a> embedded above or read the full bilingual comic online at <a href=\"https://videotutoriales.com/comics/#read/santa-v2077/en/1\">0utKast Comics</a> (also available in <code>PDF</code> and <code>CBZ</code>).</li>\n</ul>",
+      "categoryLabel": {
+        "es": "Mods",
+        "en": "Mods"
+      }
+    },
+    {
+      "slug": "santa-v2077-novela-grafica-24p",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T11:25:00Z",
+      "category": "comics",
+      "featured": false,
+      "image": "assets/img/santa-v2077-comic.webp",
+      "youtube_es": null,
+      "youtube_en": null,
+      "youtube_trailer": "KDrxvDVvqzY",
+      "es": {
+        "title": "Nueva Novela Gráfica en 0utKast Comics (#07): «S.A.N.T.A. v2.077» — 24 Páginas a Todo Color (ES y EN)",
+        "summary": "Ya puedes leer online gratis en 0utKast Comics el número #07 (24 páginas, 87 viñetas con auditoría canónica de personajes) en español e inglés, además de descargar las ediciones completas en PDF y CBZ.",
+        "tags": [
+          "0utKast Comics",
+          "Cyberpunk 2077",
+          "Novela Gráfica",
+          "Bilingüe ES/EN",
+          "Open Permissions"
+        ]
+      },
+      "en": {
+        "title": "New on 0utKast Comics (#07): «S.A.N.T.A. v2.077» — 24-Page Full-Color Graphic Novel (EN & ES)",
+        "summary": "Read Issue #07 free online in 0utKast Comics (24 pages, 87 canon-audited panels) in English and Spanish — complete with single-page, dual-spread, and vertical scroll modes plus PDF & CBZ downloads.",
+        "tags": [
+          "0utKast Comics",
+          "Cyberpunk 2077",
+          "Graphic Novel",
+          "Bilingual EN/ES",
+          "Open Permissions"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Leer Cómic Online (#07)",
+          "label_en": "Read Comic Online (#07)",
+          "url": "https://videotutoriales.com/comics/#read/santa-v2077/es/1",
+          "url_en": "https://videotutoriales.com/comics/#read/santa-v2077/en/1",
+          "primary": true
+        },
+        {
+          "label_es": "Descargar PDF / CBZ (Release v1.0.0)",
+          "label_en": "Download PDF / CBZ (Release v1.0.0)",
+          "url": "https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/tag/v1.0.0"
+        },
+        {
+          "label_es": "Mod en Nexus #41793",
+          "label_en": "Mod on Nexus #41793",
+          "url": "https://www.nexusmods.com/cyberpunk2077/mods/41793"
+        },
+        {
+          "label_es": "Tráiler Oficial 4K",
+          "label_en": "Official 4K Trailer",
+          "url": "https://youtu.be/KDrxvDVvqzY"
+        }
+      ],
+      "url": "posts/santa-v2077-novela-grafica-24p.html",
+      "body_es_html": "<p>El catálogo de <strong>0utKast Comics</strong> suma su séptimo número con <strong>S.A.N.T.A. v2.077 (<code>#07</code>)</strong>, la novela gráfica oficial de <strong>24 páginas a todo color</strong> que adapta los cuatro actos del mod de comedia negra para Cyberpunk 2077, disponible gratis tanto para lectura online en el navegador como en descarga <code>PDF</code> y <code>CBZ</code>.</p>\n<h3>Qué encontrarás en el número #07</h3>\n<ul>\n<li><strong>24 páginas y 87 viñetas bilingües (<code>ES</code> y <code>EN</code>):</strong> Desde la videollamada desesperada de <strong>Ricky «Chollos» Goya</strong> y la máquina expendedora poseída de <em>The Glen</em>, hasta el escaneo óptico Kiroshi de <strong>Nicolás Noel</strong>, el duelo corporativo contra <strong>Bárbara Cat</strong> y el epílogo en el Quiosco Cuatro.</li>\n<li><strong>Continuidad canónica verificada:</strong> Todos los personajes (<strong>Nicolás Noel / S.A.N.T.A.</strong>, <strong>Ricky Goya</strong>, <strong>Bárbara Cat</strong> y <strong>V</strong>) mantienen fichas de identidad estrictas y auditoría visual en cada viñeta (<code>SDXL 1.0 + ControlNet Canny + Playwright</code>).</li>\n<li><strong>Lector web con tres modos:</strong> Disfruta de la edición en <strong>1 Página</strong>, <strong>Libro a Doble Página</strong> o <strong>Scroll Vertical</strong> con cambio instantáneo <code>ES / EN</code> en <a href=\"https://videotutoriales.com/comics/#read/santa-v2077/es/1\">0utKast Comics</a>.</li>\n<li><strong>Descargas abiertas (<code>PDF</code> y <code>CBZ</code>):</strong> Disponibles en los archivos opcionales de <a href=\"https://www.nexusmods.com/cyberpunk2077/mods/41793\" target=\"_blank\" rel=\"noopener noreferrer\">Nexus Mods #41793</a> y en <a href=\"https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/tag/v1.0.0\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Release v1.0.0</a>.</li>\n</ul>",
+      "body_en_html": "<p>The <strong>0utKast Comics</strong> catalog adds Issue <strong>#07</strong> with <strong>S.A.N.T.A. v2.077</strong>, the official <strong>24-page full-color companion Graphic Novel</strong> adapting all four acts of the Cyberpunk 2077 dark-comedy quest mod — free to read straight in your browser or download in <code>PDF</code> and <code>CBZ</code>.</p>\n<h3>Inside Issue #07</h3>\n<ul>\n<li><strong>24 Pages &amp; 87 Bilingual Panels (<code>EN</code> &amp; <code>ES</code>):</strong> From <strong>Ricky &quot;Bargains&quot; Goya&#x27;s</strong> panicked holocall and the possessed Burrito XXL machine in <em>The Glen</em>, through <strong>Nicholas Noel&#x27;s</strong> Kiroshi optical scan, the corporate standoff against <strong>Barbara Cat</strong>, and the Kiosk Four epilogue.</li>\n<li><strong>Canon-Audited Character Continuity:</strong> Dedicated visual identity sheets lock <strong>Nicholas Noel / S.A.N.T.A.</strong>, <strong>Ricky Goya</strong>, <strong>Barbara Cat</strong>, and <strong>V</strong> across every single panel (<code>SDXL 1.0 + ControlNet Canny + Playwright</code>).</li>\n<li><strong>Built-In Web Reader:</strong> Switch seamlessly between <strong>Single Page</strong>, <strong>Dual Book Spread</strong>, and <strong>Vertical Scroll</strong> with instant <code>EN / ES</code> language switching at <a href=\"https://videotutoriales.com/comics/#read/santa-v2077/en/1\">0utKast Comics</a>.</li>\n<li><strong>Open Downloads (<code>PDF</code> &amp; <code>CBZ</code>):</strong> Grab offline editions from <a href=\"https://www.nexusmods.com/cyberpunk2077/mods/41793\" target=\"_blank\" rel=\"noopener noreferrer\">Nexus Mods #41793</a> Optional Files or <a href=\"https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/tag/v1.0.0\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Release v1.0.0</a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "Cómics",
+        "en": "Comics"
+      }
+    },
     {
       "slug": "comfyui-control-creativo-startup-500m-ia",
       "date": "2026-12-19",
