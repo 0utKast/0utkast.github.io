@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-20T13:00:08Z",
+  "updatedAt": "2026-12-21T08:39:20Z",
   "count": 29,
   "repos": [
+    {
+      "name": "fallout4-piper-ai-companion",
+      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
+      "homepage": "",
+      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-21",
+      "topics": []
+    },
+    {
+      "name": "cyberpunk2077-santa-v2077",
+      "url": "https://github.com/0utKast/cyberpunk2077-santa-v2077",
+      "homepage": "",
+      "description": "Cyberpunk 2077 2.x humorous quest mod (EN/ES, 247 audio files, 4 original cyberpunk carols, 3 endings, 24-page bilingual Graphic Novel) — 100% Base Game & Open Permissions.",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-20",
+      "topics": [
+        "archivexl",
+        "audioware",
+        "cyberpunk2077",
+        "cyberpunk2077-mod",
+        "graphic-novel",
+        "open-source",
+        "quest-mod",
+        "redscript",
+        "tweakxl"
+      ]
+    },
     {
       "name": "curso-rust",
       "url": "https://github.com/0utKast/curso-rust",
@@ -28,26 +58,6 @@
         "github-pages",
         "graphic-novel",
         "open-permissions"
-      ]
-    },
-    {
-      "name": "cyberpunk2077-santa-v2077",
-      "url": "https://github.com/0utKast/cyberpunk2077-santa-v2077",
-      "homepage": "",
-      "description": "Cyberpunk 2077 2.x humorous quest mod (EN/ES, 247 audio files, 4 original cyberpunk carols, 3 endings, 24-page bilingual Graphic Novel) — 100% Base Game & Open Permissions.",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-20",
-      "topics": [
-        "archivexl",
-        "audioware",
-        "cyberpunk2077",
-        "cyberpunk2077-mod",
-        "graphic-novel",
-        "open-source",
-        "quest-mod",
-        "redscript",
-        "tweakxl"
       ]
     },
     {
@@ -117,16 +127,6 @@
         "ollama",
         "rag"
       ]
-    },
-    {
-      "name": "fallout4-piper-ai-companion",
-      "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
-      "homepage": "",
-      "description": "Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-16",
-      "topics": []
     },
     {
       "name": "fallout4-christmas-in-the-wasteland",

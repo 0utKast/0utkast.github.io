@@ -3,7 +3,7 @@
 > Bilingual (ES / EN) static hub by 0utKast (Jesús Conde) covering open-permissions video game mods (Fallout 4, Starfield, Cyberpunk 2077, Minecraft), free digital graphic novels, 4K animated short films, WebGPU 3D browser games, Paris illustrated books, and local AI engineering courses.
 
 - **Canonical URL:** https://videotutoriales.com/
-- **Updated:** 2026-12-20T10:38:51Z
+- **Updated:** 2026-12-21T08:39:20Z
 - **Languages:** Spanish (`es`) and English (`en`)
 
 ## Agent-Native Access (WebMCP & Static JSON)
@@ -35,7 +35,7 @@
 - **Short #01 — Proyecto Ícaro: El Fantasma de 2022 / Project Icarus: The Ghost of 2022** (Cyberpunk 2077): [4K Cinema](https://videotutoriales.com/shorts/#watch/project-icarus/es) · [YouTube ES (~21 min)](https://youtu.be/sNng2ZhQLH8) · [YouTube EN (~20 min)](https://youtu.be/pNofPhQKQyY) · [Comic ES](https://videotutoriales.com/comics/#read/project-icarus/es/1) · [Nexus Mod](https://www.nexusmods.com/cyberpunk2077/mods/40116)
 
 ## Playable WebGPU Games
-- [Civ2Web (Beta) / Civ2Web (Beta)](https://juegos.videotutoriales.com/civ2web/) (WebGPU + IA Local · WebGPU + Gemma 4): A historical strategy game inspired by classic turn-based civilization builders, engineered for modern browser capabilities with WebGPU 2D/3D rendering, 7 custom maps, an interactive tech tree, aerial city view, cloud saves, and a local generative AI High Council & Historical Chronicler (Gemma) running directly inside the browser.
+- [Civ2Web (Beta) / Civ2Web (Beta)](https://juegos.videotutoriales.com/civ2web/) (WebGPU + IA Local · WebGPU + Gemma 4): A historical strategy game inspired by classic turn-based civilization builders, engineered for modern browser capabilities with WebGPU 2D/3D rendering, 8 custom maps, 5 bilingual historical scenarios (Rise of Rome, 1939, Napoleonic Wars, Alexander & Crusades), a Public Visual Scenario Creator (civ2web_scenario_v1), an interactive tech tree, aerial city view, cloud saves, and a local generative AI High Council & Historical Chronicler (Gemma) running directly inside the browser.
 - [Puesto Avanzado 13 / Outpost 13 (Puesto Avanzado 13)](https://juegos.videotutoriales.com/puesto-avanzado-13/) (Unreal Engine 5.9 · WebGPU + Wasm): Explore Outpost 13 and its subterranean Bunker 13 with original Spanish voice acting, an interactive dialogue wheel, mission compass, and a 4-phase quest to bring the repeater tower back online.
 
 ## Illustrated Books (Guía de París, Vols. 1–6)
@@ -87,14 +87,14 @@
 - **2026-12-04** [`Hugging Face`] [Lanzamiento de Qwen 4 (Qwen4-35B-A3B): Inteligencia multimodal nativa con 1M de contexto en local](https://videotutoriales.com/highlights/qwen-4-hugging-face.html) *(EN: Qwen 4 Release (Qwen4-35B-A3B): Natively Multimodal On-Device Intelligence with 1M Context)* — Alibaba Qwen Team publica en Hugging Face el primer modelo de la generación Qwen 4 bajo licencia Apache 2.0: MoE híbrido con ~3.8B de parámetros activos por token, entrada de texto/imagen/vídeo y soporte desde el día 0 para ejecución local.
 
 ## Active Public GitHub Repositories
+- [fallout4-piper-ai-companion](https://github.com/0utKast/fallout4-piper-ai-companion) (`Python`, pushed `2026-12-21`): Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)
+- [cyberpunk2077-santa-v2077](https://github.com/0utKast/cyberpunk2077-santa-v2077) (`Python`, pushed `2026-12-20`): Cyberpunk 2077 2.x humorous quest mod (EN/ES, 247 audio files, 4 original cyberpunk carols, 3 endings, 24-page bilingual Graphic Novel) — 100% Base Game & Open Permissions.
 - [curso-rust](https://github.com/0utKast/curso-rust) (`Rust`, pushed `2026-12-20`): Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales
 - [comics](https://github.com/0utKast/comics) (`JavaScript`, pushed `2026-12-20`): 0utKast Comics - Free Bilingual (EN & ES) Online Graphic Novel Library & Multi-Mode Web Reader on GitHub Pages (Cyberpunk 2077 Mod Graphic Novels & Future Original Series, 100% Open Permissions)
-- [cyberpunk2077-santa-v2077](https://github.com/0utKast/cyberpunk2077-santa-v2077) (`Python`, pushed `2026-12-20`): Cyberpunk 2077 2.x humorous quest mod (EN/ES, 247 audio files, 4 original cyberpunk carols, 3 endings, 24-page bilingual Graphic Novel) — 100% Base Game & Open Permissions.
 - [fallout4-vault13-chronicles](https://github.com/0utKast/fallout4-vault13-chronicles) (`Papyrus`, pushed `2026-12-19`): Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)
 - [starfield-vascos-secret](https://github.com/0utKast/starfield-vascos-secret) (`Python`, pushed `2026-12-19`): Vasco's Secret / El Secreto de Vasco (v1.0.0) - 3-Act Starfield Base-Game Campaign & Outpost Engineering Academy Mod (260 EN/ES Voices, Galileo III Corvette, Zero SFSE, 36p Graphic Novel & 4K Animated Short)
 - [cyberpunk2077-project-icarus](https://github.com/0utKast/cyberpunk2077-project-icarus) (`Redscript`, pushed `2026-12-17`): Project Icarus: The 2022 Ghost (v1.0.0) — Silent Antigravity Free Flight (1P/3P, Custom 152-Bone Anims, Full V Head), 5-Act Bilingual Campaign (282 EN & ES Studio Voices), Aerial Arsenal & 38-Page Graphic Novel (PDF & CBZ) for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)
 - [fallout4-lucy-ai-companion](https://github.com/0utKast/fallout4-lucy-ai-companion) (`Python`, pushed `2026-12-16`): Lucy MacLean (Vault 33) — 100% Local Generative AI & Neural Voice Companion for Fallout 4 (Zero Cloud, Zero Cost, Mid-Range RTX 3060 Ready, English & Spanish Standalone Editions)
-- [fallout4-piper-ai-companion](https://github.com/0utKast/fallout4-piper-ai-companion) (`Python`, pushed `2026-12-16`): Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)
 - [fallout4-christmas-in-the-wasteland](https://github.com/0utKast/fallout4-christmas-in-the-wasteland) (`Python`, pushed `2026-12-16`): Fallout 4 non-violent holiday quest mod (EN/ES), custom 3D Santa Claus, 32-page graphic novel, 4K short film & trailer. https://videotutoriales.com/
 - [polizas-ai-mvp](https://github.com/0utKast/polizas-ai-mvp) (`Python`, pushed `2026-12-15`): Asistente Interno de Bitácoras, Pólizas de Servicio, RAG Híbrido (FTS5 + Embeddings) y Voz Local con Whisper
 - [local-ai-video-studio-benchmark](https://github.com/0utKast/local-ai-video-studio-benchmark) (`Python`, pushed `2026-12-11`): ComfyUI API workflows, batch scripts and 4K benchmarks (RTX 5070 Ti vs Google Flow) with 23 original 4K videos on Google Drive

@@ -1,5 +1,5 @@
 {
-  "author": "0utKast (Jesús Conde)",
+  "author": "0utKast (JesÃºs Conde)",
   "portalUrl": "https://videotutoriales.com/games/",
   "games": [
     {
@@ -19,16 +19,18 @@
       "downloadSize": "~15 MB",
       "es": {
         "title": "Civ2Web (Beta)",
-        "subtitle": "Estrategia histórica 4K por turnos en el navegador · WebGPU + IA generativa local",
-        "summary": "Un juego de estrategia histórica inspirado en los clásicos por turnos, adaptado a las capacidades actuales del navegador con gráficos WebGPU 2D/3D, 7 mapas propios, árbol tecnológico interactivo, vista aérea de ciudad, guardado en la nube y un Alto Consejo con Cronista Histórico impulsado por IA generativa local (Gemma) dentro del propio navegador.",
+        "subtitle": "Estrategia histÃ³rica 4K por turnos en el navegador Â· WebGPU + IA generativa local",
+        "summary": "Un juego de estrategia histÃ³rica inspirado en los clÃ¡sicos por turnos, adaptado a las capacidades actuales del navegador con grÃ¡ficos WebGPU 2D/3D, 8 mapas propios, 5 escenarios histÃ³ricos bilingÃ¼es (Auge de Roma, 1939, NapoleÃ³nicas, Alejandro y Cruzadas), un Creador Visual PÃºblico de Escenarios (civ2web_scenario_v1), Ã¡rbol tecnolÃ³gico interactivo, vista aÃ©rea de ciudad, guardado en la nube y un Alto Consejo con Cronista HistÃ³rico impulsado por IA generativa local (Gemma) dentro del propio navegador.",
         "statusLabel": "Beta jugable en navegador",
-        "genre": "Estrategia histórica 4K",
-        "controls": "Ratón + Teclado (B fundar, O gobierno, D diplomacia, F6 árbol tech, F2 Consejo, F4 Cronista, Ctrl+S guardar)",
-        "requirements": "Chrome o Edge de escritorio con WebGPU · Sin instalación · IA local Gemma opcional (~1,5 GB en caché) y modo instantáneo integrado",
+        "genre": "Estrategia histÃ³rica 4K",
+        "controls": "RatÃ³n + Teclado (B fundar, O gobierno, D diplomacia, F6 Ã¡rbol tech, F2 Consejo, F4 Cronista, Ctrl+S guardar)",
+        "requirements": "Chrome o Edge de escritorio con WebGPU Â· Sin instalaciÃ³n Â· IA local Gemma opcional (~1,5 GB en cachÃ©) y modo instantÃ¡neo integrado",
         "tags": [
           "WebGPU",
           "IA Local",
           "Gemma 4",
+          "Escenarios",
+          "Editor Visual",
           "Estrategia 4K",
           "Beta",
           "ES/EN"
@@ -36,16 +38,18 @@
       },
       "en": {
         "title": "Civ2Web (Beta)",
-        "subtitle": "4K turn-based historical strategy in your browser · WebGPU + local generative AI",
-        "summary": "A historical strategy game inspired by classic turn-based civilization builders, engineered for modern browser capabilities with WebGPU 2D/3D rendering, 7 custom maps, an interactive tech tree, aerial city view, cloud saves, and a local generative AI High Council & Historical Chronicler (Gemma) running directly inside the browser.",
+        "subtitle": "4K turn-based historical strategy in your browser Â· WebGPU + local generative AI",
+        "summary": "A historical strategy game inspired by classic turn-based civilization builders, engineered for modern browser capabilities with WebGPU 2D/3D rendering, 8 custom maps, 5 bilingual historical scenarios (Rise of Rome, 1939, Napoleonic Wars, Alexander & Crusades), a Public Visual Scenario Creator (civ2web_scenario_v1), an interactive tech tree, aerial city view, cloud saves, and a local generative AI High Council & Historical Chronicler (Gemma) running directly inside the browser.",
         "statusLabel": "Playable Beta in browser",
         "genre": "4K Historical Strategy",
         "controls": "Mouse + Keyboard (B found city, O government, D diplomacy, F6 tech tree, F2 Council, F4 Chronicler, Ctrl+S quick save)",
-        "requirements": "Desktop Chrome or Edge with WebGPU · Zero install · Optional local Gemma AI (~1.5 GB cached) plus built-in instant mode",
+        "requirements": "Desktop Chrome or Edge with WebGPU Â· Zero install Â· Optional local Gemma AI (~1.5 GB cached) plus built-in instant mode",
         "tags": [
           "WebGPU",
           "Local AI",
           "Gemma 4",
+          "Scenarios",
+          "Visual Editor",
           "4K Strategy",
           "Beta",
           "ES/EN"
@@ -69,12 +73,12 @@
       "downloadSize": "~75 MB",
       "es": {
         "title": "Puesto Avanzado 13",
-        "subtitle": "Aventura narrativa 3D Sci-Fi en el navegador · Unreal Engine 5.9 WebGPU",
-        "summary": "Explora el Puesto Avanzado 13 y el búnker subterráneo con voces originales en español, rueda de diálogos interactiva, brújula de objetivos y una misión en 4 fases para reactivar la torre repetidora.",
+        "subtitle": "Aventura narrativa 3D Sci-Fi en el navegador Â· Unreal Engine 5.9 WebGPU",
+        "summary": "Explora el Puesto Avanzado 13 y el bÃºnker subterrÃ¡neo con voces originales en espaÃ±ol, rueda de diÃ¡logos interactiva, brÃºjula de objetivos y una misiÃ³n en 4 fases para reactivar la torre repetidora.",
         "statusLabel": "Jugable en navegador",
         "genre": "Aventura 3D Sci-Fi",
-        "controls": "Teclado + Ratón (WASD / E / Espacio / Tab) y Mando Xbox",
-        "requirements": "Chrome o Edge de escritorio con WebGPU · Sin instalación · Caché local offline tras la primera carga",
+        "controls": "Teclado + RatÃ³n (WASD / E / Espacio / Tab) y Mando Xbox",
+        "requirements": "Chrome o Edge de escritorio con WebGPU Â· Sin instalaciÃ³n Â· CachÃ© local offline tras la primera carga",
         "tags": [
           "Unreal Engine 5.9",
           "WebGPU",
@@ -85,12 +89,12 @@
       },
       "en": {
         "title": "Outpost 13 (Puesto Avanzado 13)",
-        "subtitle": "3D Sci-Fi Narrative Browser Adventure · Unreal Engine 5.9 WebGPU",
+        "subtitle": "3D Sci-Fi Narrative Browser Adventure Â· Unreal Engine 5.9 WebGPU",
         "summary": "Explore Outpost 13 and its subterranean Bunker 13 with original Spanish voice acting, an interactive dialogue wheel, mission compass, and a 4-phase quest to bring the repeater tower back online.",
         "statusLabel": "Playable in browser",
         "genre": "3D Sci-Fi Adventure",
         "controls": "Keyboard + Mouse (WASD / E / Space / Tab) & Xbox Controller",
-        "requirements": "Desktop Chrome or Edge with WebGPU · Zero install · Cached locally via Service Worker after first visit",
+        "requirements": "Desktop Chrome or Edge with WebGPU Â· Zero install Â· Cached locally via Service Worker after first visit",
         "tags": [
           "Unreal Engine 5.9",
           "WebGPU",
@@ -101,5 +105,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T13:00:08Z"
+  "updatedAt": "2026-12-21T08:39:20Z"
 }
