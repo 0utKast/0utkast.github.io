@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-21T08:39:20Z",
+  "updatedAt": "2026-12-21T08:39:34Z",
   "count": 29,
   "repos": [
+    {
+      "name": "civ2web",
+      "url": "https://github.com/0utKast/civ2web",
+      "homepage": "",
+      "description": "Civ2Web: 4K WebGPU historical strategy engine, local generative AI advisors, and public open scenario engine (civ2web_scenario_v1) + visual editor - https://videotutoriales.com/",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-21",
+      "topics": []
+    },
     {
       "name": "fallout4-piper-ai-companion",
       "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
@@ -394,16 +404,6 @@
       "language": "JavaScript",
       "stars": 0,
       "pushedAt": "2026-09-12",
-      "topics": []
-    },
-    {
-      "name": "catastro-sig-extension",
-      "url": "https://github.com/0utKast/catastro-sig-extension",
-      "homepage": "",
-      "description": "Chrome Extension (Manifest V3) for Spanish Cadastre (DGC) GIS & IGN PNOA High-Res Aerial Orthophoto Viewer",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-09-07",
       "topics": []
     }
   ]
