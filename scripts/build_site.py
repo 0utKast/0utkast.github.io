@@ -1692,6 +1692,18 @@ def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
     (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
 
 
+MOJIBAKE_RE = re.compile(r"(?:Ã[\x80-\xff]|Â[\x80-\xff]|â[\x80-\xbf]{2}|\ufffd)")
+
+
+def assert_no_mojibake(path: pathlib.Path, text: str) -> None:
+    """Fail fast if a source content file contains UTF-8 double-encoding (mojibake)."""
+    m = MOJIBAKE_RE.search(text)
+    if m:
+        raise ValueError(
+            f"UTF-8 mojibake detected in {path}: {m.group(0)!r} near {text[max(0, m.start()-20):m.end()+20]!r}"
+        )
+
+
 def main() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     OUT_POSTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -1714,6 +1726,8 @@ def main() -> None:
     webmcp_v = _asset_hash(ROOT / "js" / "webmcp.js")
 
     md_files = sorted(POSTS_DIR.glob("*.md"), reverse=True)
+    for p in md_files:
+        assert_no_mojibake(p, p.read_text(encoding="utf-8"))
     posts = [parse_post(p) for p in md_files]
     posts.sort(key=lambda x: (x["published_at"], x["slug"]), reverse=True)
 
@@ -1730,6 +1744,8 @@ def main() -> None:
         )
 
     hl_files = sorted(HIGHLIGHTS_DIR.glob("*.md"), reverse=True) if HIGHLIGHTS_DIR.is_dir() else []
+    for h in hl_files:
+        assert_no_mojibake(h, h.read_text(encoding="utf-8"))
     highlights = [parse_highlight(h) for h in hl_files]
     highlights.sort(key=lambda x: (x["published_at"], x["slug"]), reverse=True)
 
@@ -1776,7 +1792,9 @@ def main() -> None:
 
     shorts_payload = None
     if SHORTS_SRC.is_file():
-        shorts_payload = json.loads(SHORTS_SRC.read_text(encoding="utf-8"))
+        shorts_raw = SHORTS_SRC.read_text(encoding="utf-8")
+        assert_no_mojibake(SHORTS_SRC, shorts_raw)
+        shorts_payload = json.loads(shorts_raw)
         shorts_payload["updatedAt"] = now_utc
         (DATA_DIR / "shorts.json").write_text(
             json.dumps(shorts_payload, indent=2, ensure_ascii=False), encoding="utf-8"
@@ -1784,7 +1802,9 @@ def main() -> None:
 
     books_payload = None
     if BOOKS_SRC.is_file():
-        books_payload = json.loads(BOOKS_SRC.read_text(encoding="utf-8"))
+        books_raw = BOOKS_SRC.read_text(encoding="utf-8")
+        assert_no_mojibake(BOOKS_SRC, books_raw)
+        books_payload = json.loads(books_raw)
         books_payload["updatedAt"] = now_utc
         (DATA_DIR / "books.json").write_text(
             json.dumps(books_payload, indent=2, ensure_ascii=False), encoding="utf-8"
@@ -1792,7 +1812,9 @@ def main() -> None:
 
     games_payload = None
     if GAMES_SRC.is_file():
-        games_payload = json.loads(GAMES_SRC.read_text(encoding="utf-8"))
+        games_raw = GAMES_SRC.read_text(encoding="utf-8")
+        assert_no_mojibake(GAMES_SRC, games_raw)
+        games_payload = json.loads(games_raw)
         games_payload["updatedAt"] = now_utc
         (DATA_DIR / "games.json").write_text(
             json.dumps(games_payload, indent=2, ensure_ascii=False), encoding="utf-8"

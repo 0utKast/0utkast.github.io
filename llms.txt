@@ -3,7 +3,7 @@
 > Bilingual (ES / EN) static hub by 0utKast (Jesús Conde) covering open-permissions video game mods (Fallout 4, Starfield, Cyberpunk 2077, Minecraft), free digital graphic novels, 4K animated short films, WebGPU 3D browser games, Paris illustrated books, and local AI engineering courses.
 
 - **Canonical URL:** https://videotutoriales.com/
-- **Updated:** 2026-12-21T08:39:20Z
+- **Updated:** 2026-12-21T09:32:13Z
 - **Languages:** Spanish (`es`) and English (`en`)
 
 ## Agent-Native Access (WebMCP & Static JSON)
@@ -87,6 +87,7 @@
 - **2026-12-04** [`Hugging Face`] [Lanzamiento de Qwen 4 (Qwen4-35B-A3B): Inteligencia multimodal nativa con 1M de contexto en local](https://videotutoriales.com/highlights/qwen-4-hugging-face.html) *(EN: Qwen 4 Release (Qwen4-35B-A3B): Natively Multimodal On-Device Intelligence with 1M Context)* — Alibaba Qwen Team publica en Hugging Face el primer modelo de la generación Qwen 4 bajo licencia Apache 2.0: MoE híbrido con ~3.8B de parámetros activos por token, entrada de texto/imagen/vídeo y soporte desde el día 0 para ejecución local.
 
 ## Active Public GitHub Repositories
+- [civ2web](https://github.com/0utKast/civ2web) (`TypeScript`, pushed `2026-12-21`): Civ2Web: 4K WebGPU historical strategy engine, local generative AI advisors, and public open scenario engine (civ2web_scenario_v1) + visual editor - https://videotutoriales.com/
 - [fallout4-piper-ai-companion](https://github.com/0utKast/fallout4-piper-ai-companion) (`Python`, pushed `2026-12-21`): Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)
 - [cyberpunk2077-santa-v2077](https://github.com/0utKast/cyberpunk2077-santa-v2077) (`Python`, pushed `2026-12-20`): Cyberpunk 2077 2.x humorous quest mod (EN/ES, 247 audio files, 4 original cyberpunk carols, 3 endings, 24-page bilingual Graphic Novel) — 100% Base Game & Open Permissions.
 - [curso-rust](https://github.com/0utKast/curso-rust) (`Rust`, pushed `2026-12-20`): Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales
@@ -101,4 +102,3 @@
 - [graviqwen4-local](https://github.com/0utKast/graviqwen4-local) (`Python`, pushed `2026-12-11`): GraviQwen 4: Agente local 100% offline con Qwen 4 MoE (35B/3B), diffs reversibles, aprobacion PowerShell, multimodalidad y telemetria en vivo
 - [minecraft-ai-lab-sparky](https://github.com/0utKast/minecraft-ai-lab-sparky) (`Python`, pushed `2026-12-11`): Minecraft 26.3 AI Lab: Fabric SparkyMod v0.11.0 (Living Society + Drones), 17-tool MCP Server, Blender 5.3 Voxelizer, and Local LLM Bridge
 - [cyberpunk2077-netrunners-creed](https://github.com/0utKast/cyberpunk2077-netrunners-creed) (`Python`, pushed `2026-12-10`): The Netrunner's Creed / El Credo de un Netrunner (v1.0.0) - 7-Episode Bilingual Campaign (526 EN/ES Voices, 30 FPS Lip-Sync), Camera Takeovers, 4 Endings, 4K Cyberspace, Codex-0 Tier 5++ Decks, 45-Page Graphic Novel & 4K Animated Short Film for Cyberpunk 2077 2.x Base Game (0 ep1, 100% Open Permissions)
-- [fallout-modding-course](https://github.com/0utKast/fallout-modding-course) (`HTML`, pushed `2026-12-09`): Fallout Modding Engineering from Scratch (ES & EN, Chapters 00-06): Binary ESP/BA2 Architecture, 3D PBR/Havok Pipelines, Papyrus, AI Agent Orchestration, 14 Interactive HTML Labs & PDFs
