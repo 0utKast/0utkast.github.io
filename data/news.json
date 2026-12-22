@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2026-12-21T16:33:01Z",
-  "count": 29,
+  "updatedAt": "2026-12-22T06:00:36Z",
+  "count": 30,
   "posts": [
+    {
+      "slug": "beyond-artex-cyberstrikeai-ciberdefensa-ia",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T06:00:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/beyond-artex-cyberstrikeai-ciberdefensa-ia.webp",
+      "youtube_es": "KYD2iZo_f7E",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Más allá de ARTEX y CyberStrikeAI: Por Qué Llamar «Basura» a la IA Desarma a la Ciberdefensa",
+        "summary": "Ya público en YouTube en 4K a 60 fps (14:47, en español): analizamos a fondo el informe de Microsoft Security (21 dic. 2026) sobre marcos ofensivos agénticos (ARTEX, Hounded, CyberStrikeAI, HexStrike AI y PentAGI), la intrusión real de 13 minutos al proveedor de internet (PHP/JSP, SSH, cron, relay interno y webhooks) con nuestro simulador interactivo 4K, la defensa aumentada con IA (Defender XDR y Microsoft Perception) y la enorme irresponsabilidad de desarmar a la sociedad llamando «basura» a nuestra única defensa tecnológica.",
+        "tags": [
+          "Ciberseguridad",
+          "IA",
+          "ARTEX",
+          "CyberStrikeAI",
+          "Hounded",
+          "Agentes IA",
+          "Microsoft Security",
+          "MCP",
+          "Blue Team",
+          "Defender XDR",
+          "Microsoft Perception",
+          "O'Reilly Learning",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Beyond ARTEX & CyberStrikeAI: Why Calling AI 'Slop' Disarms Cyber Defense",
+        "summary": "Now public on YouTube in 4K at 60 fps (14:47, Spanish narration): a deep analysis of Microsoft Security's December 21, 2026 report on agentic offensive frameworks (ARTEX, Hounded, CyberStrikeAI, HexStrike AI, and PentAGI), the real 13-minute ISP intrusion (PHP/JSP web shells, SSH, cron, internal relay, and public webhooks) recreated in our interactive 4K simulator, AI-powered defense (Defender XDR and Microsoft Perception), and why convincing society to reject AI disarms defenders and weakens national futures.",
+        "tags": [
+          "Cybersecurity",
+          "AI",
+          "ARTEX",
+          "CyberStrikeAI",
+          "Hounded",
+          "Agentic AI",
+          "Microsoft Security",
+          "MCP",
+          "Blue Team",
+          "Defender XDR",
+          "Microsoft Perception",
+          "O'Reilly Learning",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Análisis Completo 4K60 (YouTube ES)",
+          "label_en": "Watch Full 4K60 Analysis (YouTube ES)",
+          "url": "https://youtu.be/KYD2iZo_f7E",
+          "primary": true
+        },
+        {
+          "label_es": "Microsoft Security Blog: Beyond ARTEX (21 dic. 2026)",
+          "label_en": "Microsoft Security Blog: Beyond ARTEX (Dec 21, 2026)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+        },
+        {
+          "label_es": "Alerta CISA sobre Marcos Ofensivos Agénticos",
+          "label_en": "CISA Alert on Agentic Offensive Frameworks",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+        },
+        {
+          "label_es": "Informe FBI / IC3 sobre ARTEX (PDF)",
+          "label_en": "FBI / IC3 Report on ARTEX (PDF)",
+          "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+        },
+        {
+          "label_es": "Google Threat Intelligence Group (GTIG)",
+          "label_en": "Google Threat Intelligence Group (GTIG)",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+        },
+        {
+          "label_es": "Comunicado ThreatBook (CyberStrikeAI)",
+          "label_en": "ThreatBook Statement (CyberStrikeAI)",
+          "url": "https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version"
+        },
+        {
+          "label_es": "O'Reilly: Agentic AI for Cybersecurity (Omar Santos)",
+          "label_en": "O'Reilly: Agentic AI for Cybersecurity (Omar Santos)",
+          "url": "https://learning.oreilly.com/library/view/-/9780135589861/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Blue Team Handbook (Don Murdoch)",
+          "label_en": "O'Reilly: Blue Team Handbook (Don Murdoch)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341649958/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/beyond-artex-cyberstrikeai-ciberdefensa-ia.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/KYD2iZo_f7E\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>14:47</code>)</a></strong> nuestro nuevo análisis técnico y editorial basado en el informe que <strong>Microsoft Security</strong> publicó el 21 de diciembre de 2026: <em>Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</em>. Lejos de los clichés que califican a la inteligencia artificial de «basura», la telemetría real demuestra que el software agéntico supera ampliamente a los métodos ofensivos clásicos y deja completamente obsoleta cualquier ciberdefensa que rehúse fortalecerse con IA.</p>\n<h3>Qué desmontamos y analizamos en el vídeo</h3>\n<ul>\n<li><strong>Software extraordinariamente poderoso en manos expertas, no «seres conscientes»:</strong> desmenuzamos cómo opera <strong>CyberStrikeAI</strong> (aplicación web autoalojada escrita en <strong>Go</strong>, capa de coordinación mediante <strong>MCP</strong> con memoria persistente de hallazgos, pasos de aprobación y registros de auditoría), su retirada de código abierto por <strong>ThreatBook</strong> el 26 de noviembre de 2026 hacia <strong>CyberStrikeAI Pro / RedAgents</strong>, y cómo el mismo operador <strong>sustituyó la consola por <code>Hounded</code></strong> (una versión modificada de <strong>ARTEX</strong>) en plena infraestructura activa.</li>\n<li><strong>Intrusión real de <code>13</code> minutos al proveedor de internet (simulador interactivo 4K):</strong> recorremos paso a paso las tácticas <code>MITRE ATT&amp;CK</code> documentadas por Microsoft sobre Linux —explotación de app <code>PHP</code> a medida (<code>T1190</code>, <code>T1059</code>), robo de credenciales y consulta de suscriptores en <code>~7 min</code> (<code>T1552.001</code>), <em>web shells</em> <code>PHP</code> y <code>JSP</code> en tres servidores pares en <code>~13 min</code> (<code>T1505.003</code>), persistencia con <code>SSH authorized_keys</code> y <code>cron</code>, <em>relay</em> interno tras bloquearse la salida directa en dos servidores (<code>T1090.001</code>) y exfiltración por <em>webhooks</em> públicos (<code>T1567.004</code>)— frente al colapso de la defensa clásica basada en firmas estáticas y tickets manuales.</li>\n<li><strong>Defensa a velocidad de máquina (<code>Beyond Patching</code>):</strong> como sentencia Microsoft, <em>«las debilidades que explotan son antiguas; la velocidad a la que pueden explotarlas es nueva»</em>. Repasamos la reducción de exposición pública, <code>MFA</code> resistente a <em>phishing</em>, secretos en almacenes gestionados con rotación preventiva (aunque no haya prueba de uso), <strong>Automatic Attack Disruption</strong> en <em>Defender XDR</em> y los <em>playbooks</em> multiagente de <strong>Microsoft Perception</strong> (<em>Triage alert</em>, <em>Investigate attack</em>, <em>Protect against a threat</em>, <em>Plan for posture remediation</em>, <em>Identify attack paths</em> y <em>Assess identity risks</em>).</li>\n<li><strong>La mayor irresponsabilidad del siglo y el futuro económico de los países:</strong> mientras atacantes muy preparados dominan estas herramientas, seguir llamando «basura» a la IA y empujando a la población a rechazarla desarma unilateralmente a ciudadanos, pymes y naciones enteras. Quienes promueven ese desarme son —justo después de los propios atacantes— los principales corresponsables de los daños inevitables, y la misma brecha separa a los países que enseñen a dominar la IA de los condenados a trabajos basura sin futuro.</li>\n<li><strong>Respaldo institucional y bibliografía O&#x27;Reilly Learning:</strong> el análisis integra alertas de <strong>CISA</strong>, <strong>FBI / IC3</strong>, <strong>Google Threat Intelligence Group (GTIG)</strong> y <strong>ThreatBook</strong>, junto a ocho obras de referencia de <strong>O&#x27;Reilly Learning</strong> (Omar Santos, Don Murdoch, Vaibhav Malik / Ken Huang / Ads Dawson, John Sotiropoulos, Bojan Kolosnjaji et al., Julie Mehan, Gary W. Griffin y Abhinav Krishna Kaiser / Vamshidhar Meda).</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/KYD2iZo_f7E\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>14:47</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, grounded in primary threat intelligence and 8 O&#x27;Reilly Learning references)</em> is our new technical and editorial analysis examining <strong>Microsoft Security&#x27;s</strong> December 21, 2026 report: <em>Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</em>. Far from the cliché dismissing AI as &quot;slop,&quot; real-world telemetry proves agentic software outclasses traditional offensive workflows and renders non-AI defensive playbooks operationally obsolete.</p>\n<h3>What This Analysis Covers</h3>\n<ul>\n<li><strong>Powerful Software in Expert Hands—Not &quot;Conscious Beings&quot;:</strong> examining <strong>CyberStrikeAI</strong> (a self-hosted <strong>Go</strong> web coordination layer connecting agents to offensive utilities via <strong>MCP</strong> with cross-step memory, approval gates, and audit logging), its November 26, 2026 open-source discontinuation by <strong>ThreatBook</strong> in favor of <strong>CyberStrikeAI Pro / RedAgents</strong>, and how the same operator <strong>swapped the console to <code>Hounded</code></strong> (a rebranded <strong>ARTEX</strong> fork) on identical infrastructure.</li>\n<li><strong>The Real <code>13</code>-Minute ISP Intrusion (Interactive 4K Simulator):</strong> walking through Microsoft&#x27;s documented Linux <code>MITRE ATT&amp;CK</code> timeline—custom <code>PHP</code> app exploitation (<code>T1190</code>, <code>T1059</code>), credential access and subscriber record queries in <code>~7 min</code> (<code>T1552.001</code>), <code>PHP</code> and <code>JSP</code> web shells across three peer servers in <code>~13 min</code> (<code>T1505.003</code>), persistence via <code>SSH authorized_keys</code> and <code>cron</code>, an internal relay configured after egress failed on two hosts (<code>T1090.001</code>), and exfiltration over public webhooks (<code>T1567.004</code>)—contrasted against static signatures and manual ticket queues.</li>\n<li><strong>Machine-Speed Defense (<code>Beyond Patching</code>):</strong> as Microsoft puts it, <em>&quot;the weaknesses these frameworks exploit are old; the pace at which attackers can exploit them is new.&quot;</em> Covering attack-surface reduction, phishing-resistant <code>MFA</code>, managed secret stores with proactive rotation (even without proof of use), <strong>Automatic Attack Disruption</strong> in <em>Defender XDR</em>, and <strong>Microsoft Perception</strong> playbooks (<em>Triage alert</em>, <em>Investigate attack</em>, <em>Protect against a threat</em>, <em>Plan for posture remediation</em>, <em>Identify attack paths</em>, and <em>Assess identity risks</em>).</li>\n<li><strong>A Historic Irresponsibility &amp; National Competitiveness:</strong> while skilled adversaries adopt agentic tooling, publicly dismissing AI as &quot;slop&quot; and encouraging rejection leaves citizens, businesses, and nations defenseless. The same divide extends across software engineering, healthcare, industry, and science: societies that teach mastery of these tools secure resilience and high-value work, while those embracing rejection consign their workforce to low-value jobs without a future.</li>\n<li><strong>Primary Advisories &amp; O&#x27;Reilly Bibliography:</strong> cross-referencing <strong>CISA</strong>, <strong>FBI / IC3</strong>, <strong>Google Threat Intelligence Group (GTIG)</strong>, and <strong>ThreatBook</strong>, paired with eight <strong>O&#x27;Reilly Learning</strong> references including Omar Santos, Don Murdoch, John Sotiropoulos, Julie Mehan, and Gary W. Griffin.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "santa-v2077-cyberpunk2077-v1",
       "date": "2026-12-20",
