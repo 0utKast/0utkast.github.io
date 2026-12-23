@@ -442,6 +442,7 @@ export default {
         headers: {
           "Content-Type": "text/html; charset=utf-8",
           "Cache-Control": bookPublic ? "public, max-age=300, no-transform" : "private, no-store",
+          "X-Reader-UI": "curtains-v2",
           ...noIndexHeaders(bookPublic),
         },
       });

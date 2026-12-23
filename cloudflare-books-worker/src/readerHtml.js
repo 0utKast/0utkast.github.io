@@ -112,12 +112,13 @@ export function renderReaderHtml({
       left: 0;
       right: 0;
       z-index: 25;
+      overflow: visible;
       box-shadow: 0 6px 20px rgba(15, 23, 42, 0.18);
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
       will-change: transform;
     }
     body.top-collapsed .top-curtain {
-      transform: translateY(calc(-100% - 28px));
+      transform: translateY(calc(-100% - 42px));
       pointer-events: none;
     }
 
@@ -320,33 +321,59 @@ export function renderReaderHtml({
       position: absolute;
       left: 50%;
       transform: translateX(-50%);
-      border: 1px solid var(--accent);
-      background: var(--header-bg);
-      color: #fde68a;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      padding: 2px 13px 3px;
+      border: 1.5px solid var(--header-bg);
+      background: var(--accent);
+      color: #0f172a;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      padding: 5px 18px;
       cursor: pointer;
       white-space: nowrap;
-      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.22);
-      transition: background 0.15s ease, color 0.15s ease;
-      z-index: 2;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.34);
+      transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+      z-index: 3;
       pointer-events: auto;
     }
     .curtain-tab:hover {
-      background: var(--accent);
+      background: var(--accent-hover);
       color: #0f172a;
     }
     .top-tab-close {
       top: 100%;
       border-top: none;
-      border-radius: 0 0 10px 10px;
+      border-radius: 0 0 12px 12px;
     }
     .bottom-tab-close {
       bottom: 100%;
       border-bottom: none;
-      border-radius: 10px 10px 0 0;
+      border-radius: 12px 12px 0 0;
+    }
+    .btn-curtain {
+      background: rgba(212, 160, 57, 0.22);
+      border-color: var(--accent);
+      color: #fde68a;
+      font-weight: 700;
+    }
+    .btn-curtain:hover:not(:disabled) {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0f172a;
+    }
+    .dock-collapse-btn {
+      background: var(--accent);
+      color: #0f172a;
+      border: 1px solid #8a6406;
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .dock-collapse-btn:hover {
+      background: var(--accent-hover);
     }
 
     .mini-pill {
@@ -356,12 +383,12 @@ export function renderReaderHtml({
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      background: rgba(30, 45, 59, 0.94);
+      background: rgba(30, 45, 59, 0.96);
       color: #f8fafc;
-      border: 1.5px solid var(--accent);
+      border: 2px solid var(--accent);
       border-radius: 999px;
-      padding: 3px 6px;
-      box-shadow: 0 6px 22px rgba(15, 23, 42, 0.34);
+      padding: 4px 7px;
+      box-shadow: 0 6px 22px rgba(15, 23, 42, 0.38);
       backdrop-filter: blur(8px);
       transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
       max-width: calc(100vw - 20px);
@@ -539,6 +566,7 @@ export function renderReaderHtml({
       right: 0;
       bottom: 0;
       z-index: 30;
+      overflow: visible;
       background: var(--dock-bg);
       backdrop-filter: blur(10px);
       border-top: 2px solid var(--accent);
@@ -548,7 +576,7 @@ export function renderReaderHtml({
       will-change: transform;
     }
     body.bottom-collapsed .audio-dock {
-      transform: translateY(calc(100% + 28px));
+      transform: translateY(calc(100% + 42px));
       pointer-events: none;
     }
 
@@ -702,7 +730,7 @@ export function renderReaderHtml({
       .scrubber-wrap { order: -1; flex-basis: 100%; }
       .brand strong { max-width: 240px; font-size: 14px; }
       .mini-audio-text { max-width: 150px; }
-      .curtain-tab { font-size: 10.5px; padding: 2px 11px 3px; }
+      .curtain-tab { font-size: 11.5px; padding: 4px 14px; }
     }
   </style>
 </head>
@@ -733,7 +761,8 @@ export function renderReaderHtml({
       <button type="button" class="btn" id="zoomPage" title="Encajar la página entera en la pantalla">Pág. entera</button>
       <button type="button" class="btn" id="zoomIn" title="Ampliar">+</button>
       <button type="button" class="btn btn-accent" id="listenPageBtn" title="Salta el audio al inicio de la página visible">Escuchar esta página</button>
-      <button type="button" class="btn btn-ghost" id="toggleAllBtn" title="Plegar o desplegar ambas barras (tecla H)">Lectura</button>
+      <button type="button" class="btn btn-curtain" id="collapseTopBarBtn" aria-expanded="true" aria-controls="topCurtain" title="Plegar barra superior (tecla T)">▲ Plegar superior</button>
+      <button type="button" class="btn btn-ghost" id="toggleAllBtn" title="Plegar o desplegar ambas barras (tecla H)">⤢ Plegar ambas</button>
       <button type="button" class="btn btn-ghost" id="themeBtn" title="Cambiar entre tema papel y oscuro">Tema</button>
       ${lockBtnHtml}
     </div>
@@ -744,15 +773,15 @@ export function renderReaderHtml({
     <button type="button" class="chip active" data-page="1">Portada</button>
     <button type="button" class="chip" data-page="2">Sumario</button>
   </nav>
-  <button type="button" class="curtain-tab top-tab-close" id="collapseTopBtn" aria-expanded="true" aria-controls="topCurtain" title="Plegar barra superior (tecla T)">▲ Ocultar menú</button>
+  <button type="button" class="curtain-tab top-tab-close" id="collapseTopBtn" aria-expanded="true" aria-controls="topCurtain" title="Plegar barra superior (tecla T)">▲ Plegar barra superior</button>
   </div>
 
   <div class="mini-pill mini-pill-top" id="miniTopPill" aria-label="Controles compactos superiores">
     <button type="button" class="mini-btn mini-icon-btn" id="miniPrevPage" title="Página anterior">‹</button>
-    <button type="button" class="mini-btn" id="expandTopBtn" aria-expanded="false" aria-controls="topCurtain" title="Desplegar barra superior (tecla T)">▼ Menú · <span id="miniPageLabel">1/${pdfPages}</span></button>
+    <button type="button" class="mini-btn" id="expandTopBtn" aria-expanded="false" aria-controls="topCurtain" title="Desplegar barra superior (tecla T)" style="color:#fde68a;">▼ Mostrar menú · <span id="miniPageLabel">1/${pdfPages}</span></button>
     <button type="button" class="mini-btn mini-icon-btn" id="miniNextPage" title="Página siguiente">›</button>
     <span class="mini-sep" id="miniExpandAllSep" hidden></span>
-    <button type="button" class="mini-btn mini-icon-btn" id="miniExpandAllBtn" title="Desplegar ambas barras (tecla H)" hidden>⤢</button>
+    <button type="button" class="mini-btn" id="miniExpandAllBtn" title="Desplegar ambas barras (tecla H)" hidden style="color:#fde68a;">⤢ Mostrar ambas</button>
   </div>
 
   <main>
@@ -770,7 +799,7 @@ export function renderReaderHtml({
   </main>
 
   <footer class="audio-dock" id="audioDock" aria-label="Reproductor de narración">
-    <button type="button" class="curtain-tab bottom-tab-close" id="collapseBottomBtn" aria-expanded="true" aria-controls="audioDock" title="Plegar reproductor de audio (tecla B)">▼ Ocultar audio</button>
+    <button type="button" class="curtain-tab bottom-tab-close" id="collapseBottomBtn" aria-expanded="true" aria-controls="audioDock" title="Plegar reproductor de audio (tecla B)">▼ Plegar reproductor</button>
     <div class="dock-inner">
       <div class="dock-top">
         <div class="chapter-select-wrap">
@@ -780,6 +809,7 @@ export function renderReaderHtml({
         <div class="dock-opts">
           <label><input type="checkbox" id="autoFollow" checked /> Seguir página automáticamente</label>
           ${dlLinkHtml}
+          <button type="button" class="dock-collapse-btn" id="collapseBottomBarBtn" aria-expanded="true" aria-controls="audioDock" title="Plegar reproductor de audio (tecla B)">▼ Plegar audio</button>
         </div>
       </div>
 
@@ -810,7 +840,7 @@ export function renderReaderHtml({
 
   <div class="mini-pill mini-pill-bottom" id="miniBottomPill" aria-label="Controles compactos de audio">
     <button type="button" class="mini-play-btn" id="miniPlayBtn" title="Reproducir / Pausar (barra espaciadora)">▶</button>
-    <button type="button" class="mini-btn" id="expandBottomBtn" aria-expanded="false" aria-controls="audioDock" title="Desplegar reproductor de audio (tecla B)">▲ Audio · <span class="mini-audio-text" id="miniAudioLabel">H01 · 0:00</span></button>
+    <button type="button" class="mini-btn" id="expandBottomBtn" aria-expanded="false" aria-controls="audioDock" title="Desplegar reproductor de audio (tecla B)" style="color:#fde68a;">▲ Mostrar audio · <span class="mini-audio-text" id="miniAudioLabel">H01 · 0:00</span></button>
   </div>
 
   <script type="module">
@@ -824,8 +854,10 @@ export function renderReaderHtml({
     const topCurtain = document.getElementById("topCurtain");
     const audioDock = document.getElementById("audioDock");
     const collapseTopBtn = document.getElementById("collapseTopBtn");
+    const collapseTopBarBtn = document.getElementById("collapseTopBarBtn");
     const expandTopBtn = document.getElementById("expandTopBtn");
     const collapseBottomBtn = document.getElementById("collapseBottomBtn");
+    const collapseBottomBarBtn = document.getElementById("collapseBottomBarBtn");
     const expandBottomBtn = document.getElementById("expandBottomBtn");
     const toggleAllBtn = document.getElementById("toggleAllBtn");
     const miniExpandAllBtn = document.getElementById("miniExpandAllBtn");
@@ -939,14 +971,16 @@ export function renderReaderHtml({
       document.body.classList.toggle("top-collapsed", topCollapsed);
       document.body.classList.toggle("bottom-collapsed", bottomCollapsed);
       collapseTopBtn.setAttribute("aria-expanded", String(!topCollapsed));
+      if (collapseTopBarBtn) collapseTopBarBtn.setAttribute("aria-expanded", String(!topCollapsed));
       expandTopBtn.setAttribute("aria-expanded", String(!topCollapsed));
       collapseBottomBtn.setAttribute("aria-expanded", String(!bottomCollapsed));
+      if (collapseBottomBarBtn) collapseBottomBarBtn.setAttribute("aria-expanded", String(!bottomCollapsed));
       expandBottomBtn.setAttribute("aria-expanded", String(!bottomCollapsed));
       const bothCollapsed = topCollapsed && bottomCollapsed;
       miniExpandAllBtn.hidden = !bothCollapsed;
       miniExpandAllSep.hidden = !bothCollapsed;
       toggleAllBtn.classList.toggle("is-active", bothCollapsed);
-      toggleAllBtn.textContent = bothCollapsed ? "Mostrar barras" : "Lectura";
+      toggleAllBtn.textContent = bothCollapsed ? "⤢ Mostrar barras" : "⤢ Plegar ambas";
       try {
         localStorage.setItem(TOP_COLLAPSED_KEY, topCollapsed ? "1" : "0");
         localStorage.setItem(BOTTOM_COLLAPSED_KEY, bottomCollapsed ? "1" : "0");
@@ -982,8 +1016,10 @@ export function renderReaderHtml({
     }
 
     collapseTopBtn.addEventListener("click", () => setTopCollapsed(true));
+    if (collapseTopBarBtn) collapseTopBarBtn.addEventListener("click", () => setTopCollapsed(true));
     expandTopBtn.addEventListener("click", () => setTopCollapsed(false));
     collapseBottomBtn.addEventListener("click", () => setBottomCollapsed(true));
+    if (collapseBottomBarBtn) collapseBottomBarBtn.addEventListener("click", () => setBottomCollapsed(true));
     expandBottomBtn.addEventListener("click", () => setBottomCollapsed(false));
     toggleAllBtn.addEventListener("click", () => {
       const next = !(topCollapsed && bottomCollapsed);
