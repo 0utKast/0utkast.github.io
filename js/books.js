@@ -203,7 +203,7 @@
       : `<p style="color:var(--text-dim)">${esc(t("empty"))}</p>`;
   }
 
-  function renderSubnav(show, isPrivatePreview) {
+  function renderSubnav(show, isPrivatePreview, isAuthenticated = false) {
     const subnav = document.getElementById("booksSubnav");
     if (!subnav) return;
     if (!show) {
@@ -214,13 +214,17 @@
     const subHref = guidesCfg.subpageUrl || "guias-paris/index.html";
     const kindleLabel = state.lang === "es" ? "Catálogo Amazon Kindle" : "Amazon Kindle Catalog";
     const guidesLabel = state.lang === "es" ? "Guías de París · Lector Web + Audio" : "Paris Guides · Web Reader & Audio";
+    const relAttr = isPrivatePreview ? ' rel="nofollow"' : "";
+    const badgeText = isAuthenticated
+      ? (state.lang === "es" ? "Vista Privada" : "Private View")
+      : (state.lang === "es" ? "🔒 Acceso Privado" : "🔒 Private Access");
     const badgeHtml = isPrivatePreview
-      ? `<span class="paris-subnav-badge">${state.lang === "es" ? "Vista Privada" : "Private View"}</span>`
+      ? `<span class="paris-subnav-badge">${badgeText}</span>`
       : "";
 
     subnav.innerHTML = `
       <a class="books-subnav-link is-active" href="index.html">${esc(kindleLabel)}</a>
-      <a class="books-subnav-link" href="${esc(subHref)}">${esc(guidesLabel)} ${badgeHtml}</a>
+      <a class="books-subnav-link" href="${esc(subHref)}"${relAttr}>${esc(guidesLabel)} ${badgeHtml}</a>
     `;
     subnav.hidden = false;
   }
@@ -231,15 +235,14 @@
     if (guidesCfg.public === true) {
       state.showGuides = true;
       state.guidesPrivate = false;
-      renderSubnav(true, false);
+      state.guidesAuth = false;
+      renderSubnav(true, false, false);
       return;
     }
-    const params = new URLSearchParams(location.search);
-    if (params.get("preview") === "1") {
-      state.showGuides = true;
-      state.guidesPrivate = true;
-      renderSubnav(true, true);
-    }
+    state.showGuides = true;
+    state.guidesPrivate = true;
+    state.guidesAuth = false;
+    renderSubnav(true, true, false);
     const workerBase = String(guidesCfg.workerBaseUrl || "").replace(/\/+$/, "");
     if (!workerBase) return;
     try {
@@ -249,13 +252,17 @@
       });
       if (!res.ok) return;
       const sess = await res.json();
-      if (sess.authenticated || sess.hasPublicContent) {
-        state.showGuides = true;
-        state.guidesPrivate = !sess.hasPublicContent && Boolean(sess.authenticated);
-        renderSubnav(true, state.guidesPrivate);
+      if (sess.hasPublicContent) {
+        state.guidesPrivate = false;
+        state.guidesAuth = Boolean(sess.authenticated);
+        renderSubnav(true, false, state.guidesAuth);
+      } else if (sess.authenticated) {
+        state.guidesPrivate = true;
+        state.guidesAuth = true;
+        renderSubnav(true, true, true);
       }
     } catch {
-      // keep hidden silently on network failure
+      // keep visible with locked private badge on network failure
     }
   }
 
@@ -273,7 +280,7 @@
         renderHero();
         renderGrid();
         if (state.showGuides) {
-          renderSubnav(true, Boolean(state.guidesPrivate));
+          renderSubnav(true, Boolean(state.guidesPrivate), Boolean(state.guidesAuth));
         }
       });
     });
