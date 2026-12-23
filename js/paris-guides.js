@@ -173,18 +173,33 @@
     });
   }
 
+  function formatArrLabel(arrKey) {
+    const num = parseInt(String(arrKey || ""), 10);
+    if (!Number.isFinite(num)) return String(arrKey || "");
+    if (state.lang === "en") {
+      const ord = num === 1 ? "st" : num === 2 ? "nd" : num === 3 ? "rd" : "th";
+      return `${num}${ord} Arr.`;
+    }
+    return `${num}${num === 1 ? "er" : "e"} Arr.`;
+  }
+
   function renderHero() {
     const books = state.data?.books || [];
     const totalPages = books.reduce((sum, b) => sum + (Number(b.pagesCount) || 0), 0);
     const totalChapters = books.reduce((sum, b) => sum + (Number(b.chaptersCount) || 0), 0);
     const totalSec = books.reduce((sum, b) => sum + (Number(b.totalDurationSec) || 0), 0);
     const isPrivate = !state.data?.publicAccess;
+    const maxVolNum = books.reduce((m, b) => Math.max(m, parseInt(b.volumeNumber, 10) || 0), 0);
+    const maxVolStr = String(maxVolNum).padStart(2, "0");
+    const heroTitle = maxVolNum > 0
+      ? (state.lang === "en" ? `Paris Guides (Vols. 01–${maxVolStr})` : `Guías de París (Vols. 01–${maxVolStr})`)
+      : t("title");
 
     heroEl.hidden = false;
     heroEl.innerHTML = `
       <div class="paris-hero-inner">
         <span class="section-kicker">${esc(t("kicker"))}</span>
-        <h1 class="cinema-hero-title">${esc(t("title"))}</h1>
+        <h1 class="cinema-hero-title">${esc(heroTitle)}</h1>
         <p class="cinema-hero-desc">${esc(t("sub"))}</p>
         ${isPrivate ? `<p class="books-kdp-note">${esc(t("privateNote"))}</p>` : ""}
         <div class="cinema-stats paris-hero-stats">
@@ -228,15 +243,27 @@
   function renderFilters() {
     if (!filterBar || !state.data) return;
     const books = state.data.books || [];
-    const c1 = books.filter((b) => b.arrKey === "1er").length;
-    const c2 = books.filter((b) => b.arrKey === "2e").length;
-    filterBar.querySelectorAll(".filter-chip").forEach((chip) => {
-      const f = chip.dataset.arr;
-      if (f === "all") chip.textContent = `${t("filterAll")} (${books.length})`;
-      if (f === "1er") chip.textContent = `${t("filter1")} (${c1})`;
-      if (f === "2e") chip.textContent = `${t("filter2")} (${c2})`;
-      chip.classList.toggle("is-active", f === state.arrFilter);
+    const counts = new Map();
+    for (const b of books) {
+      if (!b.arrKey) continue;
+      counts.set(b.arrKey, (counts.get(b.arrKey) || 0) + 1);
+    }
+    const sortedKeys = Array.from(counts.keys()).sort((a, b) => {
+      const na = parseInt(a, 10) || 999;
+      const nb = parseInt(b, 10) || 999;
+      return na - nb || String(a).localeCompare(String(b));
     });
+    if (state.arrFilter !== "all" && !counts.has(state.arrFilter)) {
+      state.arrFilter = "all";
+    }
+    const chips = [
+      `<button type="button" class="filter-chip${state.arrFilter === "all" ? " is-active" : ""}" data-arr="all">${esc(`${t("filterAll")} (${books.length})`)}</button>`,
+      ...sortedKeys.map((k) => {
+        const active = state.arrFilter === k ? " is-active" : "";
+        return `<button type="button" class="filter-chip${active}" data-arr="${esc(k)}">${esc(`${formatArrLabel(k)} (${counts.get(k)})`)}</button>`;
+      }),
+    ];
+    filterBar.innerHTML = chips.join("\n            ");
   }
 
   function renderGrid() {
@@ -343,11 +370,11 @@
     }
   }
 
-  filterBar?.querySelectorAll(".filter-chip").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      state.arrFilter = chip.dataset.arr || "all";
-      renderGrid();
-    });
+  filterBar?.addEventListener("click", (e) => {
+    const chip = e.target.closest(".filter-chip");
+    if (!chip || !filterBar.contains(chip)) return;
+    state.arrFilter = chip.dataset.arr || "all";
+    renderGrid();
   });
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {

@@ -1334,6 +1334,7 @@ def render_paris_guides_hub(css_v: str, paris_guides_v: str, webmcp_v: str, is_p
             <button type="button" class="filter-chip is-active" data-arr="all">Todos</button>
             <button type="button" class="filter-chip" data-arr="1er">1er Arr.</button>
             <button type="button" class="filter-chip" data-arr="2e">2e Arr.</button>
+            <button type="button" class="filter-chip" data-arr="3e">3e Arr.</button>
           </div>
         </div>
 
