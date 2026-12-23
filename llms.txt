@@ -3,7 +3,7 @@
 > Bilingual (ES / EN) static hub by 0utKast (Jesús Conde) covering open-permissions video game mods (Fallout 4, Starfield, Cyberpunk 2077, Minecraft), free digital graphic novels, 4K animated short films, WebGPU 3D browser games, Paris illustrated books, and local AI engineering courses.
 
 - **Canonical URL:** https://videotutoriales.com/
-- **Updated:** 2026-12-23T08:03:28Z
+- **Updated:** 2026-12-23T08:32:55Z
 - **Languages:** Spanish (`es`) and English (`en`)
 
 ## Agent-Native Access (WebMCP & Static JSON)
@@ -89,7 +89,7 @@
 - **2026-12-04** [`Hugging Face`] [Lanzamiento de Qwen 4 (Qwen4-35B-A3B): Inteligencia multimodal nativa con 1M de contexto en local](https://videotutoriales.com/highlights/qwen-4-hugging-face.html) *(EN: Qwen 4 Release (Qwen4-35B-A3B): Natively Multimodal On-Device Intelligence with 1M Context)* — Alibaba Qwen Team publica en Hugging Face el primer modelo de la generación Qwen 4 bajo licencia Apache 2.0: MoE híbrido con ~3.8B de parámetros activos por token, entrada de texto/imagen/vídeo y soporte desde el día 0 para ejecución local.
 
 ## Active Public GitHub Repositories
-- [fallout4-piper-ai-companion](https://github.com/0utKast/fallout4-piper-ai-companion) (`Python`, pushed `2026-12-22`): Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)
+- [fallout4-piper-ai-companion](https://github.com/0utKast/fallout4-piper-ai-companion) (`Python`, pushed `2026-12-23`): Fallout 4 & VR - Piper Wright (Publick Occurrences) 100% Local Generative AI & Voice Companion Expansion (EN & ES, Open Permissions)
 - [curso-rust](https://github.com/0utKast/curso-rust) (`Rust`, pushed `2026-12-22`): Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales
 - [cyberpunk2077-sparky-protocol](https://github.com/0utKast/cyberpunk2077-sparky-protocol) (`Redscript`, pushed `2026-12-21`): SPARKY Protocol / Protocolo C.H.I.S.P.A. — Standalone Voiced Kiroshi AI Companion & 6-Episode Quest Campaign for Cyberpunk 2077 (2.x Base Game Compatible, 144 Studio Voice Lines EN & ES, 6 Iconic Weapons, 3 RPG Endings, 100% Open Permissions)
 - [cyberpunk2077-crimson-veil](https://github.com/0utKast/cyberpunk2077-crimson-veil) (`Redscript`, pushed `2026-12-21`): Cyberpunk 2077 2.x standalone bilingual (EN & ES) techno-occult narrative expansion starring Misty Olszewski & V vs. The Pale Chorus (Prologue + Act I + Act II, 3 endings, 410 voices, 30 FPS JALI lip-sync, and Illustrated Novella)

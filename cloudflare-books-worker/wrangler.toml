@@ -1,0 +1,22 @@
+name = "videotutoriales-books-host"
+main = "src/index.js"
+compatibility_date = "2026-04-01"
+workers_dev = false
+
+routes = [
+  { pattern = "libros.videotutoriales.com", custom_domain = true }
+]
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "videotutoriales-books"
+
+[vars]
+PUBLIC_ACCESS = "false"
+PUBLIC_BOOKS_JSON = "[]"
+ALLOW_PUBLIC_MP3_DOWNLOAD = "false"
+ALLOWED_ORIGINS = "https://videotutoriales.com,https://www.videotutoriales.com,https://0utkast.github.io,http://localhost:8000,http://127.0.0.1:8000,http://localhost:8080,http://127.0.0.1:8080"
+
+[observability]
+enabled = true
+head_sampling_rate = 1

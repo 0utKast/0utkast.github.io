@@ -203,6 +203,62 @@
       : `<p style="color:var(--text-dim)">${esc(t("empty"))}</p>`;
   }
 
+  function renderSubnav(show, isPrivatePreview) {
+    const subnav = document.getElementById("booksSubnav");
+    if (!subnav) return;
+    if (!show) {
+      subnav.hidden = true;
+      return;
+    }
+    const guidesCfg = state.catalog?.parisWebGuides || {};
+    const subHref = guidesCfg.subpageUrl || "guias-paris/index.html";
+    const kindleLabel = state.lang === "es" ? "Catálogo Amazon Kindle" : "Amazon Kindle Catalog";
+    const guidesLabel = state.lang === "es" ? "Guías de París · Lector Web + Audio" : "Paris Guides · Web Reader & Audio";
+    const badgeHtml = isPrivatePreview
+      ? `<span class="paris-subnav-badge">${state.lang === "es" ? "Vista Privada" : "Private View"}</span>`
+      : "";
+
+    subnav.innerHTML = `
+      <a class="books-subnav-link is-active" href="index.html">${esc(kindleLabel)}</a>
+      <a class="books-subnav-link" href="${esc(subHref)}">${esc(guidesLabel)} ${badgeHtml}</a>
+    `;
+    subnav.hidden = false;
+  }
+
+  async function checkParisWebGuidesAccess() {
+    const guidesCfg = state.catalog?.parisWebGuides;
+    if (!guidesCfg) return;
+    if (guidesCfg.public === true) {
+      state.showGuides = true;
+      state.guidesPrivate = false;
+      renderSubnav(true, false);
+      return;
+    }
+    const params = new URLSearchParams(location.search);
+    if (params.get("preview") === "1") {
+      state.showGuides = true;
+      state.guidesPrivate = true;
+      renderSubnav(true, true);
+    }
+    const workerBase = String(guidesCfg.workerBaseUrl || "").replace(/\/+$/, "");
+    if (!workerBase) return;
+    try {
+      const res = await fetch(`${workerBase}/api/session`, {
+        credentials: "include",
+        cache: "no-store",
+      });
+      if (!res.ok) return;
+      const sess = await res.json();
+      if (sess.authenticated || sess.hasPublicContent) {
+        state.showGuides = true;
+        state.guidesPrivate = !sess.hasPublicContent && Boolean(sess.authenticated);
+        renderSubnav(true, state.guidesPrivate);
+      }
+    } catch {
+      // keep hidden silently on network failure
+    }
+  }
+
   function bindEvents() {
     document.querySelectorAll("#booksFilterBar .filter-chip").forEach((chip) => {
       chip.addEventListener("click", () => {
@@ -216,6 +272,9 @@
         state.lang = btn.dataset.lang === "en" ? "en" : "es";
         renderHero();
         renderGrid();
+        if (state.showGuides) {
+          renderSubnav(true, Boolean(state.guidesPrivate));
+        }
       });
     });
   }
@@ -228,6 +287,7 @@
       renderHero();
       renderGrid();
       bindEvents();
+      checkParisWebGuidesAccess();
     } catch {
       heroEl.innerHTML = `<p class="inline-status is-error">${esc(t("loadErr"))}</p>`;
     }

@@ -1,0 +1,5 @@
+.wrangler/
+node_modules/
+.dev.vars
+.r2_upload_cache.json
+staging_covers/

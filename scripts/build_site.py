@@ -37,6 +37,7 @@ SHORTS_SRC = ROOT / "content" / "shorts.json"
 OUT_SHORTS_DIR = ROOT / "shorts"
 BOOKS_SRC = ROOT / "content" / "books.json"
 OUT_BOOKS_DIR = ROOT / "books"
+OUT_PARIS_GUIDES_DIR = OUT_BOOKS_DIR / "guias-paris"
 GAMES_SRC = ROOT / "content" / "games.json"
 OUT_GAMES_DIR = ROOT / "games"
 OUT_DISPATCHES_DIR = ROOT / "dispatches"
@@ -1196,6 +1197,8 @@ def render_books_hub(css_v: str, books_v: str, webmcp_v: str) -> str:
   <main class="page-main">
     <a class="back-link" href="../index.html" data-es="← Volver a La Central" data-en="← Back to Main Hub">← Volver a La Central</a>
 
+    <nav class="books-subnav" id="booksSubnav" aria-label="Books subsections" hidden></nav>
+
     <section class="cinema-hero" id="booksHero" aria-label="Paris Illustrated Books Series"></section>
 
     <section class="news-section" aria-labelledby="booksCatalogHeading">
@@ -1248,6 +1251,128 @@ def render_books_hub(css_v: str, books_v: str, webmcp_v: str) -> str:
   </script>
   <script src="../js/books.js?v={books_v}"></script>
   <script src="../js/webmcp.js?v={webmcp_v}" data-base="../" defer></script>
+</body>
+</html>
+"""
+
+
+def render_paris_guides_hub(css_v: str, paris_guides_v: str, webmcp_v: str, is_public: bool = False) -> str:
+    """Render Paris Guides Web Reader + Audiobook subportal at books/guias-paris/index.html."""
+    robots_meta = "" if is_public else '\n  <meta name="robots" content="noindex, nofollow, noarchive" />'
+    return f"""<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />{robots_meta}
+  <title>Guías de París — Lector Web con Audiolibro | 0utKast Dispatch</title>
+  <meta name="description" content="Subapartado de lectura y escucha en navegador para las Guías de París (PDF optimizado + audiolibro documental sincronizado)." />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/styles.css?v={css_v}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../index.html" class="nav-link is-current" data-es="Libros" data-en="Books">Libros</a>
+        <a href="../../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <a class="back-link" href="../index.html" data-es="← Volver a Libros" data-en="← Back to Books">← Volver a Libros</a>
+
+    <nav class="books-subnav" aria-label="Books subsections">
+      <a class="books-subnav-link" href="../index.html" data-es="Catálogo Amazon Kindle" data-en="Amazon Kindle Catalog">Catálogo Amazon Kindle</a>
+      <a class="books-subnav-link is-active" href="index.html" data-es="Guías de París · Lector Web + Audio" data-en="Paris Guides · Web Reader &amp; Audio">Guías de París · Lector Web + Audio</a>
+    </nav>
+
+    <section id="parisGuidesGate" aria-label="Private access gate" hidden></section>
+
+    <div id="parisGuidesContent" hidden>
+      <div class="paris-session-bar" id="parisSessionBar" hidden></div>
+      <section class="cinema-hero" id="parisGuidesHero" aria-label="Paris Guides Web Reader"></section>
+
+      <section class="news-section" aria-labelledby="parisGuidesHeading">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-es="PDF EN ALTA DEFINICIÓN + AUDIOLIBRO QWEN3-TTS" data-en="HIGH-DPI PDF + QWEN3-TTS AUDIOBOOK">PDF EN ALTA DEFINICIÓN + AUDIOLIBRO QWEN3-TTS</span>
+            <h2 class="section-title" id="parisGuidesHeading" data-es="Biblioteca Interactiva por Barrio" data-en="Interactive Library by District">Biblioteca Interactiva por Barrio</h2>
+          </div>
+
+          <div class="filter-bar" id="parisFilterBar" role="group" aria-label="Paris district filter">
+            <button type="button" class="filter-chip is-active" data-arr="all">Todos</button>
+            <button type="button" class="filter-chip" data-arr="1er">1er Arr.</button>
+            <button type="button" class="filter-chip" data-arr="2e">2e Arr.</button>
+          </div>
+        </div>
+
+        <div class="paris-guides-grid" id="parisGuidesGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../../index.html">videotutoriales.com</a> · <a href="../index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="../../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {{
+      const applyTheme = (th) => {{
+        const val = th === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = val;
+        localStorage.setItem("outkast_theme", val);
+      }};
+      const applyLang = (lg) => {{
+        const val = lg === "en" ? "en" : "es";
+        document.documentElement.lang = val;
+        localStorage.setItem("outkast_lang", val);
+        document.querySelectorAll("[data-es]").forEach(el => {{
+          el.textContent = val === "es" ? el.dataset.es : el.dataset.en;
+        }});
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === val ? "true" : "false"));
+      }};
+      applyTheme(localStorage.getItem("outkast_theme") || "dark");
+      document.getElementById("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    }})();
+  </script>
+  <script src="../../js/paris-guides.js?v={paris_guides_v}"></script>
+  <script src="../../js/webmcp.js?v={webmcp_v}" data-base="../../" defer></script>
 </body>
 </html>
 """
@@ -1545,6 +1670,11 @@ def write_llms_txt(
         f"- [0utKast Comics]({SITE_URL}/comics/): Free bilingual graphic novel reader + PDF/CBZ releases.",
         f"- [Juegos WebGPU / Browser Games]({SITE_URL}/games/): WebGPU + local generative AI strategy games (Civ2Web Beta) and Unreal Engine 5.9 WebGPU titles playable in desktop Chrome/Edge.",
         f"- [Libros de París / Illustrated Paris Guides]({SITE_URL}/books/): 6-volume series in ES/FR/EN on Amazon Kindle.",
+        *(
+            [f"- [Guías de París — Lector Web + Audiolibro]({SITE_URL}/books/guias-paris/): Interactive PDF + synchronized audiobook reader in browser."]
+            if (books_payload or {}).get("parisWebGuides", {}).get("public")
+            else []
+        ),
         f"- [Comunidad / Open Community Forum]({SITE_URL}/community/): Open discussion threads without registration.",
         "",
     ]
@@ -1628,7 +1758,7 @@ def write_llms_txt(
     (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
-def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
+def write_rss_and_sitemap(posts: list[dict], highlights: list[dict], include_paris_guides: bool = False) -> None:
     feed_entries = []
     url_entries = [
         f"  <url><loc>{SITE_URL}/</loc><priority>1.0</priority></url>",
@@ -1637,6 +1767,11 @@ def write_rss_and_sitemap(posts: list[dict], highlights: list[dict]) -> None:
         f"  <url><loc>{SITE_URL}/shorts/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/games/</loc><priority>0.9</priority></url>",
         f"  <url><loc>{SITE_URL}/books/</loc><priority>0.9</priority></url>",
+        *(
+            [f"  <url><loc>{SITE_URL}/books/guias-paris/</loc><priority>0.9</priority></url>"]
+            if include_paris_guides
+            else []
+        ),
         f"  <url><loc>{SITE_URL}/community/</loc><priority>0.85</priority></url>",
     ]
     for p in posts:
@@ -1711,6 +1846,7 @@ def main() -> None:
     OUT_COMMUNITY_DIR.mkdir(parents=True, exist_ok=True)
     OUT_SHORTS_DIR.mkdir(parents=True, exist_ok=True)
     OUT_BOOKS_DIR.mkdir(parents=True, exist_ok=True)
+    OUT_PARIS_GUIDES_DIR.mkdir(parents=True, exist_ok=True)
     OUT_GAMES_DIR.mkdir(parents=True, exist_ok=True)
     OUT_DISPATCHES_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -1721,6 +1857,7 @@ def main() -> None:
     forum_v = _asset_hash(ROOT / "js" / "community.js")
     shorts_v = _asset_hash(ROOT / "js" / "shorts.js")
     books_v = _asset_hash(ROOT / "js" / "books.js")
+    paris_guides_v = _asset_hash(ROOT / "js" / "paris-guides.js")
     games_v = _asset_hash(ROOT / "js" / "games.js")
     dispatches_v = _asset_hash(ROOT / "js" / "dispatches.js")
     webmcp_v = _asset_hash(ROOT / "js" / "webmcp.js")
@@ -1801,14 +1938,21 @@ def main() -> None:
         )
 
     books_payload = None
+    paris_guides_public = False
     if BOOKS_SRC.is_file():
         books_raw = BOOKS_SRC.read_text(encoding="utf-8")
         assert_no_mojibake(BOOKS_SRC, books_raw)
         books_payload = json.loads(books_raw)
+        paris_guides_public = bool((books_payload.get("parisWebGuides") or {}).get("public"))
         books_payload["updatedAt"] = now_utc
         (DATA_DIR / "books.json").write_text(
             json.dumps(books_payload, indent=2, ensure_ascii=False), encoding="utf-8"
         )
+
+    (OUT_PARIS_GUIDES_DIR / "index.html").write_text(
+        render_paris_guides_hub(css_v, paris_guides_v, webmcp_v, is_public=paris_guides_public),
+        encoding="utf-8",
+    )
 
     games_payload = None
     if GAMES_SRC.is_file():
@@ -1832,7 +1976,7 @@ def main() -> None:
     )
 
     write_llms_txt(posts, highlights, shorts_payload, books_payload, games_payload, repos, now_utc)
-    write_rss_and_sitemap(posts, highlights)
+    write_rss_and_sitemap(posts, highlights, include_paris_guides=paris_guides_public)
     print(
         f"[BUILD OK] {len(posts)} posts HTML + {len(highlights)} highlights HTML + "
         f"dispatches/index.html + llms.txt + data/news.json + data/highlights.json + "

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/styles.css?v=43707f27" />
+  <link rel="stylesheet" href="../css/styles.css?v=f07fb900" />
 </head>
 <body>
   <header class="site-header">
@@ -52,6 +52,8 @@
 
   <main class="page-main">
     <a class="back-link" href="../index.html" data-es="← Volver a La Central" data-en="← Back to Main Hub">← Volver a La Central</a>
+
+    <nav class="books-subnav" id="booksSubnav" aria-label="Books subsections" hidden></nav>
 
     <section class="cinema-hero" id="booksHero" aria-label="Paris Illustrated Books Series"></section>
 
@@ -103,7 +105,7 @@
       document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
     })();
   </script>
-  <script src="../js/books.js?v=e12fb46c"></script>
+  <script src="../js/books.js?v=551eecf7"></script>
   <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
 </body>
 </html>

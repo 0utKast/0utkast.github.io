@@ -1,6 +1,11 @@
 {
   "brand": "0utKast Books",
   "portalUrl": "https://videotutoriales.com/books/",
+  "parisWebGuides": {
+    "public": false,
+    "workerBaseUrl": "https://libros.videotutoriales.com",
+    "subpageUrl": "guias-paris/index.html"
+  },
   "author": "Jesús Conde",
   "authorFullName": "Jesús Eduardo Conde Núñez",
   "authorUrl": "https://www.amazon.es/stores/Jes%C3%BAs-Eduardo-Conde-N%C3%BA%C3%B1ez/author/B0H3LVLP55",

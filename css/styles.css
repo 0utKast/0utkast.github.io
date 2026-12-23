@@ -712,6 +712,109 @@ body.modal-open { overflow: hidden; }
   color: var(--text-dim); font-size: 0.88rem; font-weight: 600;
 }
 
+/* Books Subnavigation & Paris Web Guides (private/public reader hub) */
+.books-subnav {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  margin: 0 0 20px; padding: 8px; border-radius: 14px;
+  background: var(--surface); border: 1px solid var(--border);
+}
+.books-subnav[hidden] { display: none; }
+.books-subnav-link {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 40px; padding: 0 16px; border-radius: 10px;
+  color: var(--text-muted); text-decoration: none; font-size: 0.9rem; font-weight: 600;
+  border: 1px solid transparent; transition: all 0.18s ease;
+}
+.books-subnav-link:hover { color: var(--text); border-color: var(--border); background: var(--surface-2); }
+.books-subnav-link.is-active {
+  background: var(--surface-2); color: var(--text); border-color: var(--cat-libros);
+}
+.paris-subnav-badge {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700;
+  padding: 2px 7px; border-radius: 999px; letter-spacing: 0.05em;
+  background: rgba(212, 160, 57, 0.16); color: var(--cat-libros);
+  border: 1px solid rgba(212, 160, 57, 0.42);
+}
+
+.paris-gate-card {
+  max-width: 560px; margin: 28px auto 48px; padding: 34px 30px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.25);
+}
+.paris-gate-kicker { display: inline-flex; align-items: center; gap: 7px; color: var(--cat-libros); }
+.paris-gate-card h1 {
+  margin: 8px 0 10px; font-family: 'Newsreader', Georgia, serif; font-size: 1.9rem; line-height: 1.15;
+}
+.paris-gate-desc { margin: 0 0 20px; color: var(--text-muted); font-size: 0.96rem; line-height: 1.6; }
+.paris-gate-form { display: flex; flex-direction: column; gap: 8px; }
+.paris-gate-form label {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim);
+}
+.paris-gate-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.paris-gate-row input[type="password"] {
+  flex: 1 1 240px; min-height: 46px; padding: 0 14px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  font-family: 'JetBrains Mono', monospace; font-size: 0.96rem;
+}
+.paris-gate-row input[type="password"]:focus { outline: none; border-color: var(--cat-libros); }
+.paris-gate-foot { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+.paris-gate-foot a { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+.paris-gate-foot a:hover { color: var(--primary); }
+
+.paris-session-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  margin: 0 0 18px; padding: 10px 16px; border-radius: 12px;
+  background: var(--surface-2); border: 1px solid rgba(212, 160, 57, 0.42);
+}
+.paris-session-bar[hidden] { display: none; }
+.paris-session-text {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 0.88rem; font-weight: 600; color: var(--text-muted);
+}
+.paris-lock-btn { min-height: 36px; padding: 0 14px; font-size: 0.84rem; }
+.paris-hero-inner { max-width: 920px; }
+.paris-hero-stats { margin-top: 18px; }
+
+.paris-guides-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.paris-guide-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  overflow: hidden; display: grid; grid-template-columns: 200px minmax(0, 1fr);
+  transition: border-color 0.2s ease;
+}
+.paris-guide-card:hover { border-color: var(--cat-libros); }
+.paris-guide-cover { position: relative; aspect-ratio: 5 / 7; height: 100%; border-bottom: 0; border-right: 1px solid var(--border); }
+.paris-visibility-badge {
+  position: absolute; left: 10px; top: 10px;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700;
+  padding: 3px 8px; border-radius: 6px; letter-spacing: 0.04em;
+  background: rgba(10, 13, 20, 0.88);
+}
+.paris-visibility-badge.is-private { color: #FDE68A; border: 1px solid rgba(212, 160, 57, 0.65); }
+.paris-visibility-badge.is-public { color: #6EE7B7; border: 1px solid rgba(16, 185, 129, 0.55); }
+.paris-arr-label { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--text-dim); }
+.paris-guide-stats {
+  display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 12px 0 10px;
+  font-size: 0.82rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;
+}
+.paris-chapters-details {
+  margin: 8px 0 12px; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface-2); padding: 8px 12px;
+}
+.paris-chapters-details summary {
+  cursor: pointer; font-size: 0.84rem; font-weight: 600; color: var(--text);
+}
+.paris-chapters-list {
+  list-style: none; margin: 10px 0 2px; padding: 0; display: flex; flex-direction: column; gap: 6px;
+}
+.paris-chapters-list li {
+  display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 8px;
+  font-size: 0.8rem; color: var(--text-muted); border-top: 1px dashed var(--border); padding-top: 6px;
+}
+.paris-ch-id { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: var(--cat-libros); }
+.paris-ch-title { color: var(--text); }
+.paris-ch-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.73rem; color: var(--text-dim); white-space: nowrap; }
+
 /* Games Subportal */
 .games-note {
   margin: 0 0 14px; font-size: 0.9rem; color: var(--text-dim);
@@ -853,7 +956,9 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 1024px) {
   .front-grid, .cinema-hero-grid { grid-template-columns: 1fr; }
   .wire-list { max-height: 420px; }
-  .news-grid, .radar-grid, .books-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-grid, .radar-grid, .books-grid, .paris-guides-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .paris-guide-card { grid-template-columns: 1fr; }
+  .paris-guide-cover { border-right: 0; border-bottom: 1px solid var(--border); aspect-ratio: 5 / 7; height: auto; }
 }
 
 @media (max-width: 760px) {
@@ -865,7 +970,10 @@ body.modal-open { overflow: hidden; }
   .subportal-hero, .cinema-hero { padding: 20px; }
   .subportal-search { max-width: none; }
   .cinema-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .news-grid, .highlights-grid, .shorts-grid, .games-grid, .books-grid, .radar-grid, .post-nav { grid-template-columns: 1fr; }
+  .news-grid, .highlights-grid, .shorts-grid, .games-grid, .books-grid, .paris-guides-grid, .radar-grid, .post-nav { grid-template-columns: 1fr; }
+  .paris-chapters-list li { grid-template-columns: 32px minmax(0, 1fr); }
+  .paris-ch-meta { grid-column: 2; }
+  .paris-gate-card { padding: 24px 20px; }
   .game-specs div { grid-template-columns: 1fr; gap: 2px; }
   .dispatch-row { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
   .pagination-bar { gap: 6px; }
