@@ -85,6 +85,11 @@ export function renderReaderHtml({
       --shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
     }
 
+    :root {
+      --top-h: 118px;
+      --bottom-h: 112px;
+    }
+
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
@@ -101,10 +106,22 @@ export function renderReaderHtml({
       min-height: 100vh;
     }
 
-    header {
-      position: sticky;
+    .top-curtain {
+      position: fixed;
       top: 0;
+      left: 0;
+      right: 0;
       z-index: 25;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.18);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    body.top-collapsed .top-curtain {
+      transform: translateY(calc(-100% - 28px));
+      pointer-events: none;
+    }
+
+    header {
       background: var(--header-bg);
       color: var(--header-fg);
       border-bottom: 2px solid var(--accent);
@@ -287,8 +304,151 @@ export function renderReaderHtml({
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 16px 12px 168px;
+      padding: calc(var(--top-h) + 22px) 12px calc(var(--bottom-h) + 26px);
       overflow-x: hidden;
+      transition: padding 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    body.top-collapsed main {
+      padding-top: 44px;
+    }
+    body.bottom-collapsed main {
+      padding-bottom: 54px;
+    }
+
+    /* Collapsible curtain tabs & floating mini pills */
+    .curtain-tab {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 1px solid var(--accent);
+      background: var(--header-bg);
+      color: #fde68a;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 13px 3px;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.22);
+      transition: background 0.15s ease, color 0.15s ease;
+      z-index: 2;
+      pointer-events: auto;
+    }
+    .curtain-tab:hover {
+      background: var(--accent);
+      color: #0f172a;
+    }
+    .top-tab-close {
+      top: 100%;
+      border-top: none;
+      border-radius: 0 0 10px 10px;
+    }
+    .bottom-tab-close {
+      bottom: 100%;
+      border-bottom: none;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .mini-pill {
+      position: fixed;
+      left: 50%;
+      z-index: 35;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(30, 45, 59, 0.94);
+      color: #f8fafc;
+      border: 1.5px solid var(--accent);
+      border-radius: 999px;
+      padding: 3px 6px;
+      box-shadow: 0 6px 22px rgba(15, 23, 42, 0.34);
+      backdrop-filter: blur(8px);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+      max-width: calc(100vw - 20px);
+    }
+    html[data-theme="dark"] .mini-pill {
+      background: rgba(17, 24, 39, 0.95);
+    }
+    .mini-pill-top {
+      top: 8px;
+      transform: translate(-50%, -140%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    body.top-collapsed .mini-pill-top {
+      transform: translate(-50%, 0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .mini-pill-bottom {
+      bottom: 8px;
+      transform: translate(-50%, 140%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    body.bottom-collapsed .mini-pill-bottom {
+      transform: translate(-50%, 0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .mini-btn {
+      background: transparent;
+      color: #f8fafc;
+      border: none;
+      border-radius: 999px;
+      padding: 4px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .mini-btn:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fde68a;
+    }
+    .mini-btn:disabled { opacity: 0.4; cursor: default; }
+    .mini-btn[hidden], .mini-sep[hidden] { display: none !important; }
+    .mini-icon-btn {
+      padding: 4px 7px;
+      font-size: 14px;
+      line-height: 1;
+    }
+    .mini-play-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: none;
+      background: var(--accent);
+      color: #0f172a;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mini-play-btn:hover { background: var(--accent-hover); }
+    .mini-sep {
+      width: 1px;
+      height: 16px;
+      background: rgba(255, 255, 255, 0.2);
+      flex-shrink: 0;
+    }
+    .mini-audio-text {
+      max-width: 220px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .btn.is-active {
+      background: rgba(212, 160, 57, 0.28);
+      border-color: #fde68a;
+      color: #fde68a;
     }
 
     .resume-banner {
@@ -384,6 +544,12 @@ export function renderReaderHtml({
       border-top: 2px solid var(--accent);
       box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.22);
       padding: 9px 14px 12px;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    body.bottom-collapsed .audio-dock {
+      transform: translateY(calc(100% + 28px));
+      pointer-events: none;
     }
 
     .dock-inner {
@@ -535,11 +701,13 @@ export function renderReaderHtml({
       .dock-controls { flex-wrap: wrap; }
       .scrubber-wrap { order: -1; flex-basis: 100%; }
       .brand strong { max-width: 240px; font-size: 14px; }
-      main { padding-bottom: 196px; }
+      .mini-audio-text { max-width: 150px; }
+      .curtain-tab { font-size: 10.5px; padding: 2px 11px 3px; }
     }
   </style>
 </head>
 <body>
+  <div class="top-curtain" id="topCurtain">
   <header>
     <div class="brand-group">
       <a class="back-hub" href="https://videotutoriales.com/books/guias-paris/">← Guías de París</a>
@@ -561,9 +729,11 @@ export function renderReaderHtml({
       </span>
       <button type="button" class="btn" id="nextPage">Sig. →</button>
       <button type="button" class="btn" id="zoomOut" title="Reducir">−</button>
-      <button type="button" class="btn" id="zoomFit">Ajustar</button>
+      <button type="button" class="btn" id="zoomFit" title="Ajustar al ancho">Ajustar</button>
+      <button type="button" class="btn" id="zoomPage" title="Encajar la página entera en la pantalla">Pág. entera</button>
       <button type="button" class="btn" id="zoomIn" title="Ampliar">+</button>
       <button type="button" class="btn btn-accent" id="listenPageBtn" title="Salta el audio al inicio de la página visible">Escuchar esta página</button>
+      <button type="button" class="btn btn-ghost" id="toggleAllBtn" title="Plegar o desplegar ambas barras (tecla H)">Lectura</button>
       <button type="button" class="btn btn-ghost" id="themeBtn" title="Cambiar entre tema papel y oscuro">Tema</button>
       ${lockBtnHtml}
     </div>
@@ -574,6 +744,16 @@ export function renderReaderHtml({
     <button type="button" class="chip active" data-page="1">Portada</button>
     <button type="button" class="chip" data-page="2">Sumario</button>
   </nav>
+  <button type="button" class="curtain-tab top-tab-close" id="collapseTopBtn" aria-expanded="true" aria-controls="topCurtain" title="Plegar barra superior (tecla T)">▲ Ocultar menú</button>
+  </div>
+
+  <div class="mini-pill mini-pill-top" id="miniTopPill" aria-label="Controles compactos superiores">
+    <button type="button" class="mini-btn mini-icon-btn" id="miniPrevPage" title="Página anterior">‹</button>
+    <button type="button" class="mini-btn" id="expandTopBtn" aria-expanded="false" aria-controls="topCurtain" title="Desplegar barra superior (tecla T)">▼ Menú · <span id="miniPageLabel">1/${pdfPages}</span></button>
+    <button type="button" class="mini-btn mini-icon-btn" id="miniNextPage" title="Página siguiente">›</button>
+    <span class="mini-sep" id="miniExpandAllSep" hidden></span>
+    <button type="button" class="mini-btn mini-icon-btn" id="miniExpandAllBtn" title="Desplegar ambas barras (tecla H)" hidden>⤢</button>
+  </div>
 
   <main>
     <div class="resume-banner" id="resumeBanner" role="status">
@@ -589,7 +769,8 @@ export function renderReaderHtml({
     </div>
   </main>
 
-  <footer class="audio-dock" aria-label="Reproductor de narración">
+  <footer class="audio-dock" id="audioDock" aria-label="Reproductor de narración">
+    <button type="button" class="curtain-tab bottom-tab-close" id="collapseBottomBtn" aria-expanded="true" aria-controls="audioDock" title="Plegar reproductor de audio (tecla B)">▼ Ocultar audio</button>
     <div class="dock-inner">
       <div class="dock-top">
         <div class="chapter-select-wrap">
@@ -627,11 +808,34 @@ export function renderReaderHtml({
     <audio id="audioEl" preload="metadata"></audio>
   </footer>
 
+  <div class="mini-pill mini-pill-bottom" id="miniBottomPill" aria-label="Controles compactos de audio">
+    <button type="button" class="mini-play-btn" id="miniPlayBtn" title="Reproducir / Pausar (barra espaciadora)">▶</button>
+    <button type="button" class="mini-btn" id="expandBottomBtn" aria-expanded="false" aria-controls="audioDock" title="Desplegar reproductor de audio (tecla B)">▲ Audio · <span class="mini-audio-text" id="miniAudioLabel">H01 · 0:00</span></button>
+  </div>
+
   <script type="module">
     const BOOK_SLUG = ${JSON.stringify(book.slug)};
     const MANIFEST_URL = ${JSON.stringify(manifestFile)};
     const PROGRESS_KEY = "ok_paris_progress_" + BOOK_SLUG;
     const THEME_KEY = "ok_paris_reader_theme";
+    const TOP_COLLAPSED_KEY = "ok_paris_ui_top_collapsed";
+    const BOTTOM_COLLAPSED_KEY = "ok_paris_ui_bottom_collapsed";
+
+    const topCurtain = document.getElementById("topCurtain");
+    const audioDock = document.getElementById("audioDock");
+    const collapseTopBtn = document.getElementById("collapseTopBtn");
+    const expandTopBtn = document.getElementById("expandTopBtn");
+    const collapseBottomBtn = document.getElementById("collapseBottomBtn");
+    const expandBottomBtn = document.getElementById("expandBottomBtn");
+    const toggleAllBtn = document.getElementById("toggleAllBtn");
+    const miniExpandAllBtn = document.getElementById("miniExpandAllBtn");
+    const miniExpandAllSep = document.getElementById("miniExpandAllSep");
+    const miniPrevPage = document.getElementById("miniPrevPage");
+    const miniNextPage = document.getElementById("miniNextPage");
+    const miniPageLabel = document.getElementById("miniPageLabel");
+    const miniPlayBtn = document.getElementById("miniPlayBtn");
+    const miniAudioLabel = document.getElementById("miniAudioLabel");
+    const zoomPageBtn = document.getElementById("zoomPage");
 
     const statusBanner = document.getElementById("statusBanner");
     const resumeBanner = document.getElementById("resumeBanner");
@@ -711,14 +915,87 @@ export function renderReaderHtml({
     let pdfDoc = null;
     let currentPage = 1;
     let basePageWidth = 595.28;
+    let basePageHeight = 841.89;
     let zoomFactor = 1.0;
     let fitMode = true;
+    let fitPageMode = false;
     let rendering = false;
     let pendingPage = null;
     let manifest = null;
     let activeChapterIdx = 0;
     let scrubbing = false;
     let lastSaveMs = 0;
+    let topCollapsed = false;
+    let bottomCollapsed = false;
+
+    function measureCurtains() {
+      const th = topCurtain ? Math.ceil(topCurtain.getBoundingClientRect().height) : 118;
+      const bh = audioDock ? Math.ceil(audioDock.getBoundingClientRect().height) : 112;
+      document.documentElement.style.setProperty("--top-h", th + "px");
+      document.documentElement.style.setProperty("--bottom-h", bh + "px");
+    }
+
+    function syncCurtainUI() {
+      document.body.classList.toggle("top-collapsed", topCollapsed);
+      document.body.classList.toggle("bottom-collapsed", bottomCollapsed);
+      collapseTopBtn.setAttribute("aria-expanded", String(!topCollapsed));
+      expandTopBtn.setAttribute("aria-expanded", String(!topCollapsed));
+      collapseBottomBtn.setAttribute("aria-expanded", String(!bottomCollapsed));
+      expandBottomBtn.setAttribute("aria-expanded", String(!bottomCollapsed));
+      const bothCollapsed = topCollapsed && bottomCollapsed;
+      miniExpandAllBtn.hidden = !bothCollapsed;
+      miniExpandAllSep.hidden = !bothCollapsed;
+      toggleAllBtn.classList.toggle("is-active", bothCollapsed);
+      toggleAllBtn.textContent = bothCollapsed ? "Mostrar barras" : "Lectura";
+      try {
+        localStorage.setItem(TOP_COLLAPSED_KEY, topCollapsed ? "1" : "0");
+        localStorage.setItem(BOTTOM_COLLAPSED_KEY, bottomCollapsed ? "1" : "0");
+      } catch (_) {}
+      measureCurtains();
+      if (fitPageMode && pdfDoc) {
+        setTimeout(() => renderPage(currentPage), 60);
+      }
+    }
+
+    function setTopCollapsed(val) {
+      topCollapsed = Boolean(val);
+      syncCurtainUI();
+    }
+    function setBottomCollapsed(val) {
+      bottomCollapsed = Boolean(val);
+      syncCurtainUI();
+    }
+
+    try {
+      topCollapsed = localStorage.getItem(TOP_COLLAPSED_KEY) === "1";
+      bottomCollapsed = localStorage.getItem(BOTTOM_COLLAPSED_KEY) === "1";
+    } catch (_) {}
+    syncCurtainUI();
+
+    if (typeof ResizeObserver !== "undefined") {
+      const ro = new ResizeObserver(() => {
+        measureCurtains();
+        if (fitPageMode && pdfDoc) renderPage(currentPage);
+      });
+      if (topCurtain) ro.observe(topCurtain);
+      if (audioDock) ro.observe(audioDock);
+    }
+
+    collapseTopBtn.addEventListener("click", () => setTopCollapsed(true));
+    expandTopBtn.addEventListener("click", () => setTopCollapsed(false));
+    collapseBottomBtn.addEventListener("click", () => setBottomCollapsed(true));
+    expandBottomBtn.addEventListener("click", () => setBottomCollapsed(false));
+    toggleAllBtn.addEventListener("click", () => {
+      const next = !(topCollapsed && bottomCollapsed);
+      topCollapsed = next;
+      bottomCollapsed = next;
+      syncCurtainUI();
+    });
+    miniExpandAllBtn.addEventListener("click", () => {
+      topCollapsed = false;
+      bottomCollapsed = false;
+      syncCurtainUI();
+    });
 
     function fmtTime(sec) {
       if (!Number.isFinite(sec) || sec < 0) return "0:00";
@@ -786,15 +1063,31 @@ export function renderReaderHtml({
       rendering = true;
       currentPage = Math.max(1, Math.min(num, pdfDoc.numPages));
       pageInput.value = String(currentPage);
+      miniPageLabel.textContent = currentPage + "/" + pdfDoc.numPages;
       prevBtn.disabled = currentPage <= 1;
       nextBtn.disabled = currentPage >= pdfDoc.numPages;
+      miniPrevPage.disabled = currentPage <= 1;
+      miniNextPage.disabled = currentPage >= pdfDoc.numPages;
+      zoomFitBtn.classList.toggle("is-active", fitMode && !fitPageMode);
+      zoomPageBtn.classList.toggle("is-active", fitPageMode);
       updateChips();
 
       const page = await pdfDoc.getPage(currentPage);
       const baseVp = page.getViewport({ scale: 1 });
       basePageWidth = baseVp.width;
-      const maxWidth = Math.max(280, Math.min(window.innerWidth - 28, 900));
-      const scale = fitMode ? maxWidth / baseVp.width : zoomFactor;
+      basePageHeight = baseVp.height;
+      const maxWidth = Math.max(280, Math.min(window.innerWidth - 28, fitPageMode ? window.innerWidth - 32 : 900));
+      let scale;
+      if (fitPageMode) {
+        const topSpace = topCollapsed ? 48 : ((topCurtain ? topCurtain.getBoundingClientRect().height : 118) + 28);
+        const botSpace = bottomCollapsed ? 58 : ((audioDock ? audioDock.getBoundingClientRect().height : 112) + 32);
+        const availH = Math.max(220, window.innerHeight - topSpace - botSpace);
+        scale = Math.min(maxWidth / baseVp.width, availH / baseVp.height);
+      } else if (fitMode) {
+        scale = maxWidth / baseVp.width;
+      } else {
+        scale = zoomFactor;
+      }
       const vp = page.getViewport({ scale });
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
@@ -831,6 +1124,7 @@ export function renderReaderHtml({
       totTimeEl.textContent = fmtTime(ch.duration_s);
       const firstNarratedPage = ch.pages && ch.pages[0] ? ch.pages[0].page : ch.start_page;
       nowPlayingLabel.textContent = ch.id.toUpperCase() + " · Página " + firstNarratedPage;
+      miniAudioLabel.textContent = ch.id.toUpperCase() + " · " + fmtTime(seekSec);
 
       if (jumpPdf) {
         renderPage(autoPlay ? firstNarratedPage : ch.start_page);
@@ -867,13 +1161,22 @@ export function renderReaderHtml({
       if (audioEl.paused) audioEl.play().catch(() => {});
       else audioEl.pause();
     });
-    audioEl.addEventListener("play", () => { playBtn.textContent = "❚❚"; });
-    audioEl.addEventListener("pause", () => { playBtn.textContent = "▶"; saveProgress(true); });
+    miniPlayBtn.addEventListener("click", () => playBtn.click());
+    audioEl.addEventListener("play", () => {
+      playBtn.textContent = "❚❚";
+      miniPlayBtn.textContent = "❚❚";
+    });
+    audioEl.addEventListener("pause", () => {
+      playBtn.textContent = "▶";
+      miniPlayBtn.textContent = "▶";
+      saveProgress(true);
+    });
     audioEl.addEventListener("ended", () => {
       if (manifest && activeChapterIdx < manifest.chapters.length - 1) {
         loadChapter(activeChapterIdx + 1, 0, true, autoFollowEl.checked);
       } else {
         playBtn.textContent = "▶";
+        miniPlayBtn.textContent = "▶";
       }
     });
     prevChBtn.addEventListener("click", () => loadChapter(activeChapterIdx - 1, 0, !audioEl.paused, autoFollowEl.checked));
@@ -904,6 +1207,7 @@ export function renderReaderHtml({
       const ch = manifest && manifest.chapters && manifest.chapters[activeChapterIdx];
       if (pg !== null && ch) {
         nowPlayingLabel.textContent = ch.id.toUpperCase() + " · Leyendo página " + pg;
+        miniAudioLabel.textContent = ch.id.toUpperCase() + " · " + fmtTime(t) + " (p." + pg + ")";
         if (autoFollowEl.checked && pg !== currentPage) {
           renderPage(pg);
         }
@@ -912,19 +1216,24 @@ export function renderReaderHtml({
 
     prevBtn.addEventListener("click", () => renderPage(currentPage - 1));
     nextBtn.addEventListener("click", () => renderPage(currentPage + 1));
+    miniPrevPage.addEventListener("click", () => renderPage(currentPage - 1));
+    miniNextPage.addEventListener("click", () => renderPage(currentPage + 1));
     pageInput.addEventListener("change", () => renderPage(Number(pageInput.value)));
-    zoomFitBtn.addEventListener("click", () => { fitMode = true; renderPage(currentPage); });
+    zoomFitBtn.addEventListener("click", () => { fitMode = true; fitPageMode = false; renderPage(currentPage); });
+    zoomPageBtn.addEventListener("click", () => { fitPageMode = true; fitMode = false; renderPage(currentPage); });
     zoomInBtn.addEventListener("click", () => {
-      if (fitMode) {
+      if (fitMode || fitPageMode) {
         fitMode = false;
+        fitPageMode = false;
         zoomFactor = parseFloat(canvas.style.width || "700") / basePageWidth;
       }
       zoomFactor = Math.min(2.6, zoomFactor + 0.18);
       renderPage(currentPage);
     });
     zoomOutBtn.addEventListener("click", () => {
-      if (fitMode) {
+      if (fitMode || fitPageMode) {
         fitMode = false;
+        fitPageMode = false;
         zoomFactor = parseFloat(canvas.style.width || "700") / basePageWidth;
       }
       zoomFactor = Math.max(0.55, zoomFactor - 0.18);
@@ -962,7 +1271,10 @@ export function renderReaderHtml({
       }
     }, { passive: true });
 
-    window.addEventListener("resize", () => { if (fitMode) renderPage(currentPage); });
+    window.addEventListener("resize", () => {
+      measureCurtains();
+      if (fitMode || fitPageMode) renderPage(currentPage);
+    });
     window.addEventListener("keydown", (e) => {
       if (document.activeElement && (document.activeElement.tagName === "INPUT" || document.activeElement.tagName === "SELECT")) return;
       if (e.key === "ArrowLeft") renderPage(currentPage - 1);
@@ -970,6 +1282,15 @@ export function renderReaderHtml({
       else if (e.key === " ") {
         e.preventDefault();
         playBtn.click();
+      } else if (e.key === "t" || e.key === "T") {
+        setTopCollapsed(!topCollapsed);
+      } else if (e.key === "b" || e.key === "B") {
+        setBottomCollapsed(!bottomCollapsed);
+      } else if (e.key === "h" || e.key === "H") {
+        const next = !(topCollapsed && bottomCollapsed);
+        topCollapsed = next;
+        bottomCollapsed = next;
+        syncCurtainUI();
       }
     });
 
