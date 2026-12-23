@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Curso de Rust (Ep. 52): Proyecto CLI rustgrep (Parte 2) — TDD, Variables de Entorno y stderr frente a C++</title>
+      <link>https://videotutoriales.com/posts/curso-rust-ep052-rustgrep-tdd-entorno.html</link>
+      <guid>https://videotutoriales.com/posts/curso-rust-ep052-rustgrep-tdd-entorno.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
+      <description>Ya publicado en YouTube en 4K a 60 fps (31:50, narración en español) el Episodio 52 del Curso de Rust: llevamos nuestra CLI real rustgrep a estándares de producción aplicando TDD (Rojo → Verde → Refactor), variables de entorno seguras en Rust 2024 (error E0133 con env::set_var unsafe), validación booleana sin la trampa de .is_ok(), precedencia CLI sobre entorno, separación estricta entre stdout y stderr (-m/--summary) e inyección con std::io::Write (run_with_writers) para probar ambos flujos en memoria con Vec de u8 (10/10 tests en verde, 0 avisos en cargo clippy y 0 bloques unsafe).</description>
+    </item>
+    <item>
       <title>Más allá de ARTEX y CyberStrikeAI: Por Qué Llamar «Basura» a la IA Desarma a la Ciberdefensa</title>
       <link>https://videotutoriales.com/posts/beyond-artex-cyberstrikeai-ciberdefensa-ia.html</link>
       <guid>https://videotutoriales.com/posts/beyond-artex-cyberstrikeai-ciberdefensa-ia.html</guid>

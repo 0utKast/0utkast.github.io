@@ -1,7 +1,90 @@
 {
-  "updatedAt": "2026-12-22T14:45:35Z",
-  "count": 30,
+  "updatedAt": "2026-12-23T08:03:28Z",
+  "count": 31,
   "posts": [
+    {
+      "slug": "curso-rust-ep052-rustgrep-tdd-entorno",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T08:01:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/curso-rust-ep052-rustgrep-tdd-entorno.webp",
+      "youtube_es": "MpfRY1cSOew",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Curso de Rust (Ep. 52): Proyecto CLI rustgrep (Parte 2) — TDD, Variables de Entorno y stderr frente a C++",
+        "summary": "Ya publicado en YouTube en 4K a 60 fps (31:50, narración en español) el Episodio 52 del Curso de Rust: llevamos nuestra CLI real rustgrep a estándares de producción aplicando TDD (Rojo → Verde → Refactor), variables de entorno seguras en Rust 2024 (error E0133 con env::set_var unsafe), validación booleana sin la trampa de .is_ok(), precedencia CLI sobre entorno, separación estricta entre stdout y stderr (-m/--summary) e inyección con std::io::Write (run_with_writers) para probar ambos flujos en memoria con Vec de u8 (10/10 tests en verde, 0 avisos en cargo clippy y 0 bloques unsafe).",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Curso de Rust",
+          "TDD",
+          "CLI",
+          "rustgrep",
+          "C++",
+          "stdout",
+          "stderr",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Rust Course (Ep. 52): CLI Tool rustgrep (Part 2) — TDD, Environment Variables & stderr vs. C++",
+        "summary": "Now live on YouTube in 4K at 60 fps (31:50, Spanish narration with verified Rust 2024 source code on GitHub): Episode 52 upgrades our real CLI tool rustgrep to production engineering practices with native TDD (Red → Green → Refactor), thread-safe environment variables in Rust 2024 (error E0133 on unsafe env::set_var), strict boolean parsing avoiding the .is_ok() trap, CLI over env precedence, clean stdout vs. stderr separation (-m/--summary), and std::io::Write dependency injection (run_with_writers) to test both streams in memory with Vec<u8> (10/10 passing tests, 0 clippy warnings, 0 unsafe blocks).",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Rust Course",
+          "TDD",
+          "CLI",
+          "rustgrep",
+          "C++",
+          "stdout",
+          "stderr",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Episodio 52 en YouTube (4K60 ES)",
+          "label_en": "Watch Episode 52 on YouTube (4K60 ES)",
+          "url": "https://youtu.be/MpfRY1cSOew",
+          "primary": true
+        },
+        {
+          "label_es": "Lista completa del Curso de Rust (Ep. 001–052)",
+          "label_en": "Full Rust Course Playlist (Ep. 001–052)",
+          "url": "https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do"
+        },
+        {
+          "label_es": "Código fuente y Desafío 052 en GitHub",
+          "label_en": "Episode 52 Source & Challenge on GitHub",
+          "url": "https://github.com/0utKast/curso-rust/tree/main/proyectos/ep052_rustgrep_tdd_y_entorno"
+        },
+        {
+          "label_es": "Repositorio Oficial en GitHub (0utKast/curso-rust)",
+          "label_en": "Official GitHub Repository (0utKast/curso-rust)",
+          "url": "https://github.com/0utKast/curso-rust"
+        },
+        {
+          "label_es": "NotebookLM del Curso de Rust",
+          "label_en": "Rust Course NotebookLM Companion",
+          "url": "https://tinyurl.com/enlacerust"
+        },
+        {
+          "label_es": "Documentación oficial std::env::var (Rust)",
+          "label_en": "Official std::env::var Documentation (Rust)",
+          "url": "https://doc.rust-lang.org/std/env/fn.var.html"
+        }
+      ],
+      "url": "posts/curso-rust-ep052-rustgrep-tdd-entorno.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/MpfRY1cSOew\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>31:50</code>)</a></strong> el <strong>Episodio 52</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, dando un salto decisivo de calidad en nuestra herramienta CLI real <strong><code>rustgrep</code></strong> bajo <strong>Rust 2024 Edition</strong>, con el proyecto completo verificado en GitHub y un formato visual renovado de 40 golpes visuales (escenas 3D estilo Pixar, viñetas de cómic, diagramas y código determinista).</p>\n<h3>TDD, entorno seguro en Rust 2024, <code>stderr</code> y Desafío Práctico 052</h3>\n<ul>\n<li><strong>Ciclo TDD nativo en Cargo (Rojo → Verde → Refactor) frente a C++:</strong> por qué <code>cargo test</code> elimina la fricción inicial de configurar CMake, GoogleTest/Catch2 y binarios de prueba separados. Demostración real en compilación de la fase roja (<code>rustc --edition 2024 --test</code>, <code>exit code: 101</code>), fase verde con <code>buscar&lt;&#x27;a&gt;</code> <em>zero-copy</em> y refactorización con pruebas de integración.</li>\n<li><strong>Variables de entorno y seguridad multihilo en Rust 2024 (<code>error[E0133]</code>):</strong> contraste entre <code>std::getenv</code>/<code>setenv</code> (punteros nulos y carreras de datos POSIX) frente a <code>std::env::var</code> (<code>Result&lt;String, VarError&gt;</code>). Diagnóstico real del compilador mostrando por qué <code>env::set_var</code> exige un bloque <code>unsafe</code> en Rust 2024 y cómo evitar todo bloque <code>unsafe</code> inyectando el entorno en <code>Config::build_with_env(args, Option&lt;&amp;str&gt;)</code>.</li>\n<li><strong>Validación booleana estricta y fin de la trampa <code>.is_ok()</code>:</strong> <code>interpretar_booleano_entorno</code> evita que <code>RUSTGREP_IGNORE_CASE=0</code> o <code>false</code> se evalúen como <code>true</code>, normalizando espacios/mayúsculas y devolviendo <code>ErrorCli::VariableEntornoInvalida</code> ante valores no válidos.</li>\n<li><strong>Precedencia profesional <code>CLI &gt; entorno &gt; false</code>:</strong> soporte del flag <code>-s</code>/<code>--case-sensitive</code> junto a <code>-i</code>/<code>--ignore-case</code> usando <code>Option&lt;bool&gt;</code> interno para que la línea de comandos mande siempre sobre la variable de entorno.</li>\n<li><strong>Separación estricta <code>stdout</code> vs. <code>stderr</code> y flag <code>-m</code>/<code>--summary</code>:</strong> las coincidencias salen limpias por <code>stdout</code> para no romper tuberías ni redirecciones, mientras que el resumen estructurado <code>[rustgrep] archivo=... patron=&#x27;...&#x27; modo=... lineas=... coincidencias=...</code> viaja exclusivamente por <code>stderr</code>.</li>\n<li><strong>Inyección de dependencias con <code>std::io::Write</code> (<code>run_with_writers</code>):</strong> polimorfismo estático de coste cero que permite delegar en <code>io::stdout().lock()</code>/<code>io::stderr().lock()</code> en producción y pasar dos <code>Vec&lt;u8&gt;</code> en los tests para comprobar ambos canales en memoria sin lanzar subprocesos.</li>\n<li><strong>Batería verificada y Desafío 052:</strong> <strong>10/10 pruebas de integración en verde</strong>, <strong>0 avisos</strong> en <code>cargo clippy --all-targets -- -D warnings</code> y <strong>0 bloques <code>unsafe</code></strong>, disponible en <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep052_rustgrep_tdd_y_entorno\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep052_rustgrep_tdd_y_entorno/</code></a>.</li>\n</ul>",
+      "body_en_html": "<p>Now live in open access on <strong><a href=\"https://youtu.be/MpfRY1cSOew\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>31:50</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and docs on GitHub)</em> is <strong>Episode 52</strong> of the <strong>Rust Course for C and C++ developers</strong>, upgrading our real CLI tool <strong><code>rustgrep</code></strong> to production-grade engineering under <strong>Rust 2024 Edition</strong>, featuring a refreshed 40-beat visual presentation combining Pixar-style 3D scenes, comic strips, clean diagrams, and deterministic code slides.</p>\n<h3>Native TDD, Rust 2024 Env Safety, <code>stderr</code> &amp; Challenge 052</h3>\n<ul>\n<li><strong>Native TDD Cycle (Red → Green → Refactor) vs. C++:</strong> how Cargo&#x27;s built-in test runner removes the setup friction of CMake, GoogleTest/Catch2, and separate test binaries. Real compiler captures walk through the red step (<code>rustc --edition 2024 --test</code>, <code>exit code: 101</code>), green zero-copy <code>buscar&lt;&#x27;a&gt;</code>, and integration-test refactoring.</li>\n<li><strong>Thread-Safe Environment Variables in Rust 2024 (<code>error[E0133]</code>):</strong> contrasting C/C++ <code>std::getenv</code>/<code>setenv</code> (nullable pointers and POSIX data races) against <code>std::env::var</code> (<code>Result&lt;String, VarError&gt;</code>), showing real <code>rustc</code> output for why <code>env::set_var</code> is now <code>unsafe</code> in Rust 2024, and avoiding <code>unsafe</code> entirely via <code>Config::build_with_env(args, Option&lt;&amp;str&gt;)</code>.</li>\n<li><strong>Strict Boolean Parsing Without the <code>.is_ok()</code> Trap:</strong> <code>interpretar_booleano_entorno</code> prevents <code>RUSTGREP_IGNORE_CASE=0</code> or <code>false</code> from silently evaluating as <code>true</code>, trimming/lowercasing input and returning <code>ErrorCli::VariableEntornoInvalida</code> on invalid values.</li>\n<li><strong>Explicit <code>CLI &gt; env &gt; false</code> Precedence:</strong> adding <code>-s</code>/<code>--case-sensitive</code> alongside <code>-i</code>/<code>--ignore-case</code> backed by an internal <code>Option&lt;bool&gt;</code> so explicit CLI flags always override the environment variable.</li>\n<li><strong>Strict <code>stdout</code> vs. <code>stderr</code> Separation (<code>-m</code>/<code>--summary</code>):</strong> keeping <code>stdout</code> strictly pure for pipes and redirections while routing the structured summary <code>[rustgrep] archivo=... patron=&#x27;...&#x27; modo=... lineas=... coincidencias=...</code> exclusively to <code>stderr</code>.</li>\n<li><strong>Zero-Cost Dependency Injection with <code>std::io::Write</code> (<code>run_with_writers</code>):</strong> delegating to <code>io::stdout().lock()</code>/<code>io::stderr().lock()</code> in production and injecting two <code>Vec&lt;u8&gt;</code> buffers in tests to verify both streams deterministically in memory with no subprocesses.</li>\n<li><strong>Verified Suite &amp; Challenge 052:</strong> <strong>10/10 passing integration tests</strong>, <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code>, and <strong>0 <code>unsafe</code> blocks</strong>, available in <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep052_rustgrep_tdd_y_entorno\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep052_rustgrep_tdd_y_entorno/</code></a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "beyond-artex-cyberstrikeai-ciberdefensa-ia",
       "date": "2026-12-22",
