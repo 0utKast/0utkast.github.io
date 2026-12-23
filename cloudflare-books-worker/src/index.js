@@ -457,9 +457,12 @@ export default {
       "Cross-Origin-Resource-Policy",
       bookPublic ? "cross-origin" : "same-site"
     );
+    const isJson = assetPath.toLowerCase().endsWith(".json");
     headers.set(
       "Cache-Control",
-      bookPublic ? "public, max-age=604800, no-transform" : "private, max-age=3600, no-transform"
+      isJson
+        ? (bookPublic ? "public, max-age=60, must-revalidate" : "private, no-cache")
+        : (bookPublic ? "public, max-age=604800, no-transform" : "private, max-age=3600, no-transform")
     );
     if (!bookPublic) {
       headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");

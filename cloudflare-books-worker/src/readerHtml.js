@@ -829,10 +829,11 @@ export function renderReaderHtml({
         downloadLink.download = ch.src.split("/").pop();
       }
       totTimeEl.textContent = fmtTime(ch.duration_s);
-      nowPlayingLabel.textContent = ch.id.toUpperCase() + " · Página " + ch.start_page;
+      const firstNarratedPage = ch.pages && ch.pages[0] ? ch.pages[0].page : ch.start_page;
+      nowPlayingLabel.textContent = ch.id.toUpperCase() + " · Página " + firstNarratedPage;
 
       if (jumpPdf) {
-        renderPage(ch.start_page);
+        renderPage(autoPlay ? firstNarratedPage : ch.start_page);
       }
 
       if (sameSrc && audioEl.readyState >= 1) {
@@ -974,7 +975,7 @@ export function renderReaderHtml({
 
     async function init() {
       try {
-        const res = await fetch(MANIFEST_URL, { credentials: "same-origin" });
+        const res = await fetch(MANIFEST_URL, { credentials: "same-origin", cache: "no-cache" });
         if (res.status === 401) {
           location.reload();
           return;
