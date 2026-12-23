@@ -814,6 +814,19 @@ body.modal-open { overflow: hidden; }
 .paris-ch-id { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: var(--cat-libros); }
 .paris-ch-title { color: var(--text); }
 .paris-ch-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.73rem; color: var(--text-dim); white-space: nowrap; }
+.paris-full-audio-box {
+  margin: 10px 0 4px; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid rgba(212, 160, 57, 0.35); background: var(--surface-2);
+}
+.paris-full-audio-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-bottom: 6px; font-size: 0.76rem; font-weight: 600; color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+}
+.paris-full-audio-head span:first-child { color: var(--cat-libros); }
+.paris-full-audio-player { width: 100%; height: 38px; display: block; border-radius: 8px; }
+.paris-dl-full-btn { border-color: rgba(212, 160, 57, 0.55); }
+.paris-dl-full-btn:hover { border-color: var(--cat-libros); }
 
 /* Games Subportal */
 .games-note {

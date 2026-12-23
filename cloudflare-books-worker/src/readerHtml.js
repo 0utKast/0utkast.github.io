@@ -40,8 +40,12 @@ export function renderReaderHtml({
     ? `<button type="button" class="btn btn-ghost" id="lockBtn" title="Cerrar sesión privada en este navegador">Salir</button>`
     : "";
 
+  const fullAudioLinkHtml = showDownload && book?.fullAudioPath
+    ? `<a class="dl-link dl-link-full" id="downloadFullLink" href="/${esc(book.slug)}/${esc(book.fullAudioPath)}?download=1" download>⬇ Libro completo (MP3)</a>`
+    : "";
+
   const dlLinkHtml = showDownload
-    ? `<a class="dl-link" id="downloadLink" href="#" download>Descargar MP3</a>`
+    ? `<a class="dl-link" id="downloadLink" href="#" download>⬇ Cap. MP3</a>${fullAudioLinkHtml}`
     : "";
 
   return `<!DOCTYPE html>
@@ -649,6 +653,10 @@ export function renderReaderHtml({
       border-radius: 6px;
     }
     .dock-opts a.dl-link:hover { border-color: var(--accent); }
+    .dock-opts a.dl-link-full {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
 
     .dock-controls {
       display: flex;

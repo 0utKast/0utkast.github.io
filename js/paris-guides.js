@@ -22,6 +22,8 @@
       filter1: "1er Arr.",
       filter2: "2e Arr.",
       readListen: "Leer y Escuchar en el Navegador →",
+      fullAudioTitle: "Audiolibro completo sin cortes",
+      downloadFullMp3: "⬇ Descargar MP3 completo",
       viewAmazon: "Ver en Amazon ↗",
       badgePrivate: "PRIVADO · KDP",
       badgePublic: "PÚBLICO",
@@ -56,6 +58,8 @@
       filter1: "1st Arr.",
       filter2: "2nd Arr.",
       readListen: "Read & Listen in Browser →",
+      fullAudioTitle: "Full Uncut Audiobook",
+      downloadFullMp3: "⬇ Download Full MP3",
       viewAmazon: "View on Amazon ↗",
       badgePrivate: "PRIVATE · KDP",
       badgePublic: "PUBLIC",
@@ -284,6 +288,25 @@
         const visCls = isPub ? "paris-visibility-badge is-public" : "paris-visibility-badge is-private";
         const visLbl = isPub ? t("badgePublic") : t("badgePrivate");
         const amazonUrl = meta.amazonUrl || (b.es && b.es.amazonUrl) || null;
+        const safeSlug = String(meta.shortTitle || b.slug || "")
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replace(/[^A-Za-z0-9]+/g, "_")
+          .replace(/^_+|_+$/g, "");
+        const dlName = `Barrio_${b.volumeNumber}_${safeSlug || b.slug}_Completo.mp3`;
+        const fullAudioBoxHtml = b.fullAudioUrl
+          ? `
+                <div class="paris-full-audio-box">
+                  <div class="paris-full-audio-head">
+                    <span>${esc(t("fullAudioTitle"))}</span>
+                    <span>${esc(b.totalDurationLabel)}${b.fullAudioSizeMb ? ` · ${esc(b.fullAudioSizeMb)} MB` : ""}</span>
+                  </div>
+                  <audio class="paris-full-audio-player" controls preload="none" src="${esc(b.fullAudioUrl)}"></audio>
+                </div>`
+          : "";
+        const fullAudioDlBtnHtml = b.fullAudioUrl && b.allowAudioDownload !== false
+          ? `<a class="btn btn-secondary book-buy-btn paris-dl-full-btn" href="${esc(b.fullAudioUrl)}?download=1&name=${encodeURIComponent(dlName)}">${esc(t("downloadFullMp3"))}${b.fullAudioSizeMb ? ` (${esc(b.fullAudioSizeMb)} MB)` : ""}</a>`
+          : "";
         const chItems = (b.chapters || [])
           .map(
             (ch) => `
@@ -321,10 +344,11 @@
                 <details class="paris-chapters-details">
                   <summary>${esc(t("chaptersSummary"))}</summary>
                   <ul class="paris-chapters-list">${chItems}</ul>
-                </details>
+                </details>${fullAudioBoxHtml}
               </div>
               <div class="book-actions">
                 <a class="btn btn-primary book-buy-btn" href="${esc(b.readerUrl)}" target="_blank" rel="noopener noreferrer">${esc(t("readListen"))}</a>
+                ${fullAudioDlBtnHtml}
                 ${amazonUrl ? `<div class="card-links"><a href="${esc(amazonUrl)}" target="_blank" rel="noopener noreferrer">${esc(t("viewAmazon"))}</a></div>` : ""}
               </div>
             </div>

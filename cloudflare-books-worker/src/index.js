@@ -326,6 +326,8 @@ export default {
           visibility: isBookPublic(b.slug, env) ? "public" : "private",
           readerUrl: `${url.origin}/${b.slug}/`,
           coverUrl: `${url.origin}/${b.slug}/cover.webp`,
+          fullAudioUrl: b.fullAudioPath ? `${url.origin}/${b.slug}/${b.fullAudioPath}` : null,
+          allowAudioDownload: Boolean(authenticated || allowMp3Download),
         }));
 
       return jsonResponse(
@@ -470,6 +472,27 @@ export default {
     }
     const ch = corsHeaders(request, env);
     for (const [k, v] of Object.entries(ch)) headers.set(k, v);
+
+    const wantsDownload = url.searchParams.get("download") === "1";
+    const isMp3 = assetPath.toLowerCase().endsWith(".mp3");
+    if (wantsDownload) {
+      if (isMp3 && !authenticated && !allowMp3Download) {
+        return new Response("Forbidden", {
+          status: 403,
+          headers: {
+            "Cache-Control": "no-store",
+            ...noIndexHeaders(bookPublic),
+            ...ch,
+          },
+        });
+      }
+      const rawName = (url.searchParams.get("name") || "").trim();
+      const baseName = assetPath.split("/").pop() || "archivo";
+      let dlName = rawName.replace(/[^A-Za-z0-9._-]+/g, "_").replace(/^_+|_+$/g, "");
+      if (!dlName) dlName = baseName;
+      if (isMp3 && !dlName.toLowerCase().endsWith(".mp3")) dlName += ".mp3";
+      headers.set("Content-Disposition", `attachment; filename="${dlName}"`);
+    }
 
     const range = request.headers.get("Range");
     const object = request.method === "HEAD"

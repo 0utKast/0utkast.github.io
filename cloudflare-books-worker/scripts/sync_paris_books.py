@@ -377,6 +377,12 @@ def build_plan(only_slug: str | None = None):
         pages_count = max((c["end_page"] for c in chapters_summary), default=1)
         pdf_bytes = pdf_path.stat().st_size
 
+        full_mp3_rel = f"audio/barrio{int(spec['volumeNumber'])}_completo.mp3"
+        full_mp3_path = lector_dir / full_mp3_rel
+        if not full_mp3_path.is_file():
+            raise FileNotFoundError(f"Full uncut MP3 missing for {slug}: {full_mp3_path}")
+        full_audio_bytes = full_mp3_path.stat().st_size
+
         base = by_slug.get(spec["catalogSlug"]) if spec["catalogSlug"] else None
         if base:
             es_meta = {
@@ -412,6 +418,8 @@ def build_plan(only_slug: str | None = None):
             "totalDurationLabel": fmt_duration(total_dur),
             "pdfSizeMb": round(pdf_bytes / (1024 * 1024), 1),
             "audioSizeMb": round(audio_bytes / (1024 * 1024), 1),
+            "fullAudioPath": full_mp3_rel,
+            "fullAudioSizeMb": round(full_audio_bytes / (1024 * 1024), 1),
             "manifestPath": spec["manifestFile"].replace("\\", "/"),
             "es": es_meta,
             "en": en_meta,
@@ -425,6 +433,7 @@ def build_plan(only_slug: str | None = None):
         uploads.append((f"{slug}/cover.webp", cover_path, "image/webp"))
         uploads.append((f"{slug}/{pdf_rel}", pdf_path, "application/pdf"))
         uploads.append((f"{slug}/{spec['manifestFile'].replace(chr(92), '/')}", manifest_path, "application/json; charset=utf-8"))
+        uploads.append((f"{slug}/{full_mp3_rel}", full_mp3_path, "audio/mpeg"))
         uploads.extend(book_mp3_uploads)
 
     STAGING_DIR.mkdir(parents=True, exist_ok=True)
