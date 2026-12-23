@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:33:10Z",
+  "updatedAt": "2026-12-23T14:37:09Z",
   "count": 29,
   "repos": [
     {
@@ -13,13 +13,33 @@
       "topics": []
     },
     {
+      "name": "fallout4-vault13-chronicles",
+      "url": "https://github.com/0utKast/fallout4-vault13-chronicles",
+      "homepage": "",
+      "description": "Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)",
+      "language": "Papyrus",
+      "stars": 1,
+      "pushedAt": "2026-12-23",
+      "topics": [
+        "creation-engine",
+        "fallout-1",
+        "fallout-4",
+        "fallout-mods",
+        "open-source-modding",
+        "papyrus",
+        "python",
+        "rpg",
+        "worldspace"
+      ]
+    },
+    {
       "name": "curso-rust",
       "url": "https://github.com/0utKast/curso-rust",
       "homepage": "",
       "description": "Curso completo de Rust (para programadores C/C++ y desde cero): codigo ejecutable, desafios con soluciones y proyectos reales",
       "language": "Rust",
       "stars": 0,
-      "pushedAt": "2026-12-22",
+      "pushedAt": "2026-12-23",
       "topics": []
     },
     {
@@ -162,26 +182,6 @@
         "github-pages",
         "graphic-novel",
         "open-permissions"
-      ]
-    },
-    {
-      "name": "fallout4-vault13-chronicles",
-      "url": "https://github.com/0utKast/fallout4-vault13-chronicles",
-      "homepage": "",
-      "description": "Vault 13 Chronicles / Crónicas del Refugio 13 (2161) — Standalone Recreation of Fallout 1 (1997) Inside Fallout 4: Custom Southern California Worldspace & 1:1 Pip-Boy Map, The Hub Radio 84.5, Classic Companions, Multi-Path Quests & All 6 Special Encounters (EN & ES Editions)",
-      "language": "Papyrus",
-      "stars": 1,
-      "pushedAt": "2026-12-19",
-      "topics": [
-        "creation-engine",
-        "fallout-1",
-        "fallout-4",
-        "fallout-mods",
-        "open-source-modding",
-        "papyrus",
-        "python",
-        "rpg",
-        "worldspace"
       ]
     },
     {
