@@ -438,6 +438,7 @@ export default {
         isAuthenticated: authenticated,
         isPublic: bookPublic,
         allowMp3Download,
+        catalogUpdatedAt: catalog.updatedAt || "",
       });
       return new Response(request.method === "HEAD" ? null : html, {
         status: 200,
@@ -465,7 +466,7 @@ export default {
       "Cache-Control",
       isJson
         ? (bookPublic ? "public, max-age=60, must-revalidate" : "private, no-cache")
-        : (bookPublic ? "public, max-age=604800, no-transform" : "private, max-age=3600, no-transform")
+        : (bookPublic ? "public, max-age=604800, no-transform" : "private, max-age=0, must-revalidate, no-transform")
     );
     if (!bookPublic) {
       headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");

@@ -13,6 +13,7 @@ export function renderReaderHtml({
   isAuthenticated = false,
   isPublic = false,
   allowMp3Download = false,
+  catalogUpdatedAt = "",
 }) {
   const title = book?.es?.title || book?.slug || "Guía de París";
   const volNum = book?.volumeNumber || "";
@@ -854,6 +855,7 @@ export function renderReaderHtml({
   <script type="module">
     const BOOK_SLUG = ${JSON.stringify(book.slug)};
     const MANIFEST_URL = ${JSON.stringify(manifestFile)};
+    const PDF_VERSION = ${JSON.stringify(String(catalogUpdatedAt || ""))};
     const PROGRESS_KEY = "ok_paris_progress_" + BOOK_SLUG;
     const THEME_KEY = "ok_paris_reader_theme";
     const TOP_COLLAPSED_KEY = "ok_paris_ui_top_collapsed";
@@ -1373,8 +1375,11 @@ export function renderReaderHtml({
         pdfjsLib.GlobalWorkerOptions.workerSrc =
           "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs";
 
+        const pdfUrl = PDF_VERSION
+          ? manifest.pdf_url + (manifest.pdf_url.includes("?") ? "&" : "?") + "v=" + encodeURIComponent(PDF_VERSION)
+          : manifest.pdf_url;
         const loadingTask = pdfjsLib.getDocument({
-          url: manifest.pdf_url,
+          url: pdfUrl,
           withCredentials: true,
         });
         pdfDoc = await loadingTask.promise;
