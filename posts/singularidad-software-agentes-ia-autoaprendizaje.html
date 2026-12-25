@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein — 0utKast Dispatch</title>
+  <meta name="description" content="Ya público en YouTube en 4K a 60 fps (26:25, en español): analizamos los 12 flujos de trabajo de Claude Code (Boris Cherny y 36Kr), la tesis de Charles Lamanna (Microsoft) sobre Python, Rust y C++ como el «nuevo ensamblador» matizada frente al colapso por datos sintéticos y la necesidad de expertos humanos, el «autoaprendizaje» o RSI de Anthropic frente a pesos congelados y bucles externos, el encogimiento semántico de la «singularidad» ante el techo de los Transformers y la gran paradoja de 2026: sobra potencia, faltan humanos capaces de dirigirla y auditarla." />
+  <meta property="og:title" content="La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein" />
+  <meta property="og:description" content="Ya público en YouTube en 4K a 60 fps (26:25, en español): analizamos los 12 flujos de trabajo de Claude Code (Boris Cherny y 36Kr), la tesis de Charles Lamanna (Microsoft) sobre Python, Rust y C++ como el «nuevo ensamblador» matizada frente al colapso por datos sintéticos y la necesidad de expertos humanos, el «autoaprendizaje» o RSI de Anthropic frente a pesos congelados y bucles externos, el encogimiento semántico de la «singularidad» ante el techo de los Transformers y la gran paradoja de 2026: sobra potencia, faltan humanos capaces de dirigirla y auditarla." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/singularidad-software-agentes-ia-autoaprendizaje.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=9e88c80d" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-25" data-es="25/12/2026" data-en="Dec 25, 2026">25/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein</h1>
+      <h1 class="article-headline lang-en" hidden>The &#x27;Software Singularity&#x27;: AI Agents, Self-Learning, and Why It Is Not Einstein</h1>
+
+      <p class="article-deck lang-es">Ya público en YouTube en 4K a 60 fps (26:25, en español): analizamos los 12 flujos de trabajo de Claude Code (Boris Cherny y 36Kr), la tesis de Charles Lamanna (Microsoft) sobre Python, Rust y C++ como el «nuevo ensamblador» matizada frente al colapso por datos sintéticos y la necesidad de expertos humanos, el «autoaprendizaje» o RSI de Anthropic frente a pesos congelados y bucles externos, el encogimiento semántico de la «singularidad» ante el techo de los Transformers y la gran paradoja de 2026: sobra potencia, faltan humanos capaces de dirigirla y auditarla.</p>
+      <p class="article-deck lang-en" hidden>Now public on YouTube in 4K at 60 fps (26:25, Spanish narration): a thorough analysis of Boris Cherny&#x27;s 12 Claude Code workflows (36Kr &amp; his software singularity essay), Microsoft EVP Charles Lamanna&#x27;s &#x27;new assembly&#x27; thesis for Python, Rust, and C++ nuanced against synthetic-data model collapse and ongoing human mastery, Anthropic&#x27;s &#x27;self-learning&#x27; (RSI) versus frozen weights and external agentic loops, the semantic downsizing of &#x27;singularity&#x27; amid Transformer scaling limits, and 2026&#x27;s central paradox: abundant capability, scarce humans able to direct and audit it.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/singularidad-software-agentes-ia-autoaprendizaje.webp" alt="La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/vAGaa9QKlxM" target="_blank" rel="noopener noreferrer">Ver Análisis Completo 4K60 (YouTube ES) ↗</a><a class="btn btn-secondary" href="https://eu.36kr.com/en/p/4125665777160704" target="_blank" rel="noopener noreferrer">Artículo 36Kr: 12 flujos de Claude Code (24 dic. 2026) ↗</a><a class="btn btn-secondary" href="https://borischerny.com/ai/2026/12/21/software-singularity.html" target="_blank" rel="noopener noreferrer">Boris Cherny: We are entering the software singularity ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/0642572392291/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: Agentic Engineering (Addy Osmani) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/0201835959/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: The Mythical Man-Month (Frederick P. Brooks) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/0642572511029/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly Radar: The Mythical Agent-Month (Wes McKinney) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/9798341622517/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: Large Language Models: The Hard Parts (Souza &amp; Regenstein) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/9781098166298/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: AI Engineering (Chip Huyen) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/vAGaa9QKlxM" target="_blank" rel="noopener noreferrer">Watch Full 4K60 Analysis (YouTube ES) ↗</a><a class="btn btn-secondary" href="https://eu.36kr.com/en/p/4125665777160704" target="_blank" rel="noopener noreferrer">36Kr Report: 12 Claude Code Workflows (Dec 24, 2026) ↗</a><a class="btn btn-secondary" href="https://borischerny.com/ai/2026/12/21/software-singularity.html" target="_blank" rel="noopener noreferrer">Boris Cherny: We are entering the software singularity ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/0642572392291/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: Agentic Engineering (Addy Osmani) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/0201835959/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: The Mythical Man-Month (Frederick P. Brooks) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/0642572511029/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly Radar: The Mythical Agent-Month (Wes McKinney) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/9798341622517/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: Large Language Models: The Hard Parts (Souza &amp; Regenstein) ↗</a><a class="btn btn-secondary" href="https://learning.oreilly.com/library/view/-/9781098166298/?orm_source=mcp" target="_blank" rel="noopener noreferrer">O&#x27;Reilly: AI Engineering (Chip Huyen) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está publicado en abierto en <strong><a href="https://youtu.be/vAGaa9QKlxM" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>26:25</code>)</a></strong> nuestro nuevo análisis documental sobre el momento real que vive la ingeniería de software con agentes de IA. Partiendo del reportaje de <strong>36Kr</strong> y del ensayo original de <strong>Boris Cherny</strong> (<em>We are entering the software singularity</em>), el vídeo separa dos realidades que suelen mezclarse interesadamente: la transformación real —enorme e irreversible— de cómo se construye software, y el humo semántico en torno a etiquetas como «singularidad» y «autoaprendizaje».</p>
+<h3>Qué analizamos en profundidad</h3>
+<ul>
+<li><strong>Un cambio telúrico real y los 12 flujos de Claude Code:</strong> empezamos dejando claro que programar ya nunca volverá a ser lo que era. Recorremos los 12 flujos de trabajo reales de Boris Cherny en Anthropic y explicamos por qué la ingeniería de software se transforma mucho más deprisa que otros sectores: todo es texto verificable con <code>Git</code>, compiladores, pruebas automatizadas, <code>Docker</code>, <code>CI</code> y protocolos como <code>MCP</code>.</li>
+<li><strong>Python, Rust y C++ como el «nuevo ensamblador» —y dónde se queda corta la analogía—:</strong> examinamos la tesis de <strong>Charles Lamanna</strong> (Microsoft EVP) a la luz de la distinción clásica de <strong>Frederick P. Brooks</strong> (complejidad accidental frente a esencial) y de la diferencia entre un compilador determinista y un LLM probabilístico. Añadimos perspectiva histórica, el límite demostrado de los datos sintéticos (<em>model collapse</em>, <em>Nature</em>, julio de 2024) y por qué resulta un sinsentido el tópico de <em>«para qué aprender Rust si ya lo escribe la IA»</em>: sin humanos que dominen en profundidad esos lenguajes, ni siquiera evolucionarían.</li>
+<li><strong>El «autoaprendizaje» o RSI de Anthropic bajo la lupa:</strong> distinguimos entre el bucle agéntico externo con pesos congelados —autonomía táctica sin intención propia— y la auto-mejora recursiva en I+D descrita en el documento técnico <em>WP 2026-04</em> del <em>Anthropic Institute</em> y en <em>We Must Pace the Frontier</em> de <strong>Dario Amodei</strong>, incluyendo los muros físicos de silicio, energía y datos y la opacidad de las métricas.</li>
+<li><strong>El encogimiento semántico de la «singularidad» y el techo de los Transformers:</strong> contrastamos la promesa de 2023–2024 (una superinteligencia superior a Einstein) con la definición recortada de 2026 («no requiere máquinas más inteligentes que nosotros»), el silencio actual sobre la fuerza bruta en preentrenamiento y las advertencias de <strong>Thársis T. P. Souza y Jonathan K. Regenstein Jr.</strong> junto a <strong>Wes McKinney</strong> (<em>The Mythical Agent-Month</em>, O&#x27;Reilly Radar): apilar más agentes sobre un Transformer no fabrica genio científico por arte de magia.</li>
+<li><strong>La gran paradoja de 2026 y respaldo bibliográfico O&#x27;Reilly Learning:</strong> sin necesidad de vender ciencia ficción, el impacto práctico es gigantesco y hoy <strong>lo escaso son humanos formados capaces de especificar, dirigir, acotar y auditar</strong> estas herramientas. El análisis se apoya en fuentes primarias y <strong>12 referencias verificadas de O&#x27;Reilly Learning</strong> (Addy Osmani, Maarten Grootendorst y Jay Alammar, Alex Merced y Benedikt Stemmildt, Frederick P. Brooks, Wes McKinney, Titus Winters et al., Mark Richards y Neal Ford, Chip Huyen, Chris Fregly, Souza y Regenstein, Duffy et al. y Gary W. Griffin).</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/vAGaa9QKlxM" title="La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now public on <strong><a href="https://youtu.be/vAGaa9QKlxM" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>26:25</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, grounded in primary sources and 12 O&#x27;Reilly Learning references)</em> is our new documentary-style analysis examining the real state of agentic software engineering. Starting from <strong>36Kr&#x27;s</strong> report and <strong>Boris Cherny&#x27;s</strong> original essay (<em>We are entering the software singularity</em>), the video separates two ideas that are frequently conflated: the genuine, irreversible transformation of how software is built, and the semantic hype wrapped around labels like &quot;singularity&quot; and &quot;self-learning.&quot;</p>
+<h3>What This Analysis Covers</h3>
+<ul>
+<li><strong>A Real Tectonic Shift &amp; Boris Cherny&#x27;s 12 Claude Code Workflows:</strong> opening squarely on the reality that software development will never return to what it was. We walk through Cherny&#x27;s 12 production workflows at Anthropic and explain why software accelerates faster than other fields: text artifacts, <code>Git</code>, compilers, automated tests, <code>Docker</code>, <code>CI</code>, and protocols such as <code>MCP</code>.</li>
+<li><strong>Python, Rust, and C++ as the &#x27;New Assembly&#x27;—and Where the Analogy Breaks:</strong> evaluating <strong>Charles Lamanna&#x27;s</strong> (Microsoft EVP) framing through <strong>Frederick P. Brooks&#x27;</strong> distinction between accidental and essential complexity and the gap between a deterministic compiler and a probabilistic LLM. We bring historical perspective, synthetic-data degradation (<em>model collapse</em>, <em>Nature</em>, July 2024), and a direct refutation of the lazy <em>&quot;why learn Rust if AI writes it?&quot;</em> trope: without experts deeply fluent in those languages, they cannot meaningfully evolve.</li>
+<li><strong>Anthropic&#x27;s &#x27;Self-Learning&#x27; (RSI) Under Scrutiny:</strong> distinguishing external agentic loops over frozen weights—tactical execution without self-generated intent—from the R&amp;D recursive self-improvement discussed in the <em>Anthropic Institute&#x27;s</em> WP 2026-04 and <strong>Dario Amodei&#x27;s</strong> <em>We Must Pace the Frontier</em>, alongside physical silicon, energy, and data constraints and opaque benchmarks.</li>
+<li><strong>The Semantic Downsizing of &#x27;Singularity&#x27; and the Transformer Ceiling:</strong> contrasting 2023–2024&#x27;s Einstein-surpassing promise with 2026&#x27;s narrowed definition (&quot;doesn&#x27;t require machines smarter than us&quot;), the quiet retreat from brute-force pretraining scaling, and insights from <strong>Thársis T. P. Souza &amp; Jonathan K. Regenstein Jr.</strong> plus <strong>Wes McKinney</strong> (<em>The Mythical Agent-Month</em>, O&#x27;Reilly Radar): stacking more agents on a Transformer does not conjure scientific genius.</li>
+<li><strong>The Central Paradox of 2026 &amp; O&#x27;Reilly Learning Bibliography:</strong> holding both truths at once—far short of sci-fi singularity, yet an enormous real-world transformation where <strong>skilled humans who can specify, direct, bound, and audit</strong> remain the scarcest resource. Backed by primary sources and <strong>12 verified O&#x27;Reilly Learning references</strong> across engineering, architecture, AI systems, and human-AI collaboration.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="curso-rust-ep052-rustgrep-tdd-entorno.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Curso de Rust (Ep. 52): Proyecto CLI rustgrep (Parte 2) — TDD, Variables de Entorno y stderr frente a C++</strong><strong class="lang-en" hidden>Rust Course (Ep. 52): CLI Tool rustgrep (Part 2) — TDD, Environment Variables &amp; stderr vs. C++</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:singularidad-software-agentes-ia-autoaprendizaje" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>

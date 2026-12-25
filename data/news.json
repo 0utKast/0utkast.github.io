@@ -1,7 +1,108 @@
 {
-  "updatedAt": "2026-12-25T14:29:11Z",
-  "count": 31,
+  "updatedAt": "2026-12-25T16:51:22Z",
+  "count": 32,
   "posts": [
+    {
+      "slug": "singularidad-software-agentes-ia-autoaprendizaje",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T16:45:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/singularidad-software-agentes-ia-autoaprendizaje.webp",
+      "youtube_es": "vAGaa9QKlxM",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein",
+        "summary": "Ya público en YouTube en 4K a 60 fps (26:25, en español): analizamos los 12 flujos de trabajo de Claude Code (Boris Cherny y 36Kr), la tesis de Charles Lamanna (Microsoft) sobre Python, Rust y C++ como el «nuevo ensamblador» matizada frente al colapso por datos sintéticos y la necesidad de expertos humanos, el «autoaprendizaje» o RSI de Anthropic frente a pesos congelados y bucles externos, el encogimiento semántico de la «singularidad» ante el techo de los Transformers y la gran paradoja de 2026: sobra potencia, faltan humanos capaces de dirigirla y auditarla.",
+        "tags": [
+          "Inteligencia Artificial",
+          "Claude Code",
+          "Agentes IA",
+          "Anthropic",
+          "Boris Cherny",
+          "Singularidad del Software",
+          "Autoaprendizaje",
+          "Transformers",
+          "Programación",
+          "Python",
+          "Rust",
+          "C++",
+          "O'Reilly Learning",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "The 'Software Singularity': AI Agents, Self-Learning, and Why It Is Not Einstein",
+        "summary": "Now public on YouTube in 4K at 60 fps (26:25, Spanish narration): a thorough analysis of Boris Cherny's 12 Claude Code workflows (36Kr & his software singularity essay), Microsoft EVP Charles Lamanna's 'new assembly' thesis for Python, Rust, and C++ nuanced against synthetic-data model collapse and ongoing human mastery, Anthropic's 'self-learning' (RSI) versus frozen weights and external agentic loops, the semantic downsizing of 'singularity' amid Transformer scaling limits, and 2026's central paradox: abundant capability, scarce humans able to direct and audit it.",
+        "tags": [
+          "Artificial Intelligence",
+          "Claude Code",
+          "AI Agents",
+          "Anthropic",
+          "Boris Cherny",
+          "Software Singularity",
+          "Self-Learning",
+          "Transformers",
+          "Software Engineering",
+          "Python",
+          "Rust",
+          "C++",
+          "O'Reilly Learning",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Análisis Completo 4K60 (YouTube ES)",
+          "label_en": "Watch Full 4K60 Analysis (YouTube ES)",
+          "url": "https://youtu.be/vAGaa9QKlxM",
+          "primary": true
+        },
+        {
+          "label_es": "Artículo 36Kr: 12 flujos de Claude Code (24 dic. 2026)",
+          "label_en": "36Kr Report: 12 Claude Code Workflows (Dec 24, 2026)",
+          "url": "https://eu.36kr.com/en/p/4125665777160704"
+        },
+        {
+          "label_es": "Boris Cherny: We are entering the software singularity",
+          "label_en": "Boris Cherny: We are entering the software singularity",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        },
+        {
+          "label_es": "O'Reilly: Agentic Engineering (Addy Osmani)",
+          "label_en": "O'Reilly: Agentic Engineering (Addy Osmani)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572392291/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: The Mythical Man-Month (Frederick P. Brooks)",
+          "label_en": "O'Reilly: The Mythical Man-Month (Frederick P. Brooks)",
+          "url": "https://learning.oreilly.com/library/view/-/0201835959/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly Radar: The Mythical Agent-Month (Wes McKinney)",
+          "label_en": "O'Reilly Radar: The Mythical Agent-Month (Wes McKinney)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572511029/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Large Language Models: The Hard Parts (Souza & Regenstein)",
+          "label_en": "O'Reilly: Large Language Models: The Hard Parts (Souza & Regenstein)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341622517/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: AI Engineering (Chip Huyen)",
+          "label_en": "O'Reilly: AI Engineering (Chip Huyen)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098166298/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/singularidad-software-agentes-ia-autoaprendizaje.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/vAGaa9QKlxM\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>26:25</code>)</a></strong> nuestro nuevo análisis documental sobre el momento real que vive la ingeniería de software con agentes de IA. Partiendo del reportaje de <strong>36Kr</strong> y del ensayo original de <strong>Boris Cherny</strong> (<em>We are entering the software singularity</em>), el vídeo separa dos realidades que suelen mezclarse interesadamente: la transformación real —enorme e irreversible— de cómo se construye software, y el humo semántico en torno a etiquetas como «singularidad» y «autoaprendizaje».</p>\n<h3>Qué analizamos en profundidad</h3>\n<ul>\n<li><strong>Un cambio telúrico real y los 12 flujos de Claude Code:</strong> empezamos dejando claro que programar ya nunca volverá a ser lo que era. Recorremos los 12 flujos de trabajo reales de Boris Cherny en Anthropic y explicamos por qué la ingeniería de software se transforma mucho más deprisa que otros sectores: todo es texto verificable con <code>Git</code>, compiladores, pruebas automatizadas, <code>Docker</code>, <code>CI</code> y protocolos como <code>MCP</code>.</li>\n<li><strong>Python, Rust y C++ como el «nuevo ensamblador» —y dónde se queda corta la analogía—:</strong> examinamos la tesis de <strong>Charles Lamanna</strong> (Microsoft EVP) a la luz de la distinción clásica de <strong>Frederick P. Brooks</strong> (complejidad accidental frente a esencial) y de la diferencia entre un compilador determinista y un LLM probabilístico. Añadimos perspectiva histórica, el límite demostrado de los datos sintéticos (<em>model collapse</em>, <em>Nature</em>, julio de 2024) y por qué resulta un sinsentido el tópico de <em>«para qué aprender Rust si ya lo escribe la IA»</em>: sin humanos que dominen en profundidad esos lenguajes, ni siquiera evolucionarían.</li>\n<li><strong>El «autoaprendizaje» o RSI de Anthropic bajo la lupa:</strong> distinguimos entre el bucle agéntico externo con pesos congelados —autonomía táctica sin intención propia— y la auto-mejora recursiva en I+D descrita en el documento técnico <em>WP 2026-04</em> del <em>Anthropic Institute</em> y en <em>We Must Pace the Frontier</em> de <strong>Dario Amodei</strong>, incluyendo los muros físicos de silicio, energía y datos y la opacidad de las métricas.</li>\n<li><strong>El encogimiento semántico de la «singularidad» y el techo de los Transformers:</strong> contrastamos la promesa de 2023–2024 (una superinteligencia superior a Einstein) con la definición recortada de 2026 («no requiere máquinas más inteligentes que nosotros»), el silencio actual sobre la fuerza bruta en preentrenamiento y las advertencias de <strong>Thársis T. P. Souza y Jonathan K. Regenstein Jr.</strong> junto a <strong>Wes McKinney</strong> (<em>The Mythical Agent-Month</em>, O&#x27;Reilly Radar): apilar más agentes sobre un Transformer no fabrica genio científico por arte de magia.</li>\n<li><strong>La gran paradoja de 2026 y respaldo bibliográfico O&#x27;Reilly Learning:</strong> sin necesidad de vender ciencia ficción, el impacto práctico es gigantesco y hoy <strong>lo escaso son humanos formados capaces de especificar, dirigir, acotar y auditar</strong> estas herramientas. El análisis se apoya en fuentes primarias y <strong>12 referencias verificadas de O&#x27;Reilly Learning</strong> (Addy Osmani, Maarten Grootendorst y Jay Alammar, Alex Merced y Benedikt Stemmildt, Frederick P. Brooks, Wes McKinney, Titus Winters et al., Mark Richards y Neal Ford, Chip Huyen, Chris Fregly, Souza y Regenstein, Duffy et al. y Gary W. Griffin).</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/vAGaa9QKlxM\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>26:25</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, grounded in primary sources and 12 O&#x27;Reilly Learning references)</em> is our new documentary-style analysis examining the real state of agentic software engineering. Starting from <strong>36Kr&#x27;s</strong> report and <strong>Boris Cherny&#x27;s</strong> original essay (<em>We are entering the software singularity</em>), the video separates two ideas that are frequently conflated: the genuine, irreversible transformation of how software is built, and the semantic hype wrapped around labels like &quot;singularity&quot; and &quot;self-learning.&quot;</p>\n<h3>What This Analysis Covers</h3>\n<ul>\n<li><strong>A Real Tectonic Shift &amp; Boris Cherny&#x27;s 12 Claude Code Workflows:</strong> opening squarely on the reality that software development will never return to what it was. We walk through Cherny&#x27;s 12 production workflows at Anthropic and explain why software accelerates faster than other fields: text artifacts, <code>Git</code>, compilers, automated tests, <code>Docker</code>, <code>CI</code>, and protocols such as <code>MCP</code>.</li>\n<li><strong>Python, Rust, and C++ as the &#x27;New Assembly&#x27;—and Where the Analogy Breaks:</strong> evaluating <strong>Charles Lamanna&#x27;s</strong> (Microsoft EVP) framing through <strong>Frederick P. Brooks&#x27;</strong> distinction between accidental and essential complexity and the gap between a deterministic compiler and a probabilistic LLM. We bring historical perspective, synthetic-data degradation (<em>model collapse</em>, <em>Nature</em>, July 2024), and a direct refutation of the lazy <em>&quot;why learn Rust if AI writes it?&quot;</em> trope: without experts deeply fluent in those languages, they cannot meaningfully evolve.</li>\n<li><strong>Anthropic&#x27;s &#x27;Self-Learning&#x27; (RSI) Under Scrutiny:</strong> distinguishing external agentic loops over frozen weights—tactical execution without self-generated intent—from the R&amp;D recursive self-improvement discussed in the <em>Anthropic Institute&#x27;s</em> WP 2026-04 and <strong>Dario Amodei&#x27;s</strong> <em>We Must Pace the Frontier</em>, alongside physical silicon, energy, and data constraints and opaque benchmarks.</li>\n<li><strong>The Semantic Downsizing of &#x27;Singularity&#x27; and the Transformer Ceiling:</strong> contrasting 2023–2024&#x27;s Einstein-surpassing promise with 2026&#x27;s narrowed definition (&quot;doesn&#x27;t require machines smarter than us&quot;), the quiet retreat from brute-force pretraining scaling, and insights from <strong>Thársis T. P. Souza &amp; Jonathan K. Regenstein Jr.</strong> plus <strong>Wes McKinney</strong> (<em>The Mythical Agent-Month</em>, O&#x27;Reilly Radar): stacking more agents on a Transformer does not conjure scientific genius.</li>\n<li><strong>The Central Paradox of 2026 &amp; O&#x27;Reilly Learning Bibliography:</strong> holding both truths at once—far short of sci-fi singularity, yet an enormous real-world transformation where <strong>skilled humans who can specify, direct, bound, and audit</strong> remain the scarcest resource. Backed by primary sources and <strong>12 verified O&#x27;Reilly Learning references</strong> across engineering, architecture, AI systems, and human-AI collaboration.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "curso-rust-ep052-rustgrep-tdd-entorno",
       "date": "2026-12-23",

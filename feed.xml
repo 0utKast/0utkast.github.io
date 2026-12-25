@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein</title>
+      <link>https://videotutoriales.com/posts/singularidad-software-agentes-ia-autoaprendizaje.html</link>
+      <guid>https://videotutoriales.com/posts/singularidad-software-agentes-ia-autoaprendizaje.html</guid>
+      <pubDate>Fri, 25 Dec 2026 16:45:00 +0000</pubDate>
+      <description>Ya público en YouTube en 4K a 60 fps (26:25, en español): analizamos los 12 flujos de trabajo de Claude Code (Boris Cherny y 36Kr), la tesis de Charles Lamanna (Microsoft) sobre Python, Rust y C++ como el «nuevo ensamblador» matizada frente al colapso por datos sintéticos y la necesidad de expertos humanos, el «autoaprendizaje» o RSI de Anthropic frente a pesos congelados y bucles externos, el encogimiento semántico de la «singularidad» ante el techo de los Transformers y la gran paradoja de 2026: sobra potencia, faltan humanos capaces de dirigirla y auditarla.</description>
+    </item>
+    <item>
       <title>Curso de Rust (Ep. 52): Proyecto CLI rustgrep (Parte 2) — TDD, Variables de Entorno y stderr frente a C++</title>
       <link>https://videotutoriales.com/posts/curso-rust-ep052-rustgrep-tdd-entorno.html</link>
       <guid>https://videotutoriales.com/posts/curso-rust-ep052-rustgrep-tdd-entorno.html</guid>
