@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>El Falso Frenazo de la IA: Límites de los Transformers, Agentes y Captura Regulatoria</title>
+      <link>https://videotutoriales.com/posts/falso-frenazo-ia-limites-transformers-open-source.html</link>
+      <guid>https://videotutoriales.com/posts/falso-frenazo-ia-limites-transformers-open-source.html</guid>
+      <pubDate>Sat, 26 Dec 2026 12:35:00 +0000</pubDate>
+      <description>Ya público en YouTube en 4K a 60 fps (27:36, en español): desmontamos el choque entre Sam Altman (OpenAI) y Clément Delangue (Hugging Face), el incidente de ExploitGym y el escepticismo documentado sobre su divulgación, los cuatro muros del escalado de parámetros y el techo del modelo base en RLVR, la ingeniería agéntica y los errores compuestos (0.9^50 &lt; 1 %), el relevo de Demis Hassabis e Ilya Sutskever junto a la «innovación basada en la fe» y el uso de la seguridad como argumento de captura regulatoria frente al código abierto.</description>
+    </item>
+    <item>
       <title>Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3)</title>
       <link>https://videotutoriales.com/posts/curso-rust-ep053-rustgrep-produccion-clap-streaming.html</link>
       <guid>https://videotutoriales.com/posts/curso-rust-ep053-rustgrep-produccion-clap-streaming.html</guid>
