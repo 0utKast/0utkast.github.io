@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3)</title>
+      <link>https://videotutoriales.com/posts/curso-rust-ep053-rustgrep-produccion-clap-streaming.html</link>
+      <guid>https://videotutoriales.com/posts/curso-rust-ep053-rustgrep-produccion-clap-streaming.html</guid>
+      <pubDate>Sat, 26 Dec 2026 07:15:00 +0000</pubDate>
+      <description>Ya publicado en YouTube en 4K a 60 fps (25:38, narración en español) el Episodio 53 del Curso de Rust, cierre de la trilogía práctica rustgrep: pasamos de v2 a v3 de producción con clap v4 declarativo (derive, env, help y usage con features mínimas), separación profesional de errores (thiserror v2 en lib.rs frente a anyhow v1 con with_context en main.rs), streaming O(1) RAM con BufReader y el trait BufRead (soporte unificado para stdin, &#x27;-&#x27; y múltiples archivos) y doble red de pruebas combinando io::Cursor/Vec en memoria con ejecuciones reales del binario compilado (CARGO_BIN_EXE_rustgrep). 12/12 tests en verde, 0 avisos en cargo clippy y 0 bloques unsafe.</description>
+    </item>
+    <item>
       <title>La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein</title>
       <link>https://videotutoriales.com/posts/singularidad-software-agentes-ia-autoaprendizaje.html</link>
       <guid>https://videotutoriales.com/posts/singularidad-software-agentes-ia-autoaprendizaje.html</guid>

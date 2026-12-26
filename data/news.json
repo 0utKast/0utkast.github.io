@@ -1,7 +1,90 @@
 {
-  "updatedAt": "2026-12-25T16:51:36Z",
-  "count": 32,
+  "updatedAt": "2026-12-26T07:17:22Z",
+  "count": 33,
   "posts": [
+    {
+      "slug": "curso-rust-ep053-rustgrep-produccion-clap-streaming",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26T07:15:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/curso-rust-ep053-rustgrep-produccion-clap-streaming.webp",
+      "youtube_es": "L2UvqB35obg",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3)",
+        "summary": "Ya publicado en YouTube en 4K a 60 fps (25:38, narración en español) el Episodio 53 del Curso de Rust, cierre de la trilogía práctica rustgrep: pasamos de v2 a v3 de producción con clap v4 declarativo (derive, env, help y usage con features mínimas), separación profesional de errores (thiserror v2 en lib.rs frente a anyhow v1 con with_context en main.rs), streaming O(1) RAM con BufReader y el trait BufRead (soporte unificado para stdin, '-' y múltiples archivos) y doble red de pruebas combinando io::Cursor/Vec en memoria con ejecuciones reales del binario compilado (CARGO_BIN_EXE_rustgrep). 12/12 tests en verde, 0 avisos en cargo clippy y 0 bloques unsafe.",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Curso de Rust",
+          "CLI",
+          "rustgrep",
+          "clap",
+          "thiserror",
+          "anyhow",
+          "BufReader",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Rust Course (Ep. 53): Production CLI with clap, thiserror, anyhow & BufReader (rustgrep v3)",
+        "summary": "Now live on YouTube in 4K at 60 fps (25:38, Spanish narration with verified Rust 2024 source code on GitHub): Episode 53 closes the hands-on rustgrep CLI trilogy, evolving v2 to production-grade v3 with declarative clap v4 (minimal features: derive, env, help, usage), idiomatic error separation (thiserror v2 in lib.rs vs. anyhow v1 with_context in main.rs), O(1) memory streaming via BufReader and the BufRead trait (unifying stdin, '-', and multi-file search), and dual-layer testing combining in-memory io::Cursor/Vec with real compiled-binary runs (CARGO_BIN_EXE_rustgrep). 12/12 passing tests, 0 clippy warnings, and 0 unsafe blocks.",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Rust Course",
+          "CLI",
+          "rustgrep",
+          "clap",
+          "thiserror",
+          "anyhow",
+          "BufReader",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Episodio 53 en YouTube (4K60 ES)",
+          "label_en": "Watch Episode 53 on YouTube (4K60 ES)",
+          "url": "https://youtu.be/L2UvqB35obg",
+          "primary": true
+        },
+        {
+          "label_es": "Lista completa del Curso de Rust (Ep. 001–053)",
+          "label_en": "Full Rust Course Playlist (Ep. 001–053)",
+          "url": "https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do"
+        },
+        {
+          "label_es": "Código fuente y Desafío 053 en GitHub",
+          "label_en": "Episode 53 Source & Challenge on GitHub",
+          "url": "https://github.com/0utKast/curso-rust/tree/main/proyectos/ep053_rustgrep_produccion_clap_streaming"
+        },
+        {
+          "label_es": "Repositorio Oficial en GitHub (0utKast/curso-rust)",
+          "label_en": "Official GitHub Repository (0utKast/curso-rust)",
+          "url": "https://github.com/0utKast/curso-rust"
+        },
+        {
+          "label_es": "NotebookLM del Curso de Rust",
+          "label_en": "Rust Course NotebookLM Companion",
+          "url": "https://tinyurl.com/enlacerust"
+        },
+        {
+          "label_es": "Documentación oficial de clap (docs.rs)",
+          "label_en": "Official clap Documentation (docs.rs)",
+          "url": "https://docs.rs/clap/latest/clap/"
+        }
+      ],
+      "url": "posts/curso-rust-ep053-rustgrep-produccion-clap-streaming.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/L2UvqB35obg\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>25:38</code>)</a></strong> el <strong>Episodio 53</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, con el que cerramos la trilogía práctica de nuestra herramienta CLI <strong><code>rustgrep</code></strong> bajo <strong>Rust 2024 Edition</strong>, llevándola de prototipo funcional a herramienta de producción con el proyecto completo verificado en GitHub y un montaje dinámico de 32 planos visuales (escenas 3D estilo Pixar, viñetas de cómic, <em>split-screen</em> editorial, dioramas isométricos, diagrama de arquitectura y placas deterministas de código).</p>\n<h3><code>clap</code> v4, <code>thiserror</code> vs. <code>anyhow</code>, streaming <code>BufReader</code> y Desafío Práctico 053</h3>\n<ul>\n<li><strong>Parseo declarativo con <code>clap</code> v4 frente a <code>getopt_long</code> en C/C++:</strong> una única estructura <code>Cli</code> con <code>#[derive(Parser)]</code> actúa a la vez como parser, contrato de tipos y documentación viva (<code>--help</code>, <code>--version</code>, lectura automática de <code>RUSTGREP_IGNORE_CASE</code>, override <code>-s</code> sobre <code>-i</code> y errores con código de salida <code>2</code> y sugerencias automáticas). Configuración con <code>default-features = false</code> y las seis <em>features</em> exactas (<code>std</code>, <code>derive</code>, <code>env</code>, <code>help</code>, <code>usage</code>, <code>error-context</code>) para compilar rápido y limpio en Windows GNU.</li>\n<li><strong>Arquitectura de errores en dos capas (<code>thiserror</code> v2 vs. <code>anyhow</code> v1):</strong> <code>enum ErrorRustgrep</code> tipado en <code>src/lib.rs</code> con <code>#[source]</code> y <code>#[from]</code> (<code>PatronVacio</code>, <code>AbrirArchivo</code>, <code>LeerFlujo</code>, <code>EscribirSalida</code>) para que el código cliente y los tests puedan inspeccionar cada fallo con <code>match</code>, frente a un <code>src/main.rs</code> mínimo de 12 líneas que añade contexto humano con <code>.with_context(...)</code> y emite toda la cadena causal numerada (<code>Caused by: 0: ... 1: ...</code>) en <code>stderr</code>.</li>\n<li><strong>Streaming <code>O(1)</code> RAM con <code>BufReader</code> y el trait <code>BufRead</code>:</strong> sustitución de <code>fs::read_to_string</code> por <code>buscar_en_lector</code>, reutilizando un único <code>String</code> mediante <code>buffer.clear()</code> para procesar archivos de varios gigabytes con memoria constante.</li>\n<li><strong>Orquestación unificada (<code>run_with_io</code>):</strong> soporte transparente para entrada estándar por tubería cuando no se pasan rutas o se indica <code>-</code>, además de búsqueda multi-archivo con prefijo automático de ruta y resumen estructurado (<code>-m</code>) en <code>stderr</code>.</li>\n<li><strong>Doble red de pruebas y Desafío 053:</strong> tests instantáneos en memoria (<code>Cli::try_parse_from</code>, <code>io::Cursor</code>, <code>Vec&lt;u8&gt;</code>) combinados con ejecuciones reales de extremo a extremo sobre el binario compilado (<code>CARGO_BIN_EXE_rustgrep</code>). <strong>12/12 pruebas de integración en verde</strong>, <strong>0 avisos</strong> en <code>cargo clippy --all-targets -- -D warnings</code> y <strong>0 bloques <code>unsafe</code></strong>, todo disponible en <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep053_rustgrep_produccion_clap_streaming\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep053_rustgrep_produccion_clap_streaming/</code></a>.</li>\n</ul>",
+      "body_en_html": "<p>Now live in open access on <strong><a href=\"https://youtu.be/L2UvqB35obg\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>25:38</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and docs on GitHub)</em> is <strong>Episode 53</strong> of the <strong>Rust Course for C and C++ developers</strong>, closing the hands-on <strong><code>rustgrep</code></strong> CLI trilogy under <strong>Rust 2024 Edition</strong> with a production-ready build and a dynamic 32-beat visual production combining Pixar-style 3D scenes, comic strips, editorial split-screens, isometric dioramas, an architecture pipeline diagram, and deterministic code plates.</p>\n<h3>Declarative <code>clap</code> v4, <code>thiserror</code> vs. <code>anyhow</code>, <code>BufReader</code> Streaming &amp; Challenge 053</h3>\n<ul>\n<li><strong>Declarative Parsing with <code>clap</code> v4 vs. C/C++ <code>getopt_long</code>:</strong> a single <code>Cli</code> struct with <code>#[derive(Parser)]</code> serves simultaneously as parser, type contract, and live documentation (<code>--help</code>, <code>--version</code>, automatic <code>RUSTGREP_IGNORE_CASE</code> binding, <code>-s</code> overriding <code>-i</code>, and exit code <code>2</code> diagnostics with helpful suggestions). Uses <code>default-features = false</code> with minimal features (<code>std</code>, <code>derive</code>, <code>env</code>, <code>help</code>, <code>usage</code>, <code>error-context</code>) for fast, clean builds on Windows GNU.</li>\n<li><strong>Two-Layer Error Architecture (<code>thiserror</code> v2 vs. <code>anyhow</code> v1):</strong> typed <code>ErrorRustgrep</code> enum in <code>src/lib.rs</code> with <code>#[source]</code> and <code>#[from]</code> (<code>PatronVacio</code>, <code>AbrirArchivo</code>, <code>LeerFlujo</code>, <code>EscribirSalida</code>) for callers and tests matching concrete variants, paired with a minimal 12-line <code>src/main.rs</code> adding human-readable context via <code>.with_context(...)</code> and full numbered causal chains (<code>Caused by: 0: ... 1: ...</code>) on <code>stderr</code>.</li>\n<li><strong><code>O(1)</code> Memory Streaming with <code>BufReader</code> and <code>BufRead</code>:</strong> replacing <code>fs::read_to_string</code> with <code>buscar_en_lector</code>, reusing a single <code>String</code> via <code>buffer.clear()</code> so multi-gigabyte logs stream in constant memory.</li>\n<li><strong>Unified Orchestration (<code>run_with_io</code>):</strong> seamlessly handling piped <code>stdin</code> (when no files are given or <code>-</code> is passed) alongside multi-file search with automatic file-path prefixes and structured <code>-m</code> summaries on <code>stderr</code>.</li>\n<li><strong>Dual-Layer Test Suite &amp; Challenge 053:</strong> fast in-memory tests (<code>Cli::try_parse_from</code>, <code>io::Cursor</code>, <code>Vec&lt;u8&gt;</code>) paired with real end-to-end executions of the compiled binary (<code>CARGO_BIN_EXE_rustgrep</code>). <strong>12/12 passing integration tests</strong>, <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code>, and <strong>0 <code>unsafe</code> blocks</strong>, available in <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep053_rustgrep_produccion_clap_streaming\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep053_rustgrep_produccion_clap_streaming/</code></a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "singularidad-software-agentes-ia-autoaprendizaje",
       "date": "2026-12-25",

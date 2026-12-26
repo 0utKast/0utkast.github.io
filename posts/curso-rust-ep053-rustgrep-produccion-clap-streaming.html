@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3) — 0utKast Dispatch</title>
+  <meta name="description" content="Ya publicado en YouTube en 4K a 60 fps (25:38, narración en español) el Episodio 53 del Curso de Rust, cierre de la trilogía práctica rustgrep: pasamos de v2 a v3 de producción con clap v4 declarativo (derive, env, help y usage con features mínimas), separación profesional de errores (thiserror v2 en lib.rs frente a anyhow v1 con with_context en main.rs), streaming O(1) RAM con BufReader y el trait BufRead (soporte unificado para stdin, &#x27;-&#x27; y múltiples archivos) y doble red de pruebas combinando io::Cursor/Vec en memoria con ejecuciones reales del binario compilado (CARGO_BIN_EXE_rustgrep). 12/12 tests en verde, 0 avisos en cargo clippy y 0 bloques unsafe." />
+  <meta property="og:title" content="Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3)" />
+  <meta property="og:description" content="Ya publicado en YouTube en 4K a 60 fps (25:38, narración en español) el Episodio 53 del Curso de Rust, cierre de la trilogía práctica rustgrep: pasamos de v2 a v3 de producción con clap v4 declarativo (derive, env, help y usage con features mínimas), separación profesional de errores (thiserror v2 en lib.rs frente a anyhow v1 con with_context en main.rs), streaming O(1) RAM con BufReader y el trait BufRead (soporte unificado para stdin, &#x27;-&#x27; y múltiples archivos) y doble red de pruebas combinando io::Cursor/Vec en memoria con ejecuciones reales del binario compilado (CARGO_BIN_EXE_rustgrep). 12/12 tests en verde, 0 avisos en cargo clippy y 0 bloques unsafe." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/curso-rust-ep053-rustgrep-produccion-clap-streaming.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=9e88c80d" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-26" data-es="26/12/2026" data-en="Dec 26, 2026">26/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3)</h1>
+      <h1 class="article-headline lang-en" hidden>Rust Course (Ep. 53): Production CLI with clap, thiserror, anyhow &amp; BufReader (rustgrep v3)</h1>
+
+      <p class="article-deck lang-es">Ya publicado en YouTube en 4K a 60 fps (25:38, narración en español) el Episodio 53 del Curso de Rust, cierre de la trilogía práctica rustgrep: pasamos de v2 a v3 de producción con clap v4 declarativo (derive, env, help y usage con features mínimas), separación profesional de errores (thiserror v2 en lib.rs frente a anyhow v1 con with_context en main.rs), streaming O(1) RAM con BufReader y el trait BufRead (soporte unificado para stdin, &#x27;-&#x27; y múltiples archivos) y doble red de pruebas combinando io::Cursor/Vec en memoria con ejecuciones reales del binario compilado (CARGO_BIN_EXE_rustgrep). 12/12 tests en verde, 0 avisos en cargo clippy y 0 bloques unsafe.</p>
+      <p class="article-deck lang-en" hidden>Now live on YouTube in 4K at 60 fps (25:38, Spanish narration with verified Rust 2024 source code on GitHub): Episode 53 closes the hands-on rustgrep CLI trilogy, evolving v2 to production-grade v3 with declarative clap v4 (minimal features: derive, env, help, usage), idiomatic error separation (thiserror v2 in lib.rs vs. anyhow v1 with_context in main.rs), O(1) memory streaming via BufReader and the BufRead trait (unifying stdin, &#x27;-&#x27;, and multi-file search), and dual-layer testing combining in-memory io::Cursor/Vec with real compiled-binary runs (CARGO_BIN_EXE_rustgrep). 12/12 passing tests, 0 clippy warnings, and 0 unsafe blocks.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/curso-rust-ep053-rustgrep-produccion-clap-streaming.webp" alt="Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3)" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/L2UvqB35obg" target="_blank" rel="noopener noreferrer">Ver Episodio 53 en YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Lista completa del Curso de Rust (Ep. 001–053) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep053_rustgrep_produccion_clap_streaming" target="_blank" rel="noopener noreferrer">Código fuente y Desafío 053 en GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Repositorio Oficial en GitHub (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">NotebookLM del Curso de Rust ↗</a><a class="btn btn-secondary" href="https://docs.rs/clap/latest/clap/" target="_blank" rel="noopener noreferrer">Documentación oficial de clap (docs.rs) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/L2UvqB35obg" target="_blank" rel="noopener noreferrer">Watch Episode 53 on YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Full Rust Course Playlist (Ep. 001–053) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep053_rustgrep_produccion_clap_streaming" target="_blank" rel="noopener noreferrer">Episode 53 Source &amp; Challenge on GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Official GitHub Repository (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">Rust Course NotebookLM Companion ↗</a><a class="btn btn-secondary" href="https://docs.rs/clap/latest/clap/" target="_blank" rel="noopener noreferrer">Official clap Documentation (docs.rs) ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está publicado en abierto en <strong><a href="https://youtu.be/L2UvqB35obg" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>25:38</code>)</a></strong> el <strong>Episodio 53</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, con el que cerramos la trilogía práctica de nuestra herramienta CLI <strong><code>rustgrep</code></strong> bajo <strong>Rust 2024 Edition</strong>, llevándola de prototipo funcional a herramienta de producción con el proyecto completo verificado en GitHub y un montaje dinámico de 32 planos visuales (escenas 3D estilo Pixar, viñetas de cómic, <em>split-screen</em> editorial, dioramas isométricos, diagrama de arquitectura y placas deterministas de código).</p>
+<h3><code>clap</code> v4, <code>thiserror</code> vs. <code>anyhow</code>, streaming <code>BufReader</code> y Desafío Práctico 053</h3>
+<ul>
+<li><strong>Parseo declarativo con <code>clap</code> v4 frente a <code>getopt_long</code> en C/C++:</strong> una única estructura <code>Cli</code> con <code>#[derive(Parser)]</code> actúa a la vez como parser, contrato de tipos y documentación viva (<code>--help</code>, <code>--version</code>, lectura automática de <code>RUSTGREP_IGNORE_CASE</code>, override <code>-s</code> sobre <code>-i</code> y errores con código de salida <code>2</code> y sugerencias automáticas). Configuración con <code>default-features = false</code> y las seis <em>features</em> exactas (<code>std</code>, <code>derive</code>, <code>env</code>, <code>help</code>, <code>usage</code>, <code>error-context</code>) para compilar rápido y limpio en Windows GNU.</li>
+<li><strong>Arquitectura de errores en dos capas (<code>thiserror</code> v2 vs. <code>anyhow</code> v1):</strong> <code>enum ErrorRustgrep</code> tipado en <code>src/lib.rs</code> con <code>#[source]</code> y <code>#[from]</code> (<code>PatronVacio</code>, <code>AbrirArchivo</code>, <code>LeerFlujo</code>, <code>EscribirSalida</code>) para que el código cliente y los tests puedan inspeccionar cada fallo con <code>match</code>, frente a un <code>src/main.rs</code> mínimo de 12 líneas que añade contexto humano con <code>.with_context(...)</code> y emite toda la cadena causal numerada (<code>Caused by: 0: ... 1: ...</code>) en <code>stderr</code>.</li>
+<li><strong>Streaming <code>O(1)</code> RAM con <code>BufReader</code> y el trait <code>BufRead</code>:</strong> sustitución de <code>fs::read_to_string</code> por <code>buscar_en_lector</code>, reutilizando un único <code>String</code> mediante <code>buffer.clear()</code> para procesar archivos de varios gigabytes con memoria constante.</li>
+<li><strong>Orquestación unificada (<code>run_with_io</code>):</strong> soporte transparente para entrada estándar por tubería cuando no se pasan rutas o se indica <code>-</code>, además de búsqueda multi-archivo con prefijo automático de ruta y resumen estructurado (<code>-m</code>) en <code>stderr</code>.</li>
+<li><strong>Doble red de pruebas y Desafío 053:</strong> tests instantáneos en memoria (<code>Cli::try_parse_from</code>, <code>io::Cursor</code>, <code>Vec&lt;u8&gt;</code>) combinados con ejecuciones reales de extremo a extremo sobre el binario compilado (<code>CARGO_BIN_EXE_rustgrep</code>). <strong>12/12 pruebas de integración en verde</strong>, <strong>0 avisos</strong> en <code>cargo clippy --all-targets -- -D warnings</code> y <strong>0 bloques <code>unsafe</code></strong>, todo disponible en <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep053_rustgrep_produccion_clap_streaming" target="_blank" rel="noopener noreferrer"><code>proyectos/ep053_rustgrep_produccion_clap_streaming/</code></a>.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/L2UvqB35obg" title="Curso de Rust (Ep. 53): CLI de Producción con clap, thiserror, anyhow y BufReader (rustgrep v3)" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now live in open access on <strong><a href="https://youtu.be/L2UvqB35obg" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>25:38</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and docs on GitHub)</em> is <strong>Episode 53</strong> of the <strong>Rust Course for C and C++ developers</strong>, closing the hands-on <strong><code>rustgrep</code></strong> CLI trilogy under <strong>Rust 2024 Edition</strong> with a production-ready build and a dynamic 32-beat visual production combining Pixar-style 3D scenes, comic strips, editorial split-screens, isometric dioramas, an architecture pipeline diagram, and deterministic code plates.</p>
+<h3>Declarative <code>clap</code> v4, <code>thiserror</code> vs. <code>anyhow</code>, <code>BufReader</code> Streaming &amp; Challenge 053</h3>
+<ul>
+<li><strong>Declarative Parsing with <code>clap</code> v4 vs. C/C++ <code>getopt_long</code>:</strong> a single <code>Cli</code> struct with <code>#[derive(Parser)]</code> serves simultaneously as parser, type contract, and live documentation (<code>--help</code>, <code>--version</code>, automatic <code>RUSTGREP_IGNORE_CASE</code> binding, <code>-s</code> overriding <code>-i</code>, and exit code <code>2</code> diagnostics with helpful suggestions). Uses <code>default-features = false</code> with minimal features (<code>std</code>, <code>derive</code>, <code>env</code>, <code>help</code>, <code>usage</code>, <code>error-context</code>) for fast, clean builds on Windows GNU.</li>
+<li><strong>Two-Layer Error Architecture (<code>thiserror</code> v2 vs. <code>anyhow</code> v1):</strong> typed <code>ErrorRustgrep</code> enum in <code>src/lib.rs</code> with <code>#[source]</code> and <code>#[from]</code> (<code>PatronVacio</code>, <code>AbrirArchivo</code>, <code>LeerFlujo</code>, <code>EscribirSalida</code>) for callers and tests matching concrete variants, paired with a minimal 12-line <code>src/main.rs</code> adding human-readable context via <code>.with_context(...)</code> and full numbered causal chains (<code>Caused by: 0: ... 1: ...</code>) on <code>stderr</code>.</li>
+<li><strong><code>O(1)</code> Memory Streaming with <code>BufReader</code> and <code>BufRead</code>:</strong> replacing <code>fs::read_to_string</code> with <code>buscar_en_lector</code>, reusing a single <code>String</code> via <code>buffer.clear()</code> so multi-gigabyte logs stream in constant memory.</li>
+<li><strong>Unified Orchestration (<code>run_with_io</code>):</strong> seamlessly handling piped <code>stdin</code> (when no files are given or <code>-</code> is passed) alongside multi-file search with automatic file-path prefixes and structured <code>-m</code> summaries on <code>stderr</code>.</li>
+<li><strong>Dual-Layer Test Suite &amp; Challenge 053:</strong> fast in-memory tests (<code>Cli::try_parse_from</code>, <code>io::Cursor</code>, <code>Vec&lt;u8&gt;</code>) paired with real end-to-end executions of the compiled binary (<code>CARGO_BIN_EXE_rustgrep</code>). <strong>12/12 passing integration tests</strong>, <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code>, and <strong>0 <code>unsafe</code> blocks</strong>, available in <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep053_rustgrep_produccion_clap_streaming" target="_blank" rel="noopener noreferrer"><code>proyectos/ep053_rustgrep_produccion_clap_streaming/</code></a>.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="singularidad-software-agentes-ia-autoaprendizaje.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">La «Singularidad del Software»: Agentes de IA, Autoaprendizaje y por Qué No Es Einstein</strong><strong class="lang-en" hidden>The &#x27;Software Singularity&#x27;: AI Agents, Self-Learning, and Why It Is Not Einstein</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:curso-rust-ep053-rustgrep-produccion-clap-streaming" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>
