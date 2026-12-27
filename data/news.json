@@ -1,7 +1,109 @@
 {
-  "updatedAt": "2026-12-27T14:10:39Z",
-  "count": 34,
+  "updatedAt": "2026-12-27T16:38:18Z",
+  "count": 35,
   "posts": [
+    {
+      "slug": "trabajar-ia-2027-github-web-personal-portafolio",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T16:40:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/trabajar-ia-2027-github-web-personal-portafolio.webp",
+      "youtube_es": "ksHGblLMXNo",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Cómo Trabajar en Tecnología e IA en 2027: GitHub, Web Personal y Fin de la IA a Escondidas",
+        "summary": "Ya público en YouTube en 4K a 60 fps (23:41, en español): respondemos con honestidad cómo abrirse camino en tecnología e IA en 2027 tras el estrujamiento del nivel junior. Analizamos la doble moral de usar la IA a escondidas (Hollywood, GDC 2025-2026 y «cíborgs secretos»), GitHub como currículum vivo unido a una web personal soberana como La Central, cuatro vías prácticas de portafolio, el caso real en primera persona de casi 20 mods con agentes (~5.000 descargas y colaboración abierta), el océano azul en pymes y profesiones no tecnológicas y una hoja de ruta realista de 90 días.",
+        "tags": [
+          "Inteligencia Artificial",
+          "Trabajo en IA",
+          "GitHub",
+          "Portafolio",
+          "Web Personal",
+          "Modding",
+          "Open Source",
+          "GDC",
+          "Pymes",
+          "EU AI Act",
+          "O'Reilly Learning",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Working in Tech and AI in 2027: GitHub, Personal Websites, and Ending Secret AI",
+        "summary": "Now public on YouTube in 4K at 60 fps (23:41, Spanish narration): a candid roadmap for breaking into tech and AI in 2027 after the entry-level squeeze. We cover the double standard of hiding AI use (Hollywood, GDC 2025-2026, and 'secret cyborgs'), GitHub as a living resume paired with a sovereign personal site like La Central, four practical portfolio tracks, our real-world case study of nearly 20 agent-assisted mods (~5,000 downloads and open collaboration), the blue ocean in SMBs and non-tech professions, and a realistic 90-day plan.",
+        "tags": [
+          "Artificial Intelligence",
+          "AI Careers",
+          "GitHub",
+          "Portfolio",
+          "Personal Website",
+          "Modding",
+          "Open Source",
+          "GDC",
+          "SMBs",
+          "EU AI Act",
+          "O'Reilly Learning",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Guía Completa 4K60 (YouTube ES)",
+          "label_en": "Watch Full 4K60 Guide (YouTube ES)",
+          "url": "https://youtu.be/ksHGblLMXNo",
+          "primary": true
+        },
+        {
+          "label_es": "O'Reilly: AI Engineering (Chip Huyen)",
+          "label_en": "O'Reilly: AI Engineering (Chip Huyen)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098166298/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Fundamentals of Software Engineering (Schutta & Vega)",
+          "label_en": "O'Reilly: Fundamentals of Software Engineering (Schutta & Vega)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098143220/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Managing AI Projects (Runtasewee & González Sánchez)",
+          "label_en": "O'Reilly: Managing AI Projects (Runtasewee & González Sánchez)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341641006/?orm_source=mcp"
+        },
+        {
+          "label_es": "No Starch Press: Practical AI Security (Harriet Farlow)",
+          "label_en": "No Starch Press: Practical AI Security (Harriet Farlow)",
+          "url": "https://learning.oreilly.com/library/view/-/0642572230326/?orm_source=mcp"
+        },
+        {
+          "label_es": "Packt: The Generative AI Career Masterplan (Arsanjani, Labonne et al.)",
+          "label_en": "Packt: The Generative AI Career Masterplan (Arsanjani, Labonne et al.)",
+          "url": "https://learning.oreilly.com/library/view/-/9781806691456/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Evals for AI Engineers (Shankar & Husain)",
+          "label_en": "O'Reilly: Evals for AI Engineers (Shankar & Husain)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341660717/?orm_source=mcp"
+        },
+        {
+          "label_es": "Packt: Forward Deployed AI Engineering (Nasser Ghanemzadeh)",
+          "label_en": "Packt: Forward Deployed AI Engineering (Nasser Ghanemzadeh)",
+          "url": "https://learning.oreilly.com/library/view/-/9781809310163/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: AI Engineering Interviews (Ghashami & Torkamani)",
+          "label_en": "O'Reilly: AI Engineering Interviews (Ghashami & Torkamani)",
+          "url": "https://learning.oreilly.com/library/view/-/9798341623521/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/trabajar-ia-2027-github-web-personal-portafolio.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/ksHGblLMXNo\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>23:41</code>)</a></strong> nuestro nuevo análisis práctico a raíz de una pregunta breve y directa que dejó un espectador en el vídeo anterior: <em>«¿Qué aconsejas para conseguir trabajo en el sector de la IA?»</em>. En diciembre de 2026 repetir la receta clásica (Java rutinario, webs sencillas o pequeños encargos <em>freelance</em>) sería deshonesto, pero las oportunidades reales no han desaparecido: han cambiado de forma y de escaparate.</p>\n<h3>Qué cubrimos paso a paso en esta guía</h3>\n<ul>\n<li>*<em>Honestidad desde el primer segundo (</em>entry-level squeeze<em>):</em><em> contrastamos informes del </em>Stanford AI Index<em>, el MIT y </em>Microsoft Research<em> sobre la contracción de la contratación junior tradicional y el fin de los cursos milagro de </em>prompt engineering*, explicando por qué muchos títulos universitarios y másteres cerrados nacen desfasados antes de graduar a su primera promoción.</li>\n<li><strong>El «Ozempic» de la IA, la encuesta GDC y los «cíborgs secretos»:</strong> analizamos la doble moral de usar herramientas generativas en privado mientras se niegan en público —en Hollywood, en videojuegos (encuestas GDC 2025–2026: uso cotidiano en programación frente a más del <code>60 %</code> de rechazo en arte visible y un <code>55 %</code> percibiendo impacto negativo en 2026) y en empresas (<em>shadow AI</em> / <em>secret cyborgs</em> de <strong>Ethan Mollick</strong>)—. Proponemos darle la vuelta al estigma y convertir el dominio auditable de la IA en una pieza central y honesta del currículum, distinguiendo siempre transparencia técnica de prudencia legal (privacidad de datos y derechos de autor).</li>\n<li>*<em>Del mecanógrafo de sintaxis al juicio técnico (</em>Forward Deployed AI<em>):<strong> explicamos qué buscan hoy los equipos que sí contratan (leer y depurar código ajeno, seguridad y concurrencia, arquitectura mantenible, control de costes y pruebas en producción) y cómo se consolida el perfil pragmático de ingeniería aplicada en terreno, apoyándonos en referencias de </strong>O&#x27;Reilly Learning<strong> y </strong>Packt</em>*.</li>\n<li><strong>GitHub como currículum vivo y el regreso de la web personal soberana:</strong> detallamos la anatomía exacta de un <code>README</code> ganador (problema real y restricciones, decisiones de arquitectura, apartado transparente de flujo con IA y auditoría humana, y pruebas ejecutables en dos minutos) y mostramos por qué recuperar una web personal propia alojada en GitHub Pages —igual que <strong>La Central (<code>videotutoriales.com</code>)</strong>— rompe el molde frente a las redes sociales.</li>\n<li><strong>Cuatro vías reales de portafolio según tu perfil:</strong> servicio web o backend desplegado, juego móvil o aplicación real publicada, asistente de IA privada con modelos abiertos, <code>RAG</code> y batería de evaluación automática, y contribución a proyectos de código abierto.</li>\n<li><strong>Caso práctico real — casi 20 mods con agentes y colaboración abierta:</strong> compartimos con metraje real en <code>4K60</code> cómo pasamos de instalar mods de terceros a publicar en pocos meses casi 20 mods propios en <strong>Fallout 4</strong>, <strong>Cyberpunk 2077</strong> y <strong>Starfield</strong> (cerca de <code>5.000</code> descargas y cientos de interacciones con jugadores y modders), convirtiendo el desarrollo de videojuegos en una escuela exigente de scripts, 3D, rendimiento y empaquetado. Incluimos también un ejemplo real y estrictamente anónimo de cómo trabajar en abierto y sin esconder los agentes genera al instante propuestas genuinas de colaboración entre pares.</li>\n<li><strong>El océano azul fuera del sector tecnológico y hoja de ruta de 90 días:</strong> revisamos la <em>Paradoja de la Adopción</em> en pymes (<code>50–66 %</code> uso superficial frente a menos del <code>5–10 %</code> en flujos fiables), el impacto del Reglamento Europeo de IA (<em>EU AI Act</em>) y los cinco sectores con menos competencia (salud, derecho, contabilidad/finanzas, educación e industria/logística). Cerramos con un plan concreto de 90 días dividido en tres carriles: ya sabes programar, vienes de una profesión no técnica o empiezas desde cero absoluto.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/ksHGblLMXNo\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>23:41</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, backed by verified industry data and O&#x27;Reilly Learning references)</em> is our new practical guide sparked by a short, blunt viewer question on the previous video: <em>&quot;What do you advise for landing a job in AI?&quot;</em> In December 2026, repeating the old playbook (routine Java, simple websites, or basic freelance gigs) would be dishonest—yet real opportunities have not vanished. They have moved to higher judgment and a radically different showcase.</p>\n<h3>What This Guide Breaks Down Step by Step</h3>\n<ul>\n<li><strong>Honesty First (the Entry-Level Squeeze):</strong> reviewing findings from the <em>Stanford AI Index</em>, MIT, and <em>Microsoft Research</em> on the contraction of traditional junior hiring and the collapse of weekend &quot;prompt engineering&quot; miracle courses—plus why rigid degrees often ship outdated before their first cohort graduates.</li>\n<li><strong>The &#x27;Ozempic&#x27; of AI, GDC Data, and &#x27;Secret Cyborgs&#x27;:</strong> examining the hypocrisy of using generative tools behind closed doors while denying them in public—across Hollywood, games (GDC 2025–2026 surveys: everyday internal coding use vs. over <code>60%</code> pushback on player-facing art and <code>55%</code> citing negative industry impact in 2026), and corporate teams (<strong>Ethan Mollick&#x27;s</strong> <em>secret cyborgs</em> / <em>shadow AI</em>). We flip the script: turn auditable mastery of AI into a transparent centerpiece of your resume, clearly separating engineering transparency from legal prudence (client privacy and copyright).</li>\n<li>*<em>From Typing Syntax to Technical Judgment (</em>Forward Deployed AI<em>):</em><em> detailing what hiring teams actually test today—reading and debugging unfamiliar code, security and concurrency, maintainable architecture, cost control, and production test suites—and the rapid rise of pragmatic </em>Forward Deployed AI Engineering*, grounded in verified <strong>O&#x27;Reilly Learning</strong> and <strong>Packt</strong> titles.</li>\n<li><strong>GitHub as a Living Resume and the Return of the Sovereign Personal Website:</strong> breaking down the four-part winning <code>README</code> (real problem and constraints, architectural trade-offs, transparent AI workflow and human audit log, and two-minute reproducible tests) alongside pairing GitHub with a clean static site on GitHub Pages—modeled directly after <strong>La Central (<code>videotutoriales.com</code>)</strong>.</li>\n<li><strong>Four Concrete Portfolio Tracks:</strong> a deployed backend/API service, a published mobile game or real app, a private local-model <code>RAG</code> workflow with automated evaluations, and real open-source contributions.</li>\n<li><strong>Real-World Case Study—Nearly 20 Agent-Assisted Mods and Open Collaboration:</strong> featuring real <code>4K60</code> footage of how we went from installing third-party mods to shipping nearly 20 open mods in a few months across <strong>Fallout 4</strong>, <strong>Cyberpunk 2077</strong>, and <strong>Starfield</strong> (<code>~5,000</code> downloads and hundreds of player and modder interactions)—turning modding into a rigorous training ground in scripting, 3D assets, performance, and packaging. We also share a strictly anonymous real-world example of how publishing openly without hiding agents immediately sparks genuine peer-to-peer collaboration.</li>\n<li><strong>The Blue Ocean Outside Pure Tech and a 90-Day Plan:</strong> examining the SMB <em>Adoption Paradox</em> (<code>50–66%</code> superficial chat usage vs. under <code>5–10%</code> reliable workflows), <em>EU AI Act</em> deployer obligations, and five underserved sectors (healthcare, law, accounting/finance, education, and industry/logistics). We close with a concrete 90-day roadmap tailored to three starting points: existing programmers, non-technical professionals, and complete beginners.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "falso-frenazo-ia-limites-transformers-open-source",
       "date": "2026-12-26",
