@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++) — 0utKast Dispatch</title>
+  <meta name="description" content="Ya publicado en YouTube en 4K a 60 fps (22:43, narración en español) el Episodio 54 del Curso de Rust: arrancamos el bloque de programación idiomática en Rust 2024 frente a las lambdas de C++, analizando cómo rustc convierte cada closure en un struct anónimo verificado en compilación, los 3 modos de captura (&amp;T, &amp;mut T con NLL y move hacia hilos), la captura disjunta de campos en Rust 2024 (ConfigNodo), la jerarquía FnOnce → FnMut → Fn con dos errores reales (E0373 y E0507) y sort_by_key (6 evaluaciones en 3 tareas), despacho estático vs. Box&lt;dyn Fn&gt; vs. puntero fn, y el Desafío Práctico 054: un caché genérico Cacher&lt;F, K, V&gt; zero-clone con HashMap::entry. 12/12 tests en verde en 0.00 s, 0 avisos en cargo clippy y 0 bloques unsafe." />
+  <meta property="og:title" content="Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++)" />
+  <meta property="og:description" content="Ya publicado en YouTube en 4K a 60 fps (22:43, narración en español) el Episodio 54 del Curso de Rust: arrancamos el bloque de programación idiomática en Rust 2024 frente a las lambdas de C++, analizando cómo rustc convierte cada closure en un struct anónimo verificado en compilación, los 3 modos de captura (&amp;T, &amp;mut T con NLL y move hacia hilos), la captura disjunta de campos en Rust 2024 (ConfigNodo), la jerarquía FnOnce → FnMut → Fn con dos errores reales (E0373 y E0507) y sort_by_key (6 evaluaciones en 3 tareas), despacho estático vs. Box&lt;dyn Fn&gt; vs. puntero fn, y el Desafío Práctico 054: un caché genérico Cacher&lt;F, K, V&gt; zero-clone con HashMap::entry. 12/12 tests en verde en 0.00 s, 0 avisos en cargo clippy y 0 bloques unsafe." />
+  <meta property="og:image" content="https://videotutoriales.com/assets/img/curso-rust-ep054-closures-y-captura-entorno.webp" />
+  <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="0utKast Dispatch RSS" href="../feed.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs Index (llms.txt)" href="../llms.txt" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=9e88c80d" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="13" x2="13" y2="13"></line>
+          </svg>
+        </span>
+        <span class="brand-text">0UTKAST <span class="brand-accent">DISPATCH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="../index.html" class="nav-link" data-es="Portada" data-en="Front Page">Portada</a>
+        <a href="../highlights/index.html" class="nav-link" data-es="Destacadas" data-en="Highlights">Destacadas</a>
+        <a href="../community/index.html" class="nav-link" data-es="Comunidad" data-en="Community">Comunidad</a>
+        <a href="../shorts/index.html" class="nav-link" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a>
+        <a href="../games/index.html" class="nav-link" data-es="Juegos" data-en="Games">Juegos</a>
+        <a href="../books/index.html" class="nav-link" data-es="Libros" data-en="Books">Libros</a>
+        <a href="https://videotutoriales.com/comics/" class="nav-link" data-es="Cómics" data-en="Comics">Cómics</a>
+        <a href="https://github.com/0utKast" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../index.html" data-es="← Volver a todas las noticias" data-en="← Back to all dispatches">← Volver a todas las noticias</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span class="cat-badge cat-ia-cursos lang-es">IA &amp; Cursos</span>
+        <span class="cat-badge cat-ia-cursos lang-en" hidden>AI &amp; Courses</span>
+        <time datetime="2026-12-29" data-es="29/12/2026" data-en="Dec 29, 2026">29/12/2026</time>
+      </div>
+
+      <h1 class="article-headline lang-es">Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++)</h1>
+      <h1 class="article-headline lang-en" hidden>Rust Course (Ep. 54): Closures &amp; Environment Capture (Fn, FnMut, FnOnce &amp; move vs. C++)</h1>
+
+      <p class="article-deck lang-es">Ya publicado en YouTube en 4K a 60 fps (22:43, narración en español) el Episodio 54 del Curso de Rust: arrancamos el bloque de programación idiomática en Rust 2024 frente a las lambdas de C++, analizando cómo rustc convierte cada closure en un struct anónimo verificado en compilación, los 3 modos de captura (&amp;T, &amp;mut T con NLL y move hacia hilos), la captura disjunta de campos en Rust 2024 (ConfigNodo), la jerarquía FnOnce → FnMut → Fn con dos errores reales (E0373 y E0507) y sort_by_key (6 evaluaciones en 3 tareas), despacho estático vs. Box&lt;dyn Fn&gt; vs. puntero fn, y el Desafío Práctico 054: un caché genérico Cacher&lt;F, K, V&gt; zero-clone con HashMap::entry. 12/12 tests en verde en 0.00 s, 0 avisos en cargo clippy y 0 bloques unsafe.</p>
+      <p class="article-deck lang-en" hidden>Now live on YouTube in 4K at 60 fps (22:43, Spanish narration with verified Rust 2024 source code on GitHub): Episode 54 kicks off the idiomatic Rust 2024 programming block by contrasting Rust closures with C++ [&amp;] lambdas, examining how rustc lowers each closure into a compiler-verified anonymous struct, the 3 capture modes (&amp;T, &amp;mut T with NLL, and move into threads), Rust 2024 disjoint field capture (ConfigNodo), the FnOnce → FnMut → Fn hierarchy with real E0373 and E0507 compiler diagnostics and sort_by_key (6 evaluations across 3 items), static vs. Box&lt;dyn Fn&gt; vs. fn pointer dispatch, and Challenge 054: a generic zero-clone Cacher&lt;F, K, V&gt; built on HashMap::entry. 12/12 passing tests in 0.00 s, 0 clippy warnings, and 0 unsafe blocks.</p>
+
+      <div class="article-cover">
+        <img src="../assets/img/curso-rust-ep054-closures-y-captura-entorno.webp" alt="Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++)" width="1280" height="720" />
+      </div>
+
+      <div class="article-cta-row lang-es"><a class="btn btn-primary" href="https://youtu.be/-ztMko21SDQ" target="_blank" rel="noopener noreferrer">Ver Episodio 54 en YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Lista completa del Curso de Rust (Ep. 001–054) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep054_closures_y_captura_entorno" target="_blank" rel="noopener noreferrer">Código fuente y Desafío 054 en GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Repositorio Oficial en GitHub (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">NotebookLM del Curso de Rust ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/book/ch13-01-closures.html" target="_blank" rel="noopener noreferrer">Documentación oficial · Closures (TRPL) ↗</a></div>
+      <div class="article-cta-row lang-en" hidden><a class="btn btn-primary" href="https://youtu.be/-ztMko21SDQ" target="_blank" rel="noopener noreferrer">Watch Episode 54 on YouTube (4K60 ES) ↗</a><a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do" target="_blank" rel="noopener noreferrer">Full Rust Course Playlist (Ep. 001–054) ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep054_closures_y_captura_entorno" target="_blank" rel="noopener noreferrer">Episode 54 Source &amp; Challenge on GitHub ↗</a><a class="btn btn-secondary" href="https://github.com/0utKast/curso-rust" target="_blank" rel="noopener noreferrer">Official GitHub Repository (0utKast/curso-rust) ↗</a><a class="btn btn-secondary" href="https://tinyurl.com/enlacerust" target="_blank" rel="noopener noreferrer">Rust Course NotebookLM Companion ↗</a><a class="btn btn-secondary" href="https://doc.rust-lang.org/book/ch13-01-closures.html" target="_blank" rel="noopener noreferrer">Official Rust Book · Closures ↗</a></div>
+
+      <div class="article-body lang-es"><p>Ya está publicado en abierto en <strong><a href="https://youtu.be/-ztMko21SDQ" target="_blank" rel="noopener noreferrer">YouTube en 4K a 60 fps (<code>22:43</code>)</a></strong> el <strong>Episodio 54</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, con el que arrancamos el bloque de programación idiomática bajo <strong>Rust 2024 Edition</strong> entrando a fondo en los <strong>closures y la captura de entorno</strong>, apoyado en un proyecto Cargo verificado en GitHub y un montaje dinámico de 32 planos visuales híbridos (escenas 3D estilo Pixar, viñetas de cómic, <em>split-screen</em> editorial, diagramas técnicos y placas deterministas de código).</p>
+<h3><code>Fn</code>, <code>FnMut</code>, <code>FnOnce</code>, <code>move</code>, despacho y Desafío Práctico 054</h3>
+<ul>
+<li>*<em>Lambdas <code>[&amp;]</code> en C++ frente a </em>structs<em> anónimos en Rust:</em><em> por qué las capturas por referencia en C++ pueden derivar en referencias colgantes en tiempo de ejecución y cómo <code>rustc</code> lo impide transformando cada closure en un </em>struct* anónimo cuyos tiempos de vida se comprueban en compilación, además de la evaluación perezosa con <code>Option::unwrap_or_else</code>.</li>
+<li><strong>Tres modos de captura y captura disjunta de campos:</strong> préstamo inmutable (<code>&amp;T</code>), préstamo mutable (<code>&amp;mut T</code>) con <em>Non-Lexical Lifetimes</em> (NLL) y transferencia de propiedad (<code>move</code>) hacia <code>std::thread::spawn</code>, junto al diagnóstico real <code>error[E0373]</code> cuando una captura sobrevive a su ámbito y la captura precisa de campos disjuntos de <code>ConfigNodo</code> en Rust 2024.</li>
+<li><strong>Jerarquía <code>FnOnce → FnMut → Fn</code> y evidencia real de <code>sort_by_key</code>:</strong> qué contrato impone cada <em>trait</em> según cómo usa las variables capturadas, demostración empírica de por qué <code>slice::sort_by_key</code> exige <code>FnMut</code> (realiza <strong><code>6</code> evaluaciones</strong> para ordenar 3 tareas) y diagnóstico real <code>error[E0507]</code> al intentar mover un <code>String</code> desde el entorno dentro de un <code>FnMut</code>.</li>
+<li><strong>Contraste entre tres formas de despacho:</strong> despacho estático de coste cero (<code>impl Fn</code> y parámetros genéricos monomorfizados), despacho dinámico mediante <code>Box&lt;dyn Fn&gt;</code> con <em>vtable</em> en el <em>heap</em> y puntero a función plano (<code>fn</code>) cuando no existe captura de entorno.</li>
+<li>*<em>Desafío Práctico 054 (<code>Cacher&lt;F, K, V&gt;</code> </em>zero-clone<em>):<strong> implementación genérica de memoización apoyada en <code>HashMap::entry</code>, soporte <code>FnMut</code>, lectura sin clonación (<code>obtener_ref</code>) verificada con un tipo <code>SinClone</code>, métricas e invalidación. </strong>12/12 pruebas de integración en verde en <code>0.00 s</code><strong>, </strong>0 avisos<strong> en <code>cargo clippy --all-targets -- -D warnings</code> y </strong>0 bloques <code>unsafe</code></em>*, todo disponible en <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep054_closures_y_captura_entorno" target="_blank" rel="noopener noreferrer"><code>proyectos/ep054_closures_y_captura_entorno/</code></a>.</li>
+</ul><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/-ztMko21SDQ" title="Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++)" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="article-body lang-en" hidden><p>Now live in open access on <strong><a href="https://youtu.be/-ztMko21SDQ" target="_blank" rel="noopener noreferrer">YouTube in 4K at 60 fps (<code>22:43</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and docs on GitHub)</em> is <strong>Episode 54</strong> of the <strong>Rust Course for C and C++ developers</strong>, launching the idiomatic <strong>Rust 2024 Edition</strong> block with a deep dive into <strong>closures and environment capture</strong>, backed by a verified Cargo project on GitHub and a dynamic 32-beat hybrid visual production (Pixar-style 3D scenes, comic panels, editorial split-screens, architecture diagrams, and deterministic code plates).</p>
+<h3><code>Fn</code>, <code>FnMut</code>, <code>FnOnce</code>, <code>move</code>, Dispatch &amp; Challenge 054</h3>
+<ul>
+<li><strong>C++ <code>[&amp;]</code> Lambdas vs. Rust Anonymous Structs:</strong> why capturing by reference in C++ can silently leave dangling references at runtime, how <code>rustc</code> prevents them by lowering every closure into a compiler-verified anonymous struct, and lazy evaluation via <code>Option::unwrap_or_else</code>.</li>
+<li><strong>Three Capture Modes &amp; Disjoint Field Capture:</strong> immutable borrowing (<code>&amp;T</code>), mutable borrowing (<code>&amp;mut T</code>) with Non-Lexical Lifetimes (NLL), and ownership transfer (<code>move</code>) into <code>std::thread::spawn</code>, paired with a real <code>error[E0373]</code> diagnostic for a capture outliving its scope and Rust 2024 disjoint field capture on <code>ConfigNodo</code>.</li>
+<li><strong><code>FnOnce → FnMut → Fn</code> Hierarchy &amp; Empirical <code>sort_by_key</code> Proof:</strong> the call contract of each closure trait, why <code>slice::sort_by_key</code> requires <code>FnMut</code> (<strong><code>6</code> evaluations</strong> while sorting 3 items), and a real <code>error[E0507]</code> diagnostic when attempting to move a captured <code>String</code> out of an <code>FnMut</code>.</li>
+<li><strong>Three Dispatch Strategies Compared:</strong> zero-cost static dispatch (<code>impl Fn</code> and monomorphized generics), dynamic dispatch via <code>Box&lt;dyn Fn&gt;</code> with a heap-allocated vtable, and plain function pointers (<code>fn</code>) when no environment is captured.</li>
+<li><strong>Challenge 054 (Zero-Clone <code>Cacher&lt;F, K, V&gt;</code>):</strong> generic memoization cache built on <code>HashMap::entry</code>, <code>FnMut</code> support, zero-clone lookups (<code>obtener_ref</code>) verified against a <code>SinClone</code> type, metrics, and cache invalidation. <strong>12/12 passing integration tests in <code>0.00 s</code></strong>, <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code>, and <strong>0 <code>unsafe</code> blocks</strong>, available in <a href="https://github.com/0utKast/curso-rust/tree/main/proyectos/ep054_closures_y_captura_entorno" target="_blank" rel="noopener noreferrer"><code>proyectos/ep054_closures_y_captura_entorno/</code></a>.</li>
+</ul></div>
+    </article>
+
+    <nav class="post-nav" aria-label="Adjacent dispatches">
+      <span></span>
+      <a class="post-nav-card align-right" href="trabajar-ia-2027-github-web-personal-portafolio.html"><span class="post-nav-kicker" data-es="Siguiente →" data-en="Next →">Siguiente →</span><strong class="lang-es">Cómo Trabajar en Tecnología e IA en 2027: GitHub, Web Personal y Fin de la IA a Escondidas</strong><strong class="lang-en" hidden>Working in Tech and AI in 2027: GitHub, Personal Websites, and Ending Secret AI</strong></a>
+    </nav>
+
+    <section class="comments-shell" id="commentsSection" data-page-id="post:curso-rust-ep054-closures-y-captura-entorno" aria-label="Comments"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>0utKast Dispatch · <a href="../index.html">videotutoriales.com</a> · <a href="../dispatches/index.html" data-es="Archivo" data-en="Archive">Archivo</a> · <a href="../highlights/index.html" data-es="Destacadas" data-en="Highlights">Destacadas</a> · <a href="../community/index.html" data-es="Comunidad" data-en="Community">Comunidad</a> · <a href="../shorts/index.html" data-es="Cortos 4K" data-en="4K Shorts">Cortos 4K</a> · <a href="../games/index.html" data-es="Juegos" data-en="Games">Juegos</a> · <a href="../feed.xml">RSS</a> · <a href="../books/index.html" data-es="Libros" data-en="Books">Libros</a> · <a href="https://videotutoriales.com/comics/">0utKast Comics</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const applyTheme = (th) => {
+        document.documentElement.dataset.theme = th;
+        localStorage.setItem("outkast_theme", th);
+      };
+      const applyLang = (lg) => {
+        document.documentElement.lang = lg;
+        localStorage.setItem("outkast_lang", lg);
+        document.querySelectorAll(".lang-es").forEach(el => el.hidden = (lg !== "es"));
+        document.querySelectorAll(".lang-en").forEach(el => el.hidden = (lg !== "en"));
+        document.querySelectorAll("[data-es]").forEach(el => { el.textContent = lg === "es" ? el.dataset.es : el.dataset.en; });
+        document.querySelectorAll(".lang-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lg ? "true" : "false"));
+      };
+      const savedTheme = localStorage.getItem("outkast_theme") || "dark";
+      applyTheme(savedTheme);
+      $("themeToggleBtn")?.addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+      function $(id) { return document.getElementById(id); }
+      const initLang = localStorage.getItem("outkast_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+      applyLang(initLang);
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    })();
+  </script>
+  <script src="../js/community-config.js?v=6a39728c"></script>
+  <script src="../js/comments.js?v=1fd4a765"></script>
+  <script src="../js/webmcp.js?v=8021a14c" data-base="../" defer></script>
+</body>
+</html>

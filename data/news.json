@@ -1,7 +1,90 @@
 {
-  "updatedAt": "2026-12-29T15:35:25Z",
-  "count": 35,
+  "updatedAt": "2026-12-29T17:14:22Z",
+  "count": 36,
   "posts": [
+    {
+      "slug": "curso-rust-ep054-closures-y-captura-entorno",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T17:15:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/curso-rust-ep054-closures-y-captura-entorno.webp",
+      "youtube_es": "-ztMko21SDQ",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++)",
+        "summary": "Ya publicado en YouTube en 4K a 60 fps (22:43, narración en español) el Episodio 54 del Curso de Rust: arrancamos el bloque de programación idiomática en Rust 2024 frente a las lambdas de C++, analizando cómo rustc convierte cada closure en un struct anónimo verificado en compilación, los 3 modos de captura (&T, &mut T con NLL y move hacia hilos), la captura disjunta de campos en Rust 2024 (ConfigNodo), la jerarquía FnOnce → FnMut → Fn con dos errores reales (E0373 y E0507) y sort_by_key (6 evaluaciones en 3 tareas), despacho estático vs. Box<dyn Fn> vs. puntero fn, y el Desafío Práctico 054: un caché genérico Cacher<F, K, V> zero-clone con HashMap::entry. 12/12 tests en verde en 0.00 s, 0 avisos en cargo clippy y 0 bloques unsafe.",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Curso de Rust",
+          "Closures",
+          "FnOnce",
+          "FnMut",
+          "Fn",
+          "C++",
+          "Memoización",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Rust Course (Ep. 54): Closures & Environment Capture (Fn, FnMut, FnOnce & move vs. C++)",
+        "summary": "Now live on YouTube in 4K at 60 fps (22:43, Spanish narration with verified Rust 2024 source code on GitHub): Episode 54 kicks off the idiomatic Rust 2024 programming block by contrasting Rust closures with C++ [&] lambdas, examining how rustc lowers each closure into a compiler-verified anonymous struct, the 3 capture modes (&T, &mut T with NLL, and move into threads), Rust 2024 disjoint field capture (ConfigNodo), the FnOnce → FnMut → Fn hierarchy with real E0373 and E0507 compiler diagnostics and sort_by_key (6 evaluations across 3 items), static vs. Box<dyn Fn> vs. fn pointer dispatch, and Challenge 054: a generic zero-clone Cacher<F, K, V> built on HashMap::entry. 12/12 passing tests in 0.00 s, 0 clippy warnings, and 0 unsafe blocks.",
+        "tags": [
+          "Rust",
+          "Rust 2024",
+          "Rust Course",
+          "Closures",
+          "FnOnce",
+          "FnMut",
+          "Fn",
+          "C++",
+          "Memoization",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Episodio 54 en YouTube (4K60 ES)",
+          "label_en": "Watch Episode 54 on YouTube (4K60 ES)",
+          "url": "https://youtu.be/-ztMko21SDQ",
+          "primary": true
+        },
+        {
+          "label_es": "Lista completa del Curso de Rust (Ep. 001–054)",
+          "label_en": "Full Rust Course Playlist (Ep. 001–054)",
+          "url": "https://www.youtube.com/playlist?list=PLEtcGQaT56cjyWtocSmiJk81Fibbsj1Do"
+        },
+        {
+          "label_es": "Código fuente y Desafío 054 en GitHub",
+          "label_en": "Episode 54 Source & Challenge on GitHub",
+          "url": "https://github.com/0utKast/curso-rust/tree/main/proyectos/ep054_closures_y_captura_entorno"
+        },
+        {
+          "label_es": "Repositorio Oficial en GitHub (0utKast/curso-rust)",
+          "label_en": "Official GitHub Repository (0utKast/curso-rust)",
+          "url": "https://github.com/0utKast/curso-rust"
+        },
+        {
+          "label_es": "NotebookLM del Curso de Rust",
+          "label_en": "Rust Course NotebookLM Companion",
+          "url": "https://tinyurl.com/enlacerust"
+        },
+        {
+          "label_es": "Documentación oficial · Closures (TRPL)",
+          "label_en": "Official Rust Book · Closures",
+          "url": "https://doc.rust-lang.org/book/ch13-01-closures.html"
+        }
+      ],
+      "url": "posts/curso-rust-ep054-closures-y-captura-entorno.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/-ztMko21SDQ\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>22:43</code>)</a></strong> el <strong>Episodio 54</strong> del <strong>Curso de Rust orientado a programadores de C y C++</strong>, con el que arrancamos el bloque de programación idiomática bajo <strong>Rust 2024 Edition</strong> entrando a fondo en los <strong>closures y la captura de entorno</strong>, apoyado en un proyecto Cargo verificado en GitHub y un montaje dinámico de 32 planos visuales híbridos (escenas 3D estilo Pixar, viñetas de cómic, <em>split-screen</em> editorial, diagramas técnicos y placas deterministas de código).</p>\n<h3><code>Fn</code>, <code>FnMut</code>, <code>FnOnce</code>, <code>move</code>, despacho y Desafío Práctico 054</h3>\n<ul>\n<li>*<em>Lambdas <code>[&amp;]</code> en C++ frente a </em>structs<em> anónimos en Rust:</em><em> por qué las capturas por referencia en C++ pueden derivar en referencias colgantes en tiempo de ejecución y cómo <code>rustc</code> lo impide transformando cada closure en un </em>struct* anónimo cuyos tiempos de vida se comprueban en compilación, además de la evaluación perezosa con <code>Option::unwrap_or_else</code>.</li>\n<li><strong>Tres modos de captura y captura disjunta de campos:</strong> préstamo inmutable (<code>&amp;T</code>), préstamo mutable (<code>&amp;mut T</code>) con <em>Non-Lexical Lifetimes</em> (NLL) y transferencia de propiedad (<code>move</code>) hacia <code>std::thread::spawn</code>, junto al diagnóstico real <code>error[E0373]</code> cuando una captura sobrevive a su ámbito y la captura precisa de campos disjuntos de <code>ConfigNodo</code> en Rust 2024.</li>\n<li><strong>Jerarquía <code>FnOnce → FnMut → Fn</code> y evidencia real de <code>sort_by_key</code>:</strong> qué contrato impone cada <em>trait</em> según cómo usa las variables capturadas, demostración empírica de por qué <code>slice::sort_by_key</code> exige <code>FnMut</code> (realiza <strong><code>6</code> evaluaciones</strong> para ordenar 3 tareas) y diagnóstico real <code>error[E0507]</code> al intentar mover un <code>String</code> desde el entorno dentro de un <code>FnMut</code>.</li>\n<li><strong>Contraste entre tres formas de despacho:</strong> despacho estático de coste cero (<code>impl Fn</code> y parámetros genéricos monomorfizados), despacho dinámico mediante <code>Box&lt;dyn Fn&gt;</code> con <em>vtable</em> en el <em>heap</em> y puntero a función plano (<code>fn</code>) cuando no existe captura de entorno.</li>\n<li>*<em>Desafío Práctico 054 (<code>Cacher&lt;F, K, V&gt;</code> </em>zero-clone<em>):<strong> implementación genérica de memoización apoyada en <code>HashMap::entry</code>, soporte <code>FnMut</code>, lectura sin clonación (<code>obtener_ref</code>) verificada con un tipo <code>SinClone</code>, métricas e invalidación. </strong>12/12 pruebas de integración en verde en <code>0.00 s</code><strong>, </strong>0 avisos<strong> en <code>cargo clippy --all-targets -- -D warnings</code> y </strong>0 bloques <code>unsafe</code></em>*, todo disponible en <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep054_closures_y_captura_entorno\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep054_closures_y_captura_entorno/</code></a>.</li>\n</ul>",
+      "body_en_html": "<p>Now live in open access on <strong><a href=\"https://youtu.be/-ztMko21SDQ\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>22:43</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, with verified Rust 2024 source code and docs on GitHub)</em> is <strong>Episode 54</strong> of the <strong>Rust Course for C and C++ developers</strong>, launching the idiomatic <strong>Rust 2024 Edition</strong> block with a deep dive into <strong>closures and environment capture</strong>, backed by a verified Cargo project on GitHub and a dynamic 32-beat hybrid visual production (Pixar-style 3D scenes, comic panels, editorial split-screens, architecture diagrams, and deterministic code plates).</p>\n<h3><code>Fn</code>, <code>FnMut</code>, <code>FnOnce</code>, <code>move</code>, Dispatch &amp; Challenge 054</h3>\n<ul>\n<li><strong>C++ <code>[&amp;]</code> Lambdas vs. Rust Anonymous Structs:</strong> why capturing by reference in C++ can silently leave dangling references at runtime, how <code>rustc</code> prevents them by lowering every closure into a compiler-verified anonymous struct, and lazy evaluation via <code>Option::unwrap_or_else</code>.</li>\n<li><strong>Three Capture Modes &amp; Disjoint Field Capture:</strong> immutable borrowing (<code>&amp;T</code>), mutable borrowing (<code>&amp;mut T</code>) with Non-Lexical Lifetimes (NLL), and ownership transfer (<code>move</code>) into <code>std::thread::spawn</code>, paired with a real <code>error[E0373]</code> diagnostic for a capture outliving its scope and Rust 2024 disjoint field capture on <code>ConfigNodo</code>.</li>\n<li><strong><code>FnOnce → FnMut → Fn</code> Hierarchy &amp; Empirical <code>sort_by_key</code> Proof:</strong> the call contract of each closure trait, why <code>slice::sort_by_key</code> requires <code>FnMut</code> (<strong><code>6</code> evaluations</strong> while sorting 3 items), and a real <code>error[E0507]</code> diagnostic when attempting to move a captured <code>String</code> out of an <code>FnMut</code>.</li>\n<li><strong>Three Dispatch Strategies Compared:</strong> zero-cost static dispatch (<code>impl Fn</code> and monomorphized generics), dynamic dispatch via <code>Box&lt;dyn Fn&gt;</code> with a heap-allocated vtable, and plain function pointers (<code>fn</code>) when no environment is captured.</li>\n<li><strong>Challenge 054 (Zero-Clone <code>Cacher&lt;F, K, V&gt;</code>):</strong> generic memoization cache built on <code>HashMap::entry</code>, <code>FnMut</code> support, zero-clone lookups (<code>obtener_ref</code>) verified against a <code>SinClone</code> type, metrics, and cache invalidation. <strong>12/12 passing integration tests in <code>0.00 s</code></strong>, <strong>0 warnings</strong> under <code>cargo clippy --all-targets -- -D warnings</code>, and <strong>0 <code>unsafe</code> blocks</strong>, available in <a href=\"https://github.com/0utKast/curso-rust/tree/main/proyectos/ep054_closures_y_captura_entorno\" target=\"_blank\" rel=\"noopener noreferrer\"><code>proyectos/ep054_closures_y_captura_entorno/</code></a>.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "trabajar-ia-2027-github-web-personal-portafolio",
       "date": "2026-12-27",

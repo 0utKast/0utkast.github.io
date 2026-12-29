@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++)</title>
+      <link>https://videotutoriales.com/posts/curso-rust-ep054-closures-y-captura-entorno.html</link>
+      <guid>https://videotutoriales.com/posts/curso-rust-ep054-closures-y-captura-entorno.html</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:00 +0000</pubDate>
+      <description>Ya publicado en YouTube en 4K a 60 fps (22:43, narración en español) el Episodio 54 del Curso de Rust: arrancamos el bloque de programación idiomática en Rust 2024 frente a las lambdas de C++, analizando cómo rustc convierte cada closure en un struct anónimo verificado en compilación, los 3 modos de captura (&amp;T, &amp;mut T con NLL y move hacia hilos), la captura disjunta de campos en Rust 2024 (ConfigNodo), la jerarquía FnOnce → FnMut → Fn con dos errores reales (E0373 y E0507) y sort_by_key (6 evaluaciones en 3 tareas), despacho estático vs. Box&lt;dyn Fn&gt; vs. puntero fn, y el Desafío Práctico 054: un caché genérico Cacher&lt;F, K, V&gt; zero-clone con HashMap::entry. 12/12 tests en verde en 0.00 s, 0 avisos en cargo clippy y 0 bloques unsafe.</description>
+    </item>
+    <item>
       <title>Cómo Trabajar en Tecnología e IA en 2027: GitHub, Web Personal y Fin de la IA a Escondidas</title>
       <link>https://videotutoriales.com/posts/trabajar-ia-2027-github-web-personal-portafolio.html</link>
       <guid>https://videotutoriales.com/posts/trabajar-ia-2027-github-web-personal-portafolio.html</guid>
