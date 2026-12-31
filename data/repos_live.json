@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-31T10:05:25Z",
+  "updatedAt": "2026-12-31T10:12:30Z",
   "count": 29,
   "repos": [
+    {
+      "name": "place-de-valois-3d-blender-agents",
+      "url": "https://github.com/0utKast/place-de-valois-3d-blender-agents",
+      "homepage": "https://videotutoriales.com/place-de-valois-3d-blender-agents/",
+      "description": "Modular 3D reconstruction of Place de Valois (Paris) in Blender 5.3 with AI agents - 4K60 Cycles OptiX cinematic + game-ready glTF/FBX + live Three.js viewer",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-31",
+      "topics": [
+        "3d",
+        "ai-agents",
+        "blender",
+        "fbx",
+        "gltf",
+        "openstreetmap",
+        "paris",
+        "procedural-generation",
+        "threejs"
+      ]
+    },
     {
       "name": "fallout4-piper-ai-companion",
       "url": "https://github.com/0utKast/fallout4-piper-ai-companion",
@@ -394,16 +414,6 @@
       "language": "Python",
       "stars": 2,
       "pushedAt": "2026-10-06",
-      "topics": []
-    },
-    {
-      "name": "vaultclip-ai-extension",
-      "url": "https://github.com/0utKast/vaultclip-ai-extension",
-      "homepage": "",
-      "description": "Chrome Extension (Manifest V3) for Local AI Web Clipping, Entity Linking & Obsidian Vault Knowledge Management via File System Access API",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-09-12",
       "topics": []
     }
   ]
