@@ -1,7 +1,94 @@
 {
-  "updatedAt": "2026-12-30T14:51:34Z",
-  "count": 36,
+  "updatedAt": "2026-12-31T10:05:10Z",
+  "count": 37,
   "posts": [
+    {
+      "slug": "place-de-valois-3d-blender-agentes",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T10:05:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/place-de-valois-3d-blender-agentes.webp",
+      "youtube_es": "84NEzS02cZ0",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Reconstruimos la Place de Valois (París) en 3D con Agentes IA y Blender 5.3 — Cinemática 4K y Game-Ready",
+        "summary": "Ya público en YouTube en 4K a 60 fps (12:02, en español): inspirados en la reconstrucción del despacho de Alan Turing (1936) en Google Antigravity, recreamos en 3D la Place de Valois de París partiendo del catastro real de OpenStreetMap y fotografías contrastadas con licencias limpias. Mostramos con recorridos reales en Cycles OptiX (día, hora azul, dron y wireframe→clay) cómo pasar de semanas a menos de una hora sin perder el control sobre cada malla, junto a la exportación game-ready (glTF .glb, catálogo modular FBX y visor Three.js interactivo) con un 90,6 % de ahorro en geometría.",
+        "tags": [
+          "Blender 5.3",
+          "Agentes IA",
+          "Inteligencia Artificial",
+          "Place de Valois",
+          "París 3D",
+          "Cycles OptiX",
+          "OpenStreetMap",
+          "glTF",
+          "FBX",
+          "Desarrollo de Videojuegos",
+          "O'Reilly Learning",
+          "Videotutorial 4K60"
+        ]
+      },
+      "en": {
+        "title": "Rebuilding Place de Valois (Paris) in 3D with AI Agents and Blender 5.3 — 4K Cinematic and Game-Ready",
+        "summary": "Now public on YouTube in 4K at 60 fps (12:02, Spanish narration): inspired by Google Antigravity's 3D reconstruction of Alan Turing's 1936 study, we rebuilt Paris's Place de Valois from real OpenStreetMap cadastral footprints and license-verified reference photos. Real Cycles OptiX walkthroughs (day, blue hour, drone, and wireframe-to-clay) show how agent-assisted workflows compress weeks into under an hour without giving up control over a single mesh, paired with a game-ready export (glTF .glb, modular FBX kit, and interactive Three.js viewer) achieving 90.6% geometry savings.",
+        "tags": [
+          "Blender 5.3",
+          "AI Agents",
+          "Artificial Intelligence",
+          "Place de Valois",
+          "Paris 3D",
+          "Cycles OptiX",
+          "OpenStreetMap",
+          "glTF",
+          "FBX",
+          "Game Development",
+          "O'Reilly Learning",
+          "4K60 Video Tutorial"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Vídeo Completo 4K60 (YouTube ES)",
+          "label_en": "Watch Full 4K60 Video (YouTube ES)",
+          "url": "https://youtu.be/84NEzS02cZ0",
+          "primary": true
+        },
+        {
+          "label_es": "Artículo original: Google Antigravity (Varun Mohan)",
+          "label_en": "Original post: Google Antigravity (Varun Mohan)",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+        },
+        {
+          "label_es": "Vídeo original: Despacho de Alan Turing 1936 (YouTube)",
+          "label_en": "Original video: Alan Turing 1936 study (YouTube)",
+          "url": "https://www.youtube.com/watch?v=KgLLa4WhMSo"
+        },
+        {
+          "label_es": "Apress / O'Reilly: Creative AI (Tom Green y Scott Fegette, 2026)",
+          "label_en": "Apress / O'Reilly: Creative AI (Tom Green & Scott Fegette, 2026)",
+          "url": "https://learning.oreilly.com/library/view/-/9798868833328/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: 3D Data Science with Python (Florent Poux, 2025)",
+          "label_en": "O'Reilly: 3D Data Science with Python (Florent Poux, 2025)",
+          "url": "https://learning.oreilly.com/library/view/-/9781098161323/?orm_source=mcp"
+        },
+        {
+          "label_es": "Apress / O'Reilly: Procedural Content Generation for Games (Isabel Lupiani, 2025)",
+          "label_en": "Apress / O'Reilly: Procedural Content Generation for Games (Isabel Lupiani, 2025)",
+          "url": "https://learning.oreilly.com/library/view/-/9798868817878/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/place-de-valois-3d-blender-agentes.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/84NEzS02cZ0\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K a 60 fps (<code>12:02</code>)</a></strong> nuestro nuevo proyecto práctico de creación de entornos 3D con agentes de inteligencia artificial y <strong>Blender 5.3</strong>. La idea nació al leer el artículo de <strong>Google Antigravity</strong> sobre la reconstrucción del despacho de <strong>Alan Turing (1936)</strong> mientras otros agentes terminaban de renderizar en 4K el largometraje animado de <em>El Principito</em>: quisimos probar ese mismo flujo en un espacio urbano real, actual y abierto-cerrado de París —la <strong>Place de Valois</strong> (<em>1er arrondissement</em>)— y llevarlo directamente hasta una doble salida de producción.</p>\n<h3>Qué mostramos paso a paso en este proyecto</h3>\n<ul>\n<li><strong>Artesanía 3D con control humano total:</strong> después de décadas trabajando con Blender y Unreal Engine, comprobar cómo cientos de mallas y polígonos encajan como la mecánica interna de un reloj de pulsera —pasando de días o semanas a menos de una hora— cambia la escala de producción sin restar ni un ápice de control al creador, que puede inspeccionar y ajustar cualquier pieza, material o brillo en cualquier momento.</li>\n<li><strong>Datos reales y licencias estrictas:</strong> partimos de la planta catastral real de <strong>OpenStreetMap</strong> (<code>1.200,6 m²</code>, caja <code>43,56 × 58,0 m</code>, rotación de alineación ortogonal <code>20,77°</code>) y reunimos dos conjuntos de referencia separados con rigor por licencias: <code>27</code> fotografías Creative Commons de <strong>Wikimedia Commons</strong> (autores: <code>Chabe01</code>, <code>Thomon</code>, <code>Fabio Gargano</code>, <code>Racinaire</code>, <code>Wikimedia Commons / Mu</code>, <code>Mbzt</code> y <code>Be mathilde</code>, con atribución íntegra) y <code>16</code> fotogramas curados para contrastar proporciones y mobiliario real.</li>\n<li><strong>Texturas PBR, rotulación determinista e instanciación Python:</strong> generamos por código mapas PBR <code>2048×2048</code> (piedra tallada, zócalo almohadillado, adoquín parisino, cubierta de zinc, bronce patinado y roble), rotulación determinista (<em>Le Bistrot Valois</em>, <em>Galerie Patrick Fourtin</em>, <em>Café 52</em>, <em>Grand Hôtel du Palais Royal</em> y placa <em>1 Place de Valois</em>) y una escena modular en Python (<code>bpy</code>) con <strong><code>400</code> objetos malla compartiendo <code>30</code> mallas únicas (<code>13,33×</code>)</strong>: <code>134.438</code> triángulos instanciados en escena frente a solo <code>12.686</code> únicos en memoria (<strong><code>90,6 %</code> de ahorro</strong>).</li>\n<li><strong>Bucle visual de verificación y correcciones:</strong> en lugar de dar por bueno el primer script, inspeccionamos las vistas renderizadas y corregimos <code>9</code> defectos reales (arco del <em>Passage Vérité</em>, encuentros de fachada, proporciones de la escultura de Ousmane Sow, cristalería de la galería, vegetación, <em>z-fighting</em> en <em>Palais-Royal</em>, encuadre aéreo, rotulación y exposición).</li>\n<li>*<em>Doble salida verificada (cinemática 4K60 y </em>game-ready<em>):<strong> recorremos la propia plaza reconstruida en </strong>Cycles OptiX</em><em> (<code>RTX 5070 Ti</code>, optimizado de <code>15,5</code> a <code>0,40–1,38 s/fotograma</code> con </em>denoiser<em> OptiX GPU y <code>use_persistent_data</code>) mediante paseos peatonales de día, hora azul nocturna, vuelo de dron y órbita </em>wireframe → clay*, junto a la exportación lista para motores de juego: <code>place_de_valois_scene.glb</code> (<code>16,98 MB</code>), catálogo modular de <code>20</code> piezas en <code>FBX</code> (<code>13,84 MB</code>), escultura protagonista de <code>4.984</code> triángulos y visor web interactivo <strong>Three.js</strong> con cambio en vivo entre modo Día y Noche.</li>\n<li><strong>Base bibliográfica y créditos:</strong> el planteamiento técnico se apoya en títulos verificados de <strong>O&#x27;Reilly Learning / Apress</strong> (<em>Creative AI</em> de Tom Green y Scott Fegette, <em>3D Data Science with Python</em> de Florent Poux y <em>Procedural Content Generation for Games</em> de Isabel Lupiani). Datos cartográficos © contribuidores de OpenStreetMap.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/84NEzS02cZ0\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K at 60 fps (<code>12:02</code>)</a></strong> <em>(Spanish narration)</em> is our new hands-on project on building real-world 3D environments using AI agents and <strong>Blender 5.3</strong>. The experiment was sparked by <strong>Google Antigravity&#x27;s</strong> post on reconstructing <strong>Alan Turing&#x27;s 1936 study</strong>, read while other agents were wrapping up a 4K animated feature of <em>The Little Prince</em>. We applied that workflow to a real, contemporary, semi-enclosed Parisian square—<strong>Place de Valois</strong> (<em>1st arrondissement</em>)—and pushed it all the way to a dual production deliverable.</p>\n<h3>What This Project Breaks Down Step by Step</h3>\n<ul>\n<li><strong>3D Craftsmanship with Full Human Control:</strong> after decades working in Blender and Unreal Engine, watching hundreds of meshes and polygons lock together like the inner gears of a wristwatch—moving from days or weeks down to under an hour—transforms production scale while keeping every single mesh, material, and reflection completely inspectable and editable by the creator.</li>\n<li><strong>Real Data and Strict Licensing Hygiene:</strong> built from the real <strong>OpenStreetMap</strong> cadastral footprint (<code>1,200.6 m²</code>, <code>43.56 × 58.0 m</code> bounding box, rotated <code>20.77°</code> for orthogonal wall alignment) and two strictly separated reference sets: <code>27</code> Creative Commons photographs from <strong>Wikimedia Commons</strong> (credited to <code>Chabe01</code>, <code>Thomon</code>, <code>Fabio Gargano</code>, <code>Racinaire</code>, <code>Wikimedia Commons / Mu</code>, <code>Mbzt</code>, and <code>Be mathilde</code>) plus <code>16</code> curated frames used to cross-check real proportions and street furniture.</li>\n<li><strong>Procedural PBR Textures, Deterministic Signage, and Python Instancing:</strong> <code>2048×2048</code> PBR maps generated in code (cut limestone, rusticated stone, Parisian cobblestones, zinc roofing, patinated bronze, and oak doors), deterministic signage (<em>Le Bistrot Valois</em>, <em>Galerie Patrick Fourtin</em>, <em>Café 52</em>, <em>Grand Hôtel du Palais Royal</em>, and the <em>1 Place de Valois</em> plaque), and a modular Python (<code>bpy</code>) scene featuring <strong><code>400</code> mesh objects sharing <code>30</code> unique meshes (<code>13.33×</code>)</strong>: <code>134,438</code> instanced triangles in-scene versus just <code>12,686</code> unique triangles in memory (<strong><code>90.6%</code> geometry savings</strong>).</li>\n<li><strong>Visual Verification Loop:</strong> rather than stopping at a single generation pass, we visually audited renders across multiple cameras and fixed <code>9</code> real geometry, framing, and shading defects (<em>Passage Vérité</em> arch clearance, wall seam, bronze sculpture proportions, gallery glass, foliage facets, <em>Palais-Royal</em> z-fighting, aerial camera placement, signage, and clay exposure).</li>\n<li><strong>Dual Verified Output (4K60 Cinematic + Game-Ready):</strong> real walkthroughs of our reconstructed square rendered in <strong>Cycles OptiX</strong> (<code>RTX 5070 Ti</code>, tuned from <code>15.5</code> down to <code>0.40–1.38 s/frame</code> via GPU OptiX denoiser and persistent data)—daylight pedestrian walks, blue-hour night stroll, ascending drone reveal, and a moving <em>wireframe-to-clay</em> orbit—paired with game-engine deliverables: <code>place_de_valois_scene.glb</code> (<code>16.98 MB</code>), a <code>20</code>-piece modular <code>FBX</code> catalog (<code>13.84 MB</code>), a <code>4,984</code>-triangle hero sculpture, and an interactive <strong>Three.js</strong> web viewer with live Day/Night switching.</li>\n<li><strong>Verified References &amp; Attributions:</strong> grounded in <strong>O&#x27;Reilly Learning / Apress</strong> titles (<em>Creative AI</em> by Tom Green &amp; Scott Fegette, <em>3D Data Science with Python</em> by Florent Poux, and <em>Procedural Content Generation for Games</em> by Isabel Lupiani). Map geometry © OpenStreetMap contributors.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "curso-rust-ep054-closures-y-captura-entorno",
       "date": "2026-12-29",

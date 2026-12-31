@@ -7,6 +7,13 @@
     <description>Canal dinámico de lanzamientos, mods, novelas gráficas, cortos 4K y cursos IA de 0utKast.</description>
     <language>es-es</language>
     <item>
+      <title>Reconstruimos la Place de Valois (París) en 3D con Agentes IA y Blender 5.3 — Cinemática 4K y Game-Ready</title>
+      <link>https://videotutoriales.com/posts/place-de-valois-3d-blender-agentes.html</link>
+      <guid>https://videotutoriales.com/posts/place-de-valois-3d-blender-agentes.html</guid>
+      <pubDate>Thu, 31 Dec 2026 10:05:00 +0000</pubDate>
+      <description>Ya público en YouTube en 4K a 60 fps (12:02, en español): inspirados en la reconstrucción del despacho de Alan Turing (1936) en Google Antigravity, recreamos en 3D la Place de Valois de París partiendo del catastro real de OpenStreetMap y fotografías contrastadas con licencias limpias. Mostramos con recorridos reales en Cycles OptiX (día, hora azul, dron y wireframe→clay) cómo pasar de semanas a menos de una hora sin perder el control sobre cada malla, junto a la exportación game-ready (glTF .glb, catálogo modular FBX y visor Three.js interactivo) con un 90,6 % de ahorro en geometría.</description>
+    </item>
+    <item>
       <title>Curso de Rust (Ep. 54): Closures y Captura de Entorno (Fn, FnMut, FnOnce y move frente a C++)</title>
       <link>https://videotutoriales.com/posts/curso-rust-ep054-closures-y-captura-entorno.html</link>
       <guid>https://videotutoriales.com/posts/curso-rust-ep054-closures-y-captura-entorno.html</guid>
