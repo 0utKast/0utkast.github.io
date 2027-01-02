@@ -1,7 +1,102 @@
 {
-  "updatedAt": "2027-01-02T07:36:02Z",
-  "count": 39,
+  "updatedAt": "2027-01-02T12:30:27Z",
+  "count": 40,
   "posts": [
+    {
+      "slug": "stay-hungry-stay-foolish-stewart-brand-steve-jobs-divergencia",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T12:30:00Z",
+      "category": "ia-cursos",
+      "featured": true,
+      "image": "assets/img/stay-hungry-stay-foolish-divergencia.webp",
+      "youtube_es": "21uCzl33y5M",
+      "youtube_en": null,
+      "youtube_trailer": null,
+      "es": {
+        "title": "Stay Hungry, Stay Foolish: Stewart Brand, Steve Jobs y la Divergencia en la Era de la IA",
+        "summary": "Ya público en YouTube en 4K (19:15, en español): a raíz del fallecimiento de Stewart Brand el 1 de enero de 2027 a los 88 años en Petaluma (California), recorremos el origen real de «Stay hungry. Stay foolish.» —la contraportada del Whole Earth Epilog (octubre de 1974)— y su eco en el discurso de Steve Jobs en Stanford (2005). Un ensayo visual sobre la divergencia como motor eterno de la creación humana frente a la convergencia hacia la media estadística de los modelos de inteligencia artificial en 2027.",
+        "tags": [
+          "Stewart Brand",
+          "Steve Jobs",
+          "Stay Hungry Stay Foolish",
+          "Whole Earth Catalog",
+          "Creatividad",
+          "Pensamiento Divergente",
+          "Inteligencia Artificial",
+          "Historia de la Informática",
+          "Long Now Foundation",
+          "O'Reilly Learning",
+          "Ensayo 4K"
+        ]
+      },
+      "en": {
+        "title": "Stay Hungry, Stay Foolish: Stewart Brand, Steve Jobs, and Divergence in the Age of AI",
+        "summary": "Now public on YouTube in 4K (19:15, Spanish narration): following the passing of Stewart Brand on January 1, 2027, at age 88 in Petaluma, California, we trace the true origin of 'Stay hungry. Stay foolish.'—the back cover of the Whole Earth Epilog (October 1974)—and its echo in Steve Jobs's 2005 Stanford commencement address. A visual essay on divergence as the timeless engine of human creativity against the statistical mean convergence of AI models in 2027.",
+        "tags": [
+          "Stewart Brand",
+          "Steve Jobs",
+          "Stay Hungry Stay Foolish",
+          "Whole Earth Catalog",
+          "Creativity",
+          "Divergent Thinking",
+          "Artificial Intelligence",
+          "Computing History",
+          "Long Now Foundation",
+          "O'Reilly Learning",
+          "4K Essay"
+        ]
+      },
+      "links": [
+        {
+          "label_es": "Ver Ensayo Completo 4K (YouTube ES)",
+          "label_en": "Watch Full 4K Essay (YouTube ES)",
+          "url": "https://youtu.be/21uCzl33y5M",
+          "primary": true
+        },
+        {
+          "label_es": "O'Reilly: An Introduction to Critical Thinking and Creativity (Joe Y. F. Lau)",
+          "label_en": "O'Reilly: An Introduction to Critical Thinking and Creativity (Joe Y. F. Lau)",
+          "url": "https://learning.oreilly.com/library/view/-/9780470195093/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: The Medici Effect (Johansson & Amabile)",
+          "label_en": "O'Reilly: The Medici Effect (Johansson & Amabile)",
+          "url": "https://learning.oreilly.com/library/view/-/9781633692954/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Hackers (Steven Levy)",
+          "label_en": "O'Reilly: Hackers (Steven Levy)",
+          "url": "https://learning.oreilly.com/library/view/-/9781449390259/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Hacker Culture and the New Rules of Innovation (Tim Rayner)",
+          "label_en": "O'Reilly: Hacker Culture and the New Rules of Innovation (Tim Rayner)",
+          "url": "https://learning.oreilly.com/library/view/-/9781351595742/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: The Generalist Advantage (Mansoor Soomro)",
+          "label_en": "O'Reilly: The Generalist Advantage (Mansoor Soomro)",
+          "url": "https://learning.oreilly.com/library/view/-/9781394276400/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: The Innovation Secrets of Steve Jobs (Carmine Gallo)",
+          "label_en": "O'Reilly: The Innovation Secrets of Steve Jobs (Carmine Gallo)",
+          "url": "https://learning.oreilly.com/library/view/-/9780071748742/?orm_source=mcp"
+        },
+        {
+          "label_es": "O'Reilly: Creative AI (Tom Green & Scott Fegette)",
+          "label_en": "O'Reilly: Creative AI (Tom Green & Scott Fegette)",
+          "url": "https://learning.oreilly.com/library/view/-/9798868833328/?orm_source=mcp"
+        }
+      ],
+      "url": "posts/stay-hungry-stay-foolish-stewart-brand-steve-jobs-divergencia.html",
+      "body_es_html": "<p>Ya está publicado en abierto en <strong><a href=\"https://youtu.be/21uCzl33y5M\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube en 4K UHD (<code>19:15</code>)</a></strong> nuestro nuevo ensayo audiovisual, nacido al conocerse el fallecimiento de <strong>Stewart Brand</strong> el <strong>1 de enero de 2027</strong> a los 88 años en Petaluma (California). Frente a la lectura superficial de <em>«Stay hungry. Stay foolish.»</em> como un simple eslogan motivacional, este recorrido demuestra que esas cuatro palabras condensan la fórmula operativa de la <strong>divergencia humana</strong>: una ley universal que atraviesa la evolución, el Renacimiento, la historia de la informática personal y nuestro presente frente a la inteligencia artificial.</p>\n<h3>Qué exploramos paso a paso en este ensayo</h3>\n<ul>\n<li><strong>Una carretera al amanecer (<code>1974 -&gt; 2005 -&gt; 2027</code>):</strong> situamos el origen real de la cita en la contraportada del <em>Whole Earth Epilog</em> (octubre de 1974), bajo una fotografía en blanco y negro de una carretera rural californiana, y recordamos cómo <strong>Steve Jobs</strong> la recogió treinta y un años después al cerrar el discurso que pronunció como invitado en la ceremonia de graduación de Stanford el 12 de junio de 2005 —un acto en el que bromeó al empezar diciendo que era lo más cerca que había estado nunca de una graduación universitaria, pues jamás llegó a graduarse—.</li>\n<li><strong>La divergencia como ley universal de la creación:</strong> del péndulo biológico entre mutación y selección natural a la distinción psicológica de <strong>J. P. Guilford</strong> (1950) —fluidez, flexibilidad y originalidad— expuesta por <strong>Joe Y. F. Lau</strong>, y al <strong>efecto Médici</strong> de <strong>Frans Johansson y Teresa Amabile</strong>, explicando por qué <em>Stay hungry</em> equivale a amplitud exploratoria y <em>Stay foolish</em> al coraje de formular preguntas ingenuas fuera de la ortodoxia.</li>\n<li><strong>Stewart Brand, el biólogo detrás de la cámara de la informática:</strong> repasamos tres gestos decisivos de divergencia radical: las chapas de 25 centavos de febrero de 1966 preguntando por una fotografía de la Tierra entera, el <em>Whole Earth Catalog</em> (<em>«Access to Tools»</em>, 1968; <em>National Book Award</em> 1972) junto a su papel operando una cámara en la <em>Madre de todas las Demos</em> de <strong>Douglas Engelbart</strong> (9 de diciembre de 1968), la primera Conferencia de Hackers (1984) y la cofundación de <strong>The WELL</strong> (1985).</li>\n<li><strong>Steve Jobs y la convergencia estética obsesiva:</strong> analizamos el espejo complementario entre ambas figuras. Mientras Brand abría claros en el bosque y repartía herramientas comunitarias, Jobs acumuló puntos aparentemente inútiles —las clases libres de caligrafía en <em>Reed College</em>— para convertirlos diez años después en la tipografía proporcional del <em>Macintosh</em>, aplicando un rigor implacable para dar forma y permanencia a la divergencia.</li>\n<li><strong>El contrapeso maduro — milenios y mantenimiento:</strong> cerramos el arco vital de Brand con <strong>The Long Now Foundation</strong> (1996, pensamiento a escala de 10.000 años) y <em>Maintenance: Of Everything, Part One</em> (Stripe Press, enero de 2026), completando la ecuación duradera de toda creación: <strong>Divergencia + Convergencia + Mantenimiento</strong>.</li>\n<li><strong>El espejo de 2027 frente a la media estadística de la IA:</strong> explicamos por qué los modelos generativos son máquinas prodigiosas de convergencia hacia la media estadística y qué riesgo conlleva la homogeneización silenciosa. Apoyándonos en <strong>Tom Green y Scott Fegette</strong> (<em>Creative AI</em>), defendemos usar la IA como el nuevo <em>Access to Tools</em> sin renunciar al cruce interdisciplinar ni al criterio humano.</li>\n</ul>",
+      "body_en_html": "<p>Now public on <strong><a href=\"https://youtu.be/21uCzl33y5M\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube in 4K UHD (<code>19:15</code>)</a></strong> <em>(narrated in <strong>Spanish</strong>, grounded in verified historical records and O&#x27;Reilly Learning references)</em> is our new visual essay prompted by the passing of <strong>Stewart Brand</strong> on <strong>January 1, 2027</strong>, at age 88 in Petaluma, California. Moving past the cliché of <em>&quot;Stay hungry. Stay foolish.&quot;</em> as a motivational slogan, this essay explores how those four words capture the operational formula of <strong>human divergence</strong>—a timeless principle connecting biological evolution, the Renaissance, personal computing history, and our present moment with AI.</p>\n<h3>What This Essay Explores Step by Step</h3>\n<ul>\n<li><strong>A Country Road at Dawn (<code>1974 -&gt; 2005 -&gt; 2027</code>):</strong> tracing the quote back to the back cover of the <em>Whole Earth Epilog</em> (October 1974), beneath a black-and-white photograph of an early-morning California road, and its echo thirty-one years later when <strong>Steve Jobs</strong> closed his guest commencement address at Stanford on June 12, 2005—opening with a joke that it was the closest he had ever gotten to a college graduation, having never graduated himself.</li>\n<li><strong>Divergence as a Universal Law of Creation:</strong> connecting the biological pendulum of mutation and natural selection to <strong>J. P. Guilford&#x27;s</strong> 1950 framework (fluency, flexibility, and originality) as summarized by <strong>Joe Y. F. Lau</strong>, and the intersectional <strong>Medici Effect</strong> from <strong>Frans Johansson and Teresa Amabile</strong>—reframing <em>Stay hungry</em> as exploratory breadth and <em>Stay foolish</em> as the courage to ask naive questions outside orthodoxy.</li>\n<li><strong>Stewart Brand, the Biologist Behind Computing&#x27;s Camera:</strong> revisiting his defining acts of radical divergence: the 1966 twenty-five-cent buttons asking for a photograph of the whole Earth, the <em>Whole Earth Catalog</em> (<em>&quot;Access to Tools,&quot;</em> 1968; 1972 <em>National Book Award</em>) alongside his behind-the-scenes camera role at <strong>Douglas Engelbart&#x27;s</strong> <em>Mother of All Demos</em> (December 9, 1968), the first Hackers Conference (1984), and co-founding <strong>The WELL</strong> (1985).</li>\n<li><strong>Steve Jobs and Obsessive Aesthetic Convergence:</strong> examining the complementary mirror between both figures. Where Brand cleared open ground and distributed community tools, Jobs gathered seemingly &quot;useless&quot; dots—auditing calligraphy at <em>Reed College</em>—and turned them ten years later into proportional typography on the <em>Macintosh</em>, applying relentless focus to shape divergence into enduring form.</li>\n<li><strong>The Mature Counterweight—Millennia and Maintenance:</strong> completing Brand&#x27;s lifelong arc through <strong>The Long Now Foundation</strong> (1996, thinking on a 10,000-year scale) and <em>Maintenance: Of Everything, Part One</em> (Stripe Press, January 2026), yielding the full equation of durable creation: <strong>Divergence + Convergence + Maintenance</strong>.</li>\n<li><strong>The 2027 Mirror Against AI&#x27;s Statistical Mean:</strong> explaining why generative models act as extraordinary engines of convergence toward the statistical average and the quiet risk of homogenization. Drawing on <strong>Tom Green and Scott Fegette</strong> (<em>Creative AI</em>), we argue for embracing AI as the new <em>Access to Tools</em> while fiercely protecting human cross-disciplinary curiosity, judgment, and long-term care.</li>\n</ul>",
+      "categoryLabel": {
+        "es": "IA & Cursos",
+        "en": "AI & Courses"
+      }
+    },
     {
       "slug": "the-little-prince-4k-english-edition",
       "date": "2027-01-02",
