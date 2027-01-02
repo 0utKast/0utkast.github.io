@@ -7,7 +7,7 @@
   "featured": true,
   "image": "assets/img/el-principito-pelicula-animada-4k.webp",
   "youtube_es": "NJi6moACdxU",
-  "youtube_en": "NJi6moACdxU",
+  "youtube_en": "a2pxpBSPe9w",
   "youtube_trailer": null,
   "es": {
     "title": "El Principito — Largometraje Animado Completo en 4K UHD y Documental «Cómo se hizo»",
@@ -21,6 +21,7 @@
   },
   "links": [
     { "label_es": "Ver Largometraje Completo 4K UHD (YouTube ES)", "label_en": "Watch Full 4K UHD Feature Film (YouTube ES)", "url": "https://youtu.be/NJi6moACdxU", "primary": true },
+    { "label_es": "Ver Edición en Inglés 4K UHD (YouTube EN)", "label_en": "Watch English 4K UHD Edition (YouTube EN)", "url": "https://youtu.be/a2pxpBSPe9w" },
     { "label_es": "Ver Documental «Cómo se hizo» 4K UHD (YouTube ES)", "label_en": "Watch «Making Of» Documentary 4K UHD (YouTube ES)", "url": "https://youtu.be/2QsE0t7p2Yw" },
     { "label_es": "Audiolibro Ilustrado Completo (YouTube ES)", "label_en": "Full Illustrated Audiobook (YouTube ES)", "url": "https://youtu.be/Ng83BgpZdK0" }
   ]
@@ -35,7 +36,7 @@ Doble estreno en el canal de YouTube de **Jesús Conde · OutKast Horizon XXII**
 - **Biblia visual y continuidad canónica:** `5` hojas canónicas maestras y `16` tarjetas de personaje creadas con **Nano Banana 3** para anclar proporciones, vestuario y paleta en todos los actos, animadas en **Google Flow** (**Veo 3.1 Lite** solo desde fotograma inicial y **Gemini Omni 1.2 Flash**) junto a banda sonora original compuesta a medida con **Suno AI**.
 - **Sincronización labial neuronal local en GPU:** `441` planos parlantes en español (incluidos animales como el Zorro) generados en local con **ComfyUI + Wan 2.2 S2V 14B** sobre una **NVIDIA RTX 5070 Ti**, aplicando encuadre seguro de hombros arriba, recorte inicial de `0.125 s` y codificación sin *B-frames* (`bf=0`) para eliminar pixelados.
 - **Super-resolución 4K UHD y caché compartida:** `876` planos únicos escalados en local con **Real-ESRGAN** (`realesr-animevideov3` a `15.1 fps`, `6.3×` más rápido que `x4plus_anime_6B`), ensamblado en **FFmpeg NVENC (`bt709`)**, cabecera 3D nativa en **Blender 5.3 Cycles OptiX** y créditos finales en dos actos rasterizados a escala `3×` con scroll subpíxel Catmull-Rom.
-- **Edición en inglés ya sincronizada:** en paralelo quedó terminada y verificada en `720p` la edición en inglés con `14` voces nativas, alineación palabra a palabra con **faster-whisper** y `116` planos S2V re-renderizados (`<= 25 ms`), reutilizando los `435` planos de ambiente cacheados en `4K` cuando pase a máster final.
+- **Edición en inglés ya publicada en 4K UHD (`1:36:09`):** ya está disponible en YouTube **[The Little Prince en 4K UHD (Inglés)](https://youtu.be/a2pxpBSPe9w)** con `14` voces nativas, alineación palabra a palabra con **faster-whisper**, `441` planos S2V sincronizados (`<= 25 ms`) y los `435` planos de ambiente compartidos en `4K` (ver **[noticia de la edición inglesa](https://videotutoriales.com/posts/the-little-prince-4k-english-edition.html)**).
 
 ### Documental «Cómo se hizo» en 4K UHD (`13:34` · 12 capítulos)
 - **Desmontando el mito de «un solo clic»:** un recorrido honesto de principio a fin narrado por Jesús Conde con ilustraciones pictóricas creadas para el documental, láminas editoriales 4K y metraje real de la película.
@@ -51,7 +52,7 @@ A double YouTube release under **Jesús Conde · OutKast Horizon XXII**: the com
 - **Visual Bible & Canonical Continuity:** `5` master canonical sheets and `16` character reference cards designed with **Nano Banana 3** to lock proportions, outfits, and color palette across every act, animated in **Google Flow** (**Veo 3.1 Lite** start-frame-only plus **Gemini Omni 1.2 Flash**) alongside an original score composed with **Suno AI**.
 - **Local Neural Lip-Sync on GPU:** `441` Spanish speaking shots (including animals such as the Fox) generated locally via **ComfyUI + Wan 2.2 S2V 14B** on an **NVIDIA RTX 5070 Ti**, enforcing shoulders-up framing, a `0.125 s` start trim, and B-frame-free encoding (`bf=0`) to eliminate blocky splice artifacts.
 - **4K UHD Super-Resolution & Shared Cache:** `876` unique shots upscaled locally with **Real-ESRGAN** (`realesr-animevideov3` at `15.1 fps`, `6.3×` faster than `x4plus_anime_6B`), assembled via **FFmpeg NVENC (`bt709`)**, crowned by a native 4K **Blender 5.3 Cycles OptiX** studio intro and two-act end credits rasterized at native `3×` scale with subpixel Catmull-Rom scrolling.
-- **Synced English Edition Ready in 720p:** a parallel English edition is already aligned word-by-word via **faster-whisper** with `14` native voices and `116` re-rendered S2V shots (`<= 25 ms` accuracy), ready to reuse all `435` cached 4K environment clips for its upcoming 4K master.
+- **English 4K UHD Edition Now Live (`1:36:09`):** **[The Little Prince in 4K UHD (English)](https://youtu.be/a2pxpBSPe9w)** is now published on YouTube with `14` native voices, word-level **faster-whisper** alignment, `441` synced S2V shots (`<= 25 ms`), and all `435` shared 4K environment clips (see the **[English edition launch post](https://videotutoriales.com/posts/the-little-prince-4k-english-edition.html)**).
 
 ### «Making Of» Documentary in 4K UHD (`13:34` · 12 Chapters)
 - **Beyond the «One-Click AI» Myth:** an honest behind-the-scenes walkthrough narrated by Jesús Conde featuring custom painterly illustrations, 4K editorial diagrams, and real film footage.
